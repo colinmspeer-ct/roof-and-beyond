@@ -286,7 +286,7 @@ Barn eaves are a different profile and usually stay uncovered. The dwelling runs
         "neighbors": ["thorndale-pa", "exton-pa", "lionville-pa", "coatesville-pa", "glenmoore-pa"],
         "hook": "Downingtown's Brandywine core",
         "town": """
-Downingtown is a borough on the East Branch of the Brandywine, with a mill-town core of older houses and a SEPTA station, plus a large later crop of apartments and townhouses. The core has short roofs, brick and frame walls, and streets that fall toward the creek. The newer clusters repeat gables, low connector roofs, and cladding that arrived as a package.
+The East Branch Brandywine Creek runs through Downingtown. Older houses and the SEPTA station are part of the borough’s mill-town core, with newer apartments and townhouses elsewhere in the borough. The core has short roofs, brick and frame walls, and streets that fall toward the creek. The newer clusters repeat gables, low connector roofs, and cladding that arrived as a package.
 
 In September 2021, remnants of Hurricane Ida carried the East Branch into parts of the borough. No depth is assigned here. Low streets that took creek water have a different repair history from uphill blocks that only took rain on the roof. Both sit inside the same municipal line.
 
