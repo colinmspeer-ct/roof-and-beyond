@@ -364,7 +364,7 @@ def build_researched_copy(town: dict) -> dict:
                 f"The ACS estimates about {total} housing units in {geo}. "
                 f"The median year built in {name} is estimated at {year_built}. "
                 f"In {name}, about {older_units} units date to 1939 or earlier ({old}%). "
-                f"The {name} total of {total} units has a margin of error of {margin}."
+                f"For {name}, the {total}-unit estimate has a {margin}-unit margin of error."
             ),
             "roof-repair": (
                 f"For {geo}, the ACS estimates {total} housing units. "
@@ -382,11 +382,11 @@ def build_researched_copy(town: dict) -> dict:
                 f"The survey’s {year_built} median year built applies to {geo} and its estimated {total} units. "
                 f"In {name}, approximately {older_units} units were built by 1939, roughly {old}%. "
                 f"Check your {name} window openings for framing from later work. "
-                f"Have the {name} window installer identify frame parts that can stay."
+                f"For your {name} home, decide which frames can stay."
             ),
             "gutters": (
                 f"The ACS estimates {detached_units} single-family detached units for {geo}. "
-                f"That is about {detached}% of all {total} units in the {name} housing estimate. "
+                f"That accounts for about {detached}% of {name}’s estimated {total} units. "
                 f"Map roof runoff on your {name} property. "
                 f"Follow that drainage to its exit from the {name} lot."
             ),
@@ -399,17 +399,17 @@ def build_researched_copy(town: dict) -> dict:
         }
         if h.get("median_moe") is not None:
             details["roofing"] += (
-                f" For {name}, the {year_built} median has a margin of error of {h['median_moe']:g} years."
+                f" The {name} margin of error for the {year_built} median is {h['median_moe']:g} years."
             )
         if "older_moe" in h:
             details["roof-repair"] += (
-                f" In {name}, the estimated {older_units} older units have a margin of error of {h['older_moe']:,}."
+                f" The {name} estimate for older units has an error margin of {h['older_moe']:,}."
             )
             details["siding"] += (
                 f" The {name} detached estimate carries an error margin of {h['detached_moe']:,} units."
             )
             details["windows"] += (
-                f" The {total}-unit total for {name} has an error margin of {margin} units."
+                f" For {name}, the {total} units come with a margin of error of {margin}."
             )
             details["gutters"] += (
                 f" In {name}, the detached count has an error margin of {h['detached_moe']:,} units."
@@ -423,6 +423,7 @@ def build_researched_copy(town: dict) -> dict:
         )
     else:
         overview = f"The ACS estimates {total} housing units in {name}. The median construction year in {name} is {year}. About {detached}% are detached houses. The attached single-family share in {name} is {attached}%. The total for {name} carries a margin of error of {h['units_moe']:,} units."
+    details.update(fact.get("serviceHousing", {}))
     for service, (_, _, cost_q, cost, scope_q, scope) in SERVICE_GUIDANCE.items():
         services[service] = {
             "answer": details[service],
@@ -433,7 +434,7 @@ def build_researched_copy(town: dict) -> dict:
             ],
         }
     return {
-        "answer": overview,
+        "answer": fact.get("overview", overview),
         "riskLead": "",
         "localSections": [
             *([{"heading": f"Weather records near {name}", "paragraphs": [fact["storm"]]}] if fact.get("storm") else []),
