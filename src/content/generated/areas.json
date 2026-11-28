@@ -121,6 +121,7 @@
         "conewago-pa",
         "newberry-pa",
         "east-manchester-pa",
+        "east-york-pa",
         "lewisberry-pa",
         "wellsville-pa"
       ]
@@ -19779,6 +19780,195 @@
         "York 3 SSW Pump Station: about 43.3 inches of precipitation over 27 reporting years and about 21.6 inches of snow over 24 reporting years, 1991-2020. County context for East Manchester Township, not a gauge on a East Manchester Township roof."
       ],
       "photoIndex": 2
+    },
+    {
+      "researched": true,
+      "slug": "east-york-pa",
+      "name": "East York",
+      "county": "york",
+      "countySlug": "york-county-pennsylvania",
+      "countyName": "York County",
+      "kind": "CDP in Springettsbury Township",
+      "zips": [
+        "17402"
+      ],
+      "neighbors": [
+        "springettsbury-pa",
+        "york-city-pa",
+        "york-township-pa"
+      ],
+      "hook": "East York",
+      "h1": "Roofs, walls, and water on houses in East York",
+      "metaTitle": "Exterior work in East York, York County",
+      "metaDescription": "Roofing, siding, windows, and gutters in East York, PA. Plan exterior work with attention to wide eaves and changes from earlier projects.",
+      "paragraphs": [
+        "East York is a Census community in Springettsbury Township. Its housing profile is separate from the township’s, and the Census estimates that roughly seven in ten of its housing units are detached houses. The 1962 median building year leaves room for both older and more recent construction within the community.",
+        "At a detached house with a wide eave, look for changes made when the soffit was covered or a vent was added. The roof edge can look orderly while the air openings behind it are blocked. If the project includes siding or replacement windows, check where an earlier job left ledges or trim that directs runoff behind the next layer. An estimate that locates each transition makes it easier to coordinate the trades and limit the parts of the exterior that need to be opened."
+      ],
+      "services": {
+        "roofing": {
+          "label": "Roofing",
+          "slug": "roofing",
+          "h1": "Roofing on houses in East York",
+          "metaTitle": "Roofing in East York, PA",
+          "metaDescription": "Roofing in East York, PA. Get a replacement scope that covers attic conditions, blocked intake, and exhaust.",
+          "paragraphs": [
+            "For a roof replacement on a one-story East York house, check the attic access and the underside of the sheathing before the estimate is written. Staining distributed along a cold roof plane can point to a different problem than a dark spot directly below a pipe. Note whether vents from the rooms below terminate outdoors.",
+            "When a full replacement is needed, specify how the deck, intake and exhaust will be checked. If access is tight near the eaves, look for blocked air channels before assuming a new ridge vent will correct the condition."
+          ],
+          "faqs": [
+            {
+              "q": "Can I tell how old a roof is from East York housing figures?",
+              "a": "Look for an installation record for your East York house. The Census dates the structure itself."
+            },
+            {
+              "q": "For a East York reroof, what changes the estimate?",
+              "a": "Roof area, the number of layers to remove, and any decking repairs shape the estimate for a East York house."
+            }
+          ],
+          "answer": "The ACS median year built in East York is 1962. That survey counts about 3,788 housing units across East York.",
+          "priceNote": "Published band, not a local bid. Jack Gray, RRO, Pennsylvania Roof Replacement Cost Guide (Roof Observations, updated January 11, 2026) puts architectural asphalt near $7.10 per square foot installed on a simple 6/12 pitch, about $12,070 for 1,700 square feet of roof, including that table's tear-off allowance. Three-tab asphalt is near $6.45 per square foot. The guide says complexity can add as much as 30 percent. Angi, Philadelphia shingle costs, updated May 26, 2026, shows project totals about $7,695 to $24,624, typical near $10,773. Slate on that Pennsylvania table starts near $24 per square foot. None of these figures is a Roof & Beyond price."
+        },
+        "roof-repair": {
+          "label": "Roof repair",
+          "slug": "roof-repair",
+          "h1": "Roof repair on houses in East York",
+          "metaTitle": "Roof repair in East York, PA",
+          "metaDescription": "Roof repair in East York, PA. Follow leaks at the roof edge and check whether gutter overflow is reaching the wall.",
+          "paragraphs": [
+            "On an East York house with a modest roof overhang, inspect the fascia and the outside wall together when water shows up at the eave. Overflow can run back along the underside of the overhang, especially where a metal edge has lifted. From below it may look like a loose shingle is the cause.",
+            "Ask for a repair that identifies the first failed component. A gutter pulling away can expose the roof edge, while a damaged roof edge can wet the board the gutter hangs on."
+          ],
+          "faqs": [
+            {
+              "q": "Where should I look first for a leak in East York?",
+              "a": "Photograph where the stain appears inside your East York home and note whether it shows up during wind-driven rain."
+            },
+            {
+              "q": "What affects roof repair cost in East York?",
+              "a": "For roof repair in East York, the scope depends on the entry point and how far water has reached underneath."
+            }
+          ],
+          "answer": "About 10% of East York housing dates to 1939 or earlier. The East York median is 1962 for building age.",
+          "priceNote": "A repair is not a percentage of a replacement. The January 11, 2026 Pennsylvania guide prices full roofs (about $6.45 per square foot for 3-tab and about $7.10 for architectural asphalt on a simple 6/12), not one number for a flashing repair. If the field is done, that replacement band is the published context. The visit decides which scope this house is."
+        },
+        "siding": {
+          "label": "Siding",
+          "slug": "siding",
+          "h1": "Siding on houses in East York",
+          "metaTitle": "Siding in East York, PA",
+          "metaDescription": "Siding in East York, PA. Compare replacement scopes for layered walls, window trim, and water barriers.",
+          "paragraphs": [
+            "If an East York house has siding over an original wall finish, ask the installer to confirm the depth of the existing layers at a window. An old substrate may be thick enough that adding more trim makes it difficult to keep a drip cap properly lapped.",
+            "Decide which walls need exploratory removal before pricing them as straightforward replacements. On a rear elevation with more recent work, check whether the water barrier and the bottom edge can be joined to the new siding detail without opening the entire wall."
+          ],
+          "faqs": [
+            {
+              "q": "Can I replace one wall of siding in East York?",
+              "a": "Ask whether the sound siding at your East York house can stay and how the installer will finish the adjoining corners."
+            },
+            {
+              "q": "What affects siding cost in East York?",
+              "a": "The wall area at a East York home is only part of the scope. Corner trim and repairs to the wall beneath also matter."
+            }
+          ],
+          "answer": "Of about 3,788 homes in East York, about 8% are single-family attached. The ACS puts East York’s detached share at 69%.",
+          "priceNote": "Angi, vinyl siding in Philadelphia, updated February 25, 2026: about $2 to $9 per square foot installed, and a typical project about $6,277 to $16,986. That is a Philadelphia vinyl band. Brick and stone are not in it. It is not a bid for this house."
+        },
+        "windows": {
+          "label": "Windows",
+          "slug": "windows",
+          "h1": "Windows on houses in East York",
+          "metaTitle": "Windows in East York, PA",
+          "metaDescription": "Window replacement in East York, PA. Inspect picture-window assemblies, frame joints, and sill support before ordering.",
+          "paragraphs": [
+            "On a detached East York house with a picture window between two operating units, check how the frames are joined before ordering glass or inserts. A fogged center pane may be replaceable on its own. If the joined assembly has settled, a replacement quote should explain whether the original support can stay.",
+            "Inspect the sill across its full width and note any soft sections near the operating units. A new frame should sit on a continuous sound base, with a clear path for water to drain outside."
+          ],
+          "faqs": [
+            {
+              "q": "Does every window in my East York house need the same installation?",
+              "a": "A sound frame may take an insert at your East York house. A deteriorated sill may call for a full-frame scope."
+            },
+            {
+              "q": "How is window replacement priced in East York?",
+              "a": "The count, size, and condition of the openings at your East York house help decide the scope window by window."
+            }
+          ],
+          "answer": "For East York housing, the ACS gives 1962 as the median construction year. About 10% of East York homes predate 1940.",
+          "priceNote": "Modernize, Window Replacement Cost in Pennsylvania, updated August 27, 2026: about $1,028 per window installed as a statewide average. The same guide's city table only runs from about $1,019 to $1,038, and it lists both Lancaster and York at $1,028, so it does not show a meaningful local discount. Count the openings on this house."
+        },
+        "gutters": {
+          "label": "Gutters",
+          "slug": "gutters",
+          "h1": "Gutters on houses in East York",
+          "metaTitle": "Gutters in East York, PA",
+          "metaDescription": "Gutters in East York, PA. Review long eaves, outlet placement, and downspout discharge near walkways.",
+          "paragraphs": [
+            "When an East York house has a long front roof with one outlet at the end, look for water marks along the fascia near the far corner. They may show that the old gutter has flattened out or that a small outlet is slowing the whole run.",
+            "Before adding another outlet, find an acceptable discharge spot on each side of the house. Putting a new downspout next to a walk can trade the original overflow for a wet walking surface. Include the extension and its slope in the written estimate."
+          ],
+          "faqs": [
+            {
+              "q": "Where should the downspouts at my East York home go?",
+              "a": "Walk the lot at your East York home and look for a path that carries runoff clear of the foundation."
+            },
+            {
+              "q": "What changes the cost of gutters in East York?",
+              "a": "Measure the gutter runs at the East York house and identify every outlet. Fascia repairs and difficult access add work."
+            }
+          ],
+          "answer": "About 69% of East York housing units are single-family detached. For East York, the ACS counts about 3,788 units overall.",
+          "priceNote": "Angi, gutter installation in Philadelphia, updated July 8, 2026: about $5 to $36 per linear foot, aluminum about $7 to $12, and a typical project about $737 to $1,998. Outlet location and fascia condition move a job around inside that band. This is not a local bid."
+        },
+        "gutter-guards": {
+          "label": "Gutter guards",
+          "slug": "gutter-guards",
+          "h1": "Gutter guards on houses in East York",
+          "metaTitle": "Gutter guards in East York, PA",
+          "metaDescription": "Gutter guards in East York, PA. Check front-lip support and plan an accessible outlet beneath wide eaves.",
+          "paragraphs": [
+            "In East York, an inspection of a covered gutter should include the lowest part of the roof edge where debris can settle behind the guard. A wide eave can hide a shallow trough from the ground, making it hard to distinguish an open screen from a blocked outlet.",
+            "If you are reusing the existing trough, ask whether the front lip is rigid enough to carry the chosen cover without bowing. A removable piece near the leader makes it simpler to check the outlet as trees shed material through the year."
+          ],
+          "faqs": [
+            {
+              "q": "What should I check before adding gutter guards in East York?",
+              "a": "Look inside the gutters at your East York house to see whether needles, leaves, or shingle grit are clogging the outlets."
+            },
+            {
+              "q": "What affects the cost of gutter guards in East York?",
+              "a": "The length and profile of each gutter on your East York house affect the fit. Repair loose gutters before covering them."
+            }
+          ],
+          "answer": "The ACS counts roughly 3,788 units in East York. About 8% share the single-family attached classification there.",
+          "priceNote": "The same Angi Philadelphia gutter guide, updated July 8, 2026, lists gutter guards around $4 to $11 per linear foot. A cover does not mean the gutter never needs a look, and it is the wrong first step when the trough or the fascia has already failed."
+        }
+      },
+      "riskLead": "",
+      "answer": "The ACS estimates 3,788 housing units in East York. The median construction year in East York is 1962. About 69% are detached houses. The attached single-family share in East York is 8%. The total for East York carries a margin of error of 301 units.",
+      "localSections": [
+        {
+          "heading": "Permit and property checks in East York",
+          "paragraphs": [
+            "Contact Springettsbury Township about permit requirements when the project changes exterior openings or roof framing within the Census community."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Where can I confirm exterior permit requirements in East York?",
+          "a": "Contact Springettsbury Township about permit requirements when the project changes exterior openings or roof framing within the Census community."
+        }
+      ],
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=16000US4222104",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/5/query?where=GEOID%3D%274222104%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://www.census.gov/geographies/reference-files/2020/geo/relationship-files.html",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.ycpc.org/325/Municipal-Contacts"
+      ],
+      "photoIndex": 4
     },
     {
       "researched": true,

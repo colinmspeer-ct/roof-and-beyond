@@ -132,6 +132,10 @@
     "elizabethville-pa-detached-gable": {
       "size": "1536x1024",
       "prompt": "A modest early-twentieth-century detached two-story house with painted clapboard, a simple front-facing gable, a short covered porch and a narrow grass side yard in central Pennsylvania. Three-quarter street-level view, with the roof edge and porch junction visible in diffuse spring light."
+    },
+    "east-york-pa-detached-wide-eaves": {
+      "size": "1536x1024",
+      "prompt": "Three-quarter exterior of a detached one-story midcentury house with a long shingled roof, modest eaves, and a broad living-room window. Frame the main gutter with a visible downspout at one end, a grassy Pennsylvania lot, and gentle late-afternoon light."
     }
   }
 }

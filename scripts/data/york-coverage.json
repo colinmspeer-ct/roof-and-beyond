@@ -1,0 +1,50 @@
+[
+  {
+    "name": "East York",
+    "slug": "east-york-pa",
+    "county": "york",
+    "kind": "CDP in Springettsbury Township",
+    "zips": [
+      "17402"
+    ],
+    "neighbors": [
+      "springettsbury-pa",
+      "york-city-pa",
+      "york-township-pa"
+    ],
+    "meta": {
+      "town": "Roofing, siding, windows, and gutters in East York, PA. Plan exterior work with attention to wide eaves and changes from earlier projects.",
+      "roofing": "Roofing in East York, PA. Get a replacement scope that covers attic conditions, blocked intake, and exhaust.",
+      "roof_repair": "Roof repair in East York, PA. Follow leaks at the roof edge and check whether gutter overflow is reaching the wall.",
+      "siding": "Siding in East York, PA. Compare replacement scopes for layered walls, window trim, and water barriers.",
+      "windows": "Window replacement in East York, PA. Inspect picture-window assemblies, frame joints, and sill support before ordering.",
+      "gutters": "Gutters in East York, PA. Review long eaves, outlet placement, and downspout discharge near walkways.",
+      "gutter_guards": "Gutter guards in East York, PA. Check front-lip support and plan an accessible outlet beneath wide eaves."
+    },
+    "research": {
+      "housing": {
+        "units": 3788,
+        "units_moe": 301,
+        "median_year": 1962,
+        "pct_detached": 69,
+        "pct_attached": 8,
+        "pct_pre1939": 10
+      },
+      "permit": "Contact Springettsbury Township about permit requirements when the project changes exterior openings or roof framing within the Census community.",
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=16000US4222104",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/5/query?where=GEOID%3D%274222104%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://www.census.gov/geographies/reference-files/2020/geo/relationship-files.html",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.ycpc.org/325/Municipal-Contacts"
+      ]
+    },
+    "town": "East York is a Census community in Springettsbury Township. Its housing profile is separate from the township’s, and the Census estimates that roughly seven in ten of its housing units are detached houses. The 1962 median building year leaves room for both older and more recent construction within the community.\n\nAt a detached house with a wide eave, look for changes made when the soffit was covered or a vent was added. The roof edge can look orderly while the air openings behind it are blocked. If the project includes siding or replacement windows, check where an earlier job left ledges or trim that directs runoff behind the next layer. An estimate that locates each transition makes it easier to coordinate the trades and limit the parts of the exterior that need to be opened.",
+    "roofing": "For a roof replacement on a one-story East York house, check the attic access and the underside of the sheathing before the estimate is written. Staining distributed along a cold roof plane can point to a different problem than a dark spot directly below a pipe. Note whether vents from the rooms below terminate outdoors.\n\nWhen a full replacement is needed, specify how the deck, intake and exhaust will be checked. If access is tight near the eaves, look for blocked air channels before assuming a new ridge vent will correct the condition.",
+    "roof_repair": "On an East York house with a modest roof overhang, inspect the fascia and the outside wall together when water shows up at the eave. Overflow can run back along the underside of the overhang, especially where a metal edge has lifted. From below it may look like a loose shingle is the cause.\n\nAsk for a repair that identifies the first failed component. A gutter pulling away can expose the roof edge, while a damaged roof edge can wet the board the gutter hangs on.",
+    "siding": "If an East York house has siding over an original wall finish, ask the installer to confirm the depth of the existing layers at a window. An old substrate may be thick enough that adding more trim makes it difficult to keep a drip cap properly lapped.\n\nDecide which walls need exploratory removal before pricing them as straightforward replacements. On a rear elevation with more recent work, check whether the water barrier and the bottom edge can be joined to the new siding detail without opening the entire wall.",
+    "windows": "On a detached East York house with a picture window between two operating units, check how the frames are joined before ordering glass or inserts. A fogged center pane may be replaceable on its own. If the joined assembly has settled, a replacement quote should explain whether the original support can stay.\n\nInspect the sill across its full width and note any soft sections near the operating units. A new frame should sit on a continuous sound base, with a clear path for water to drain outside.",
+    "gutters": "When an East York house has a long front roof with one outlet at the end, look for water marks along the fascia near the far corner. They may show that the old gutter has flattened out or that a small outlet is slowing the whole run.\n\nBefore adding another outlet, find an acceptable discharge spot on each side of the house. Putting a new downspout next to a walk can trade the original overflow for a wet walking surface. Include the extension and its slope in the written estimate.",
+    "gutter_guards": "In East York, an inspection of a covered gutter should include the lowest part of the roof edge where debris can settle behind the guard. A wide eave can hide a shallow trough from the ground, making it hard to distinguish an open screen from a blocked outlet.\n\nIf you are reusing the existing trough, ask whether the front lip is rigid enough to carry the chosen cover without bowing. A removable piece near the leader makes it simpler to check the outlet as trees shed material through the year."
+  }
+]

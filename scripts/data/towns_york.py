@@ -1,5 +1,6 @@
 """Hand-written exterior copy for York County, Pennsylvania communities."""
 
+from coverage import load_coverage
 TOWNS = [
     {
         "slug": "york-city-pa",
@@ -1607,3 +1608,5 @@ Outlying houses see a lighter leaf load and more windblown seed, plus the occasi
 """,
     },
 ]
+
+TOWNS += load_coverage("york")
