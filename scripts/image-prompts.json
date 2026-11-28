@@ -124,6 +124,10 @@
     "east-hempfield-township-pa-detached-garage": {
       "size": "1536x1024",
       "prompt": "Wide three-quarter exterior of a detached two-story house typical of a late-twentieth-century suburban building, with an attached one-story garage. Show the garage roof meeting the second-story wall. Low shrubs and a broad grass yard in central Pennsylvania under thin cloud."
+    },
+    "lower-allen-pa-midcentury-addition": {
+      "size": "1536x1024",
+      "prompt": "A modest detached midcentury house in the Cumberland Valley with a low rear room addition and a small grass yard. Frame the difference in roof pitches and the turn in the gutter from a three-quarter garden-level view in soft morning light."
     }
   }
 }

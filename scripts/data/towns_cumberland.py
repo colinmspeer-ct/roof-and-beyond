@@ -1,5 +1,6 @@
 """Cumberland County municipality and community records."""
 
+from coverage import load_coverage
 import json
 from pathlib import Path
 
@@ -37,3 +38,5 @@ def load_towns() -> list[dict]:
 
 
 TOWNS = load_towns()
+
+TOWNS += load_coverage("cumberland")

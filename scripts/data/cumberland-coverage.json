@@ -1,0 +1,51 @@
+[
+  {
+    "name": "Lower Allen",
+    "slug": "lower-allen-pa",
+    "county": "cumberland",
+    "kind": "CDP in Lower Allen Township",
+    "zips": [
+      "17011",
+      "17070"
+    ],
+    "neighbors": [
+      "lower-allen-township-pa",
+      "shiremanstown-pa",
+      "new-cumberland-pa"
+    ],
+    "meta": {
+      "town": "Roofing, siding, windows, and gutters in Lower Allen, PA. Plan exterior work around rooflines and additions in this Cumberland County community.",
+      "roofing": "Roofing in Lower Allen, PA. Get a written replacement scope for main roofs, low-slope additions, and the transition between them.",
+      "roof_repair": "Roof repair in Lower Allen, PA. Check where rain enters above bay windows and at the joints between walls and small roofs.",
+      "siding": "Siding in Lower Allen, PA. Get an estimate for transitions to masonry and check siding clearance above patios.",
+      "windows": "Window replacement in Lower Allen, PA. Compare options for wide openings and check how the new sill will drain.",
+      "gutters": "Gutters in Lower Allen, PA. Get a drainage plan that accounts for sloping driveways, outlets, and buried leaders.",
+      "gutter_guards": "Gutter guards in Lower Allen, PA. Check clearance near patio roofs and plan how to reach each outlet for cleaning."
+    },
+    "research": {
+      "housing": {
+        "units": 3048,
+        "units_moe": 213,
+        "median_year": 1968,
+        "pct_detached": 58,
+        "pct_attached": 13,
+        "pct_pre1939": 9
+      },
+      "permit": "Lower Allen Township is the municipality for this Census community. Verify any permit requirement with the township before committing to changes in roof pitch or exterior openings.",
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=16000US4244824",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/5/query?where=GEOID%3D%274244824%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://www.census.gov/geographies/reference-files/2020/geo/relationship-files.html",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.cumberlandcountypa.gov/1900/Township-Borough-Elected-Officials"
+      ]
+    },
+    "town": "Lower Allen’s Census-designated place sits inside Lower Allen Township, and the two boundaries describe different sets of houses. For a permit question, use the township. For the housing numbers on this page, use the Census community. Its estimated median construction year is 1968, leaving ample time for individual houses to have acquired a porch, a garage or a modified window opening.\n\nOn a house with a later addition, walk the roofline from the oldest wall to the newest one before choosing what to replace. A gutter that once drained the original house may be collecting the addition’s runoff as well. Check that water has a clear route past the foundation, and photograph the roof and siding junction before any planned trim work covers it again.",
+    "roofing": "When a Lower Allen house has a low roof over the rear room, have both slopes measured before signing a replacement scope. The main shingle roof and the addition may need different roof coverings. Where the two pitches meet, ask to see how the membrane and the upper courses will overlap.\n\nCheck whether the porch or addition has its own ceiling cavity. Closed framing can change how the crew accesses the deck and whether there is a practical route for ventilation along that eave.",
+    "roof_repair": "If a Lower Allen ceiling stain sits above a bay window, determine whether it shows up only when the wall is exposed to driving rain. The cap above the bay may be intact while the joint where it meets the wall is open.\n\nStart with the seam and any corners where the trim turns back to the house. If there is moisture below an upper window, inspect that opening before patching the smaller roof. Water can travel down a wall cavity and emerge well below its entry point.",
+    "siding": "Where a Lower Allen addition meets an older masonry facade, ask the siding estimator to show how the new wall will end against the masonry. A caulked butt joint alone has little room for movement. The detail should direct water out to the face, with trim that can be replaced if it deteriorates.\n\nLook for the lowest course over any patio poured after the wall was built. If the hard surface crowds the siding edge, record the clearance in the scope before settling on a profile.",
+    "windows": "When replacing a wide living-room window in Lower Allen, check what supports the opening before choosing between a picture unit and a mulled assembly. Old trim can hide a joint between window frames that looks like a single uninterrupted opening from indoors.\n\nAsk the estimator to identify which dimensions were taken from the existing frame and which were measured from framing. On the exterior, note the room available for a proper sill and a drip edge before committing to an overall size or trim depth.",
+    "gutters": "Where a Lower Allen driveway slopes toward a garage, check the route of any downspout on that side before installing new gutters. Runoff from a well-pitched trough can still cross the apron and collect next to the door. Moving the outlet a few feet may change the discharge options.\n\nInclude a sketch of that route with the gutter scope. If the leader disappears underground, check where the pipe ends and whether it drains freely before attaching a new downspout to it.",
+    "gutter_guards": "If the eaves on a Lower Allen house sit close to the roof of a patio cover, measure the access to the back of the gutter before ordering guards. A cover that swings up for cleaning can be awkward where another roof sits just below it.\n\nDecide where the installer can leave a removable section. After a storm, you should be able to check the outlet that feeds the patio side without removing hardware from the entire run or putting pressure on the lower roof."
+  }
+]

@@ -188,7 +188,8 @@
         "west-pennsboro-township-pa",
         "wormleysburg-pa",
         "boiling-springs-pa",
-        "enola-pa"
+        "enola-pa",
+        "lower-allen-pa"
       ]
     }
   ],
@@ -27265,6 +27266,196 @@
         "Price bands: Roof Observations (January 11, 2026), Angi Philadelphia shingle guide (May 26, 2026), Angi Philadelphia vinyl siding (February 25, 2026), Modernize Pennsylvania windows (August 27, 2026), Angi Philadelphia gutters (July 8, 2026)."
       ],
       "photoIndex": 2
+    },
+    {
+      "researched": true,
+      "slug": "lower-allen-pa",
+      "name": "Lower Allen",
+      "county": "cumberland",
+      "countySlug": "cumberland-county-pennsylvania",
+      "countyName": "Cumberland County",
+      "kind": "CDP in Lower Allen Township",
+      "zips": [
+        "17011",
+        "17070"
+      ],
+      "neighbors": [
+        "lower-allen-township-pa",
+        "shiremanstown-pa",
+        "new-cumberland-pa"
+      ],
+      "hook": "Lower Allen",
+      "h1": "Roofs, walls, and water on houses in Lower Allen",
+      "metaTitle": "Exterior work in Lower Allen, Cumberland County",
+      "metaDescription": "Roofing, siding, windows, and gutters in Lower Allen, PA. Plan exterior work around rooflines and additions in this Cumberland County community.",
+      "paragraphs": [
+        "Lower Allen’s Census-designated place sits inside Lower Allen Township, and the two boundaries describe different sets of houses. For a permit question, use the township. For the housing numbers on this page, use the Census community. Its estimated median construction year is 1968, leaving ample time for individual houses to have acquired a porch, a garage or a modified window opening.",
+        "On a house with a later addition, walk the roofline from the oldest wall to the newest one before choosing what to replace. A gutter that once drained the original house may be collecting the addition’s runoff as well. Check that water has a clear route past the foundation, and photograph the roof and siding junction before any planned trim work covers it again."
+      ],
+      "services": {
+        "roofing": {
+          "label": "Roofing",
+          "slug": "roofing",
+          "h1": "Roofing on houses in Lower Allen",
+          "metaTitle": "Roofing in Lower Allen, PA",
+          "metaDescription": "Roofing in Lower Allen, PA. Get a written replacement scope for main roofs, low-slope additions, and the transition between them.",
+          "paragraphs": [
+            "When a Lower Allen house has a low roof over the rear room, have both slopes measured before signing a replacement scope. The main shingle roof and the addition may need different roof coverings. Where the two pitches meet, ask to see how the membrane and the upper courses will overlap.",
+            "Check whether the porch or addition has its own ceiling cavity. Closed framing can change how the crew accesses the deck and whether there is a practical route for ventilation along that eave."
+          ],
+          "faqs": [
+            {
+              "q": "Can I tell how old a roof is from Lower Allen housing figures?",
+              "a": "Look for an installation record for your Lower Allen house. The Census dates the structure itself."
+            },
+            {
+              "q": "For a Lower Allen reroof, what changes the estimate?",
+              "a": "Roof area, the number of layers to remove, and any decking repairs shape the estimate for a Lower Allen house."
+            }
+          ],
+          "answer": "The ACS median year built in Lower Allen is 1968. That survey counts about 3,048 housing units across Lower Allen.",
+          "priceNote": "Published band, not a local bid. Jack Gray, RRO, Pennsylvania Roof Replacement Cost Guide (Roof Observations, updated January 11, 2026) puts architectural asphalt near $7.10 per square foot installed on a simple 6/12 pitch, about $12,070 for 1,700 square feet of roof, including that table's tear-off allowance. Three-tab asphalt is near $6.45 per square foot. The guide says complexity can add as much as 30 percent. Angi, Philadelphia shingle costs, updated May 26, 2026, shows project totals about $7,695 to $24,624, typical near $10,773. Slate on that Pennsylvania table starts near $24 per square foot. None of these figures is a Roof & Beyond price."
+        },
+        "roof-repair": {
+          "label": "Roof repair",
+          "slug": "roof-repair",
+          "h1": "Roof repair on houses in Lower Allen",
+          "metaTitle": "Roof repair in Lower Allen, PA",
+          "metaDescription": "Roof repair in Lower Allen, PA. Check where rain enters above bay windows and at the joints between walls and small roofs.",
+          "paragraphs": [
+            "If a Lower Allen ceiling stain sits above a bay window, determine whether it shows up only when the wall is exposed to driving rain. The cap above the bay may be intact while the joint where it meets the wall is open.",
+            "Start with the seam and any corners where the trim turns back to the house. If there is moisture below an upper window, inspect that opening before patching the smaller roof. Water can travel down a wall cavity and emerge well below its entry point."
+          ],
+          "faqs": [
+            {
+              "q": "Where should I look first for a leak in Lower Allen?",
+              "a": "Photograph where the stain appears inside your Lower Allen home and note whether it shows up during wind-driven rain."
+            },
+            {
+              "q": "What affects roof repair cost in Lower Allen?",
+              "a": "For roof repair in Lower Allen, the scope depends on the entry point and how far water has reached underneath."
+            }
+          ],
+          "answer": "About 9% of Lower Allen housing dates to 1939 or earlier. The Lower Allen median is 1968 for building age.",
+          "priceNote": "A repair is not a percentage of a replacement. The January 11, 2026 Pennsylvania guide prices full roofs (about $6.45 per square foot for 3-tab and about $7.10 for architectural asphalt on a simple 6/12), not one number for a flashing repair. If the field is done, that replacement band is the published context. The visit decides which scope this house is."
+        },
+        "siding": {
+          "label": "Siding",
+          "slug": "siding",
+          "h1": "Siding on houses in Lower Allen",
+          "metaTitle": "Siding in Lower Allen, PA",
+          "metaDescription": "Siding in Lower Allen, PA. Get an estimate for transitions to masonry and check siding clearance above patios.",
+          "paragraphs": [
+            "Where a Lower Allen addition meets an older masonry facade, ask the siding estimator to show how the new wall will end against the masonry. A caulked butt joint alone has little room for movement. The detail should direct water out to the face, with trim that can be replaced if it deteriorates.",
+            "Look for the lowest course over any patio poured after the wall was built. If the hard surface crowds the siding edge, record the clearance in the scope before settling on a profile."
+          ],
+          "faqs": [
+            {
+              "q": "Can I replace one wall of siding in Lower Allen?",
+              "a": "Ask whether the sound siding at your Lower Allen house can stay and how the installer will finish the adjoining corners."
+            },
+            {
+              "q": "What affects siding cost in Lower Allen?",
+              "a": "The wall area at a Lower Allen home is only part of the scope. Corner trim and repairs to the wall beneath also matter."
+            }
+          ],
+          "answer": "Of about 3,048 homes in Lower Allen, about 13% are single-family attached. The ACS puts Lower Allen’s detached share at 58%.",
+          "priceNote": "Angi, vinyl siding in Philadelphia, updated February 25, 2026: about $2 to $9 per square foot installed, and a typical project about $6,277 to $16,986. That is a Philadelphia vinyl band. Brick and stone are not in it. It is not a bid for this house."
+        },
+        "windows": {
+          "label": "Windows",
+          "slug": "windows",
+          "h1": "Windows on houses in Lower Allen",
+          "metaTitle": "Windows in Lower Allen, PA",
+          "metaDescription": "Window replacement in Lower Allen, PA. Compare options for wide openings and check how the new sill will drain.",
+          "paragraphs": [
+            "When replacing a wide living-room window in Lower Allen, check what supports the opening before choosing between a picture unit and a mulled assembly. Old trim can hide a joint between window frames that looks like a single uninterrupted opening from indoors.",
+            "Ask the estimator to identify which dimensions were taken from the existing frame and which were measured from framing. On the exterior, note the room available for a proper sill and a drip edge before committing to an overall size or trim depth."
+          ],
+          "faqs": [
+            {
+              "q": "Does every window in my Lower Allen house need the same installation?",
+              "a": "A sound frame may take an insert at your Lower Allen house. A deteriorated sill may call for a full-frame scope."
+            },
+            {
+              "q": "How is window replacement priced in Lower Allen?",
+              "a": "The count, size, and condition of the openings at your Lower Allen house help decide the scope window by window."
+            }
+          ],
+          "answer": "For Lower Allen housing, the ACS gives 1968 as the median construction year. About 9% of Lower Allen homes predate 1940.",
+          "priceNote": "Modernize, Window Replacement Cost in Pennsylvania, updated August 27, 2026: about $1,028 per window installed as a statewide average. The same guide's city table only runs from about $1,019 to $1,038, and it lists both Lancaster and York at $1,028, so it does not show a meaningful local discount. Count the openings on this house."
+        },
+        "gutters": {
+          "label": "Gutters",
+          "slug": "gutters",
+          "h1": "Gutters on houses in Lower Allen",
+          "metaTitle": "Gutters in Lower Allen, PA",
+          "metaDescription": "Gutters in Lower Allen, PA. Get a drainage plan that accounts for sloping driveways, outlets, and buried leaders.",
+          "paragraphs": [
+            "Where a Lower Allen driveway slopes toward a garage, check the route of any downspout on that side before installing new gutters. Runoff from a well-pitched trough can still cross the apron and collect next to the door. Moving the outlet a few feet may change the discharge options.",
+            "Include a sketch of that route with the gutter scope. If the leader disappears underground, check where the pipe ends and whether it drains freely before attaching a new downspout to it."
+          ],
+          "faqs": [
+            {
+              "q": "Where should the downspouts at my Lower Allen home go?",
+              "a": "Walk the lot at your Lower Allen home and look for a path that carries runoff clear of the foundation."
+            },
+            {
+              "q": "What changes the cost of gutters in Lower Allen?",
+              "a": "Measure the gutter runs at the Lower Allen house and identify every outlet. Fascia repairs and difficult access add work."
+            }
+          ],
+          "answer": "About 58% of Lower Allen housing units are single-family detached. For Lower Allen, the ACS counts about 3,048 units overall.",
+          "priceNote": "Angi, gutter installation in Philadelphia, updated July 8, 2026: about $5 to $36 per linear foot, aluminum about $7 to $12, and a typical project about $737 to $1,998. Outlet location and fascia condition move a job around inside that band. This is not a local bid."
+        },
+        "gutter-guards": {
+          "label": "Gutter guards",
+          "slug": "gutter-guards",
+          "h1": "Gutter guards on houses in Lower Allen",
+          "metaTitle": "Gutter guards in Lower Allen, PA",
+          "metaDescription": "Gutter guards in Lower Allen, PA. Check clearance near patio roofs and plan how to reach each outlet for cleaning.",
+          "paragraphs": [
+            "If the eaves on a Lower Allen house sit close to the roof of a patio cover, measure the access to the back of the gutter before ordering guards. A cover that swings up for cleaning can be awkward where another roof sits just below it.",
+            "Decide where the installer can leave a removable section. After a storm, you should be able to check the outlet that feeds the patio side without removing hardware from the entire run or putting pressure on the lower roof."
+          ],
+          "faqs": [
+            {
+              "q": "What should I check before adding gutter guards in Lower Allen?",
+              "a": "Look inside the gutters at your Lower Allen house to see whether needles, leaves, or shingle grit are clogging the outlets."
+            },
+            {
+              "q": "What affects the cost of gutter guards in Lower Allen?",
+              "a": "The length and profile of each gutter on your Lower Allen house affect the fit. Repair loose gutters before covering them."
+            }
+          ],
+          "answer": "The ACS counts roughly 3,048 units in Lower Allen. About 13% share the single-family attached classification there.",
+          "priceNote": "The same Angi Philadelphia gutter guide, updated July 8, 2026, lists gutter guards around $4 to $11 per linear foot. A cover does not mean the gutter never needs a look, and it is the wrong first step when the trough or the fascia has already failed."
+        }
+      },
+      "riskLead": "",
+      "answer": "The ACS estimates 3,048 housing units in Lower Allen. The median construction year in Lower Allen is 1968. About 58% are detached houses. The attached single-family share in Lower Allen is 13%. The total for Lower Allen carries a margin of error of 213 units.",
+      "localSections": [
+        {
+          "heading": "Permit and property checks in Lower Allen",
+          "paragraphs": [
+            "Lower Allen Township is the municipality for this Census community. Verify any permit requirement with the township before committing to changes in roof pitch or exterior openings."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Where can I confirm exterior permit requirements in Lower Allen?",
+          "a": "Lower Allen Township is the municipality for this Census community. Verify any permit requirement with the township before committing to changes in roof pitch or exterior openings."
+        }
+      ],
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=16000US4244824",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/5/query?where=GEOID%3D%274244824%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://www.census.gov/geographies/reference-files/2020/geo/relationship-files.html",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.cumberlandcountypa.gov/1900/Township-Borough-Elected-Officials"
+      ],
+      "photoIndex": 1
     },
     {
       "researched": true,
