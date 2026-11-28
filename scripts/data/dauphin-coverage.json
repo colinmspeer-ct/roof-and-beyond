@@ -424,7 +424,7 @@
     "name": "Lawnton",
     "slug": "lawnton-pa",
     "county": "dauphin",
-    "kind": "CDP in Swatara Township",
+    "kind": "CDP in Lower Paxton and Swatara townships",
     "zips": [
       "17111"
     ],
@@ -455,7 +455,7 @@
         "older": 63
       },
       "scope": "the Lawnton Census-designated place",
-      "permit": "For exterior work in Lawnton, check with Swatara Township about approvals before changing framing, window openings, or the roofline.",
+      "permit": "The Lawnton Census area crosses Lower Paxton and Swatara townships. Confirm your property’s municipality and ask there about approvals for exterior work.",
       "sources": [
         "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=16000US4241944",
         "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/5/query?where=GEOID%3D%274241944%27&outFields=NAME,POP100&returnGeometry=false&f=json",
@@ -740,7 +740,7 @@
     "name": "Progress",
     "slug": "progress-pa",
     "county": "dauphin",
-    "kind": "CDP in Susquehanna Township",
+    "kind": "CDP in Lower Paxton and Susquehanna townships",
     "zips": [
       "17109",
       "17110"
@@ -772,7 +772,7 @@
         "older": 709
       },
       "scope": "the Progress Census-designated place",
-      "permit": "For exterior work in Progress, check with Susquehanna Township about approvals before changing framing, window openings, or the roofline.",
+      "permit": "The Progress Census area crosses Lower Paxton and Susquehanna townships. Confirm your property’s municipality and ask there about approvals for exterior work.",
       "sources": [
         "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=16000US4262736",
         "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/5/query?where=GEOID%3D%274262736%27&outFields=NAME,POP100&returnGeometry=false&f=json",
@@ -888,7 +888,7 @@
     },
     "town": "The local housing stock includes a substantial share of attached units. A good starting point is the junction where your roof or siding meets adjoining work, followed by the downspout path from that junction to the ground.\n\nThe housing figures describe the Census-designated place of Rutherford in Dauphin County.",
     "roofing": "Check the construction at a party-wall roof line before pricing a tear-off to that edge. Ask what will be exposed during the work and which flashing or termination will keep the next roof plane dry.",
-    "roof_repair": "A wet party-wall corner can have several possible routes from the exterior. If there is a short roof return above it, inspect that return as well as the longer seam before assigning the damage to one surface.",
+    "roof_repair": "A wet party-wall corner can have several possible routes from the exterior. If there is a short roof return above it, inspect that return as well as the longer seam before assigning the damage to one surface. Keep the seam locations in the estimate.",
     "siding": "When the same siding profile appears across several units, compare color and panel thickness at the property edge. Matching the appearance may call for a different trim width to allow drainage where old and new panels meet.",
     "windows": "A shallow entry window can have a narrow trim allowance next to a shared wall. The quote should show the proposed frame dimensions and how the installer will keep the opening drainable on the tight side.",
     "gutters": "Find out where the upper gutter ends relative to the adjoining unit. If the outlet is yours but the trough joins another run, decide how to support and seal the joint before changing its pitch. Account for the existing outlet when pricing a change in slope.",
@@ -1100,7 +1100,7 @@
     "town": "On a house with early framing and a later porch enclosure, look at how the front window head and roof flashing meet. An exterior quote can include both when they sit within the same small section of wall. Plan staging near the porch early so the entrance can stay usable while the exterior is open.\n\nThe housing figures cover Williamstown Borough in Dauphin County.",
     "roofing": "A reroof on a house with an enclosed porch starts with measuring that porch slope. Compare the materials that can be used there with the main roof materials and define how their upper edges will meet. Include the terminations at each end of the porch as separate details.",
     "roof_repair": "If wet marks appear beneath the porch ceiling, inspect the seam at the main wall and ask when the stain first showed. That can narrow an inspection before removing several feet of enclosed ceiling. Record the location of any damaged boards in relation to the porch posts.",
-    "siding": "A thick layer of outside trim around an older porch enclosure may conceal the original opening. Decide whether that trim can be reused and how the new siding ends against it when the porch wall is pieced in.",
+    "siding": "A thick layer of outside trim around an older porch enclosure may conceal the original opening. Decide whether that trim can be reused and how the new siding ends against it when the porch wall is pieced in. Identify any restored porch trim in the bid.",
     "windows": "Where an older double-hung sash has gaps at the meeting rail, check the frame and sill for movement before choosing an insert. A damaged sill can need a wider repair than the sash and trim itself. Check the exterior stool for gaps left by former storm windows.",
     "gutters": "Before adding a continuous gutter to an older front elevation, see how much height the existing porch fascia provides along the whole run. Plan where the outlet can pass the cornice and drain clear of the front door. Measure the cornice projection before deciding which elbows will fit under it.",
     "gutter_guards": "At the eave of a low porch, make sure the guard fits without holding water against the first line of roofing. Have the estimator show how it ends at the sides when the gutter extends beyond the roof."

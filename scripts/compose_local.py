@@ -361,39 +361,59 @@ def build_researched_copy(town: dict) -> dict:
         older_units = f"{h['older']:,}"
         details = {
             "roofing": (
-                f"In {geo}, the ACS estimates {year_built} as the median building year. "
-                f"Of {name}’s estimated {total} housing units, about {older_units} date to 1939 or earlier. "
-                f"For {name}, the median measures building age. Look for {name} reroofing records to date the covering."
+                f"The ACS estimates about {total} housing units in {geo}. "
+                f"The median year built in {name} is estimated at {year_built}. "
+                f"In {name}, about {older_units} units date to 1939 or earlier ({old}%). "
+                f"The {name} total of {total} units has a margin of error of {margin}."
             ),
             "roof-repair": (
-                f"The ACS count for {geo} is estimated at {total} housing units. "
+                f"For {geo}, the ACS estimates {total} housing units. "
                 f"Among those {name} units, about {older_units} were built before 1940. "
                 f"That is roughly {old}% of the {name} housing stock. "
-                f"By year built, {year_built} is the median for {name}."
+                f"The median building year for {name} is {year_built} in the survey."
             ),
             "siding": (
                 f"About {detached_units} detached single-family homes are estimated in {geo}. "
                 f"That is roughly {detached}% of {name}’s {total} housing units. "
-                f"The attached count for {name} is about {attached_units} single-family units, or {attached}%. "
-                f"If your {name} house shares a wall, mark the siding boundary."
+                f"The ACS estimates {attached_units} single-family attached homes in {name}, or about {attached}% of the {total} units. "
+                f"If your {name} home shares siding, confirm ownership."
             ),
             "windows": (
-                f"The Census survey places the median in {geo} at {year_built} by year built. "
-                f"In {name}, about {old}% of the estimated {total} units date to 1939 or earlier. "
-                f"For an opening in a {name} house, look for evidence of later framing."
+                f"The survey’s {year_built} median year built applies to {geo} and its estimated {total} units. "
+                f"In {name}, approximately {older_units} units were built by 1939, roughly {old}%. "
+                f"Check your {name} window openings for framing from later work. "
+                f"Have the {name} window installer identify frame parts that can stay."
             ),
             "gutters": (
-                f"About {detached}% of housing in {geo} is single-family detached. "
-                f"The survey puts the {name} detached estimate at {detached_units}, out of {total} housing units. "
-                f"On an unattached home in {name}, check runoff and ground slope on each side."
+                f"The ACS estimates {detached_units} single-family detached units for {geo}. "
+                f"That is about {detached}% of all {total} units in the {name} housing estimate. "
+                f"Map roof runoff on your {name} property. "
+                f"Follow that drainage to its exit from the {name} lot."
             ),
             "gutter-guards": (
                 f"The ACS estimates {attached_units} single-family attached homes for {geo}. "
-                f"That is roughly {attached}% of {name}’s estimated {total} housing units. "
-                f"The survey puts the detached count for {name} at {detached_units}, or roughly {detached}%. "
-                f"On an attached home in {name}, check who can open the cover for cleaning."
+                f"That is about {attached}% of {name}’s estimated {total} units. "
+                f"The detached count for {name} is estimated at {detached_units}, or roughly {detached}%. "
+                f"Check which outlets on a {name} house are yours. Arrange access for cleaning those {name} gutters before covering them."
             ),
         }
+        if h.get("median_moe") is not None:
+            details["roofing"] += (
+                f" For {name}, the {year_built} median has a margin of error of {h['median_moe']:g} years."
+            )
+        if "older_moe" in h:
+            details["roof-repair"] += (
+                f" In {name}, the estimated {older_units} older units have a margin of error of {h['older_moe']:,}."
+            )
+            details["siding"] += (
+                f" The {name} detached estimate carries an error margin of {h['detached_moe']:,} units."
+            )
+            details["windows"] += (
+                f" The {total}-unit total for {name} has an error margin of {margin} units."
+            )
+            details["gutters"] += (
+                f" In {name}, the detached count has an error margin of {h['detached_moe']:,} units."
+            )
         overview = (
             f"The ACS estimates {total} housing units in {geo}, with a margin of error of {margin} units. "
             f"In {name}, the estimated median building year is {year_built}. "
