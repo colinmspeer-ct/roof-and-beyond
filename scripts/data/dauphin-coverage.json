@@ -46,5 +46,1063 @@
     "windows": "In an older Elizabethville house, upper and lower window openings can differ even when the outside trim appears identical. Check the two diagonals and note where a sash binds before measuring for an insert. A loose joint in the old frame can make a square replacement hard to set.\n\nFor an opening with a sloping sill, see whether the exterior stool still drains at both ends. If the wall needs work below the unit, include that repair in the estimate while the frame is exposed.",
     "gutters": "At an Elizabethville house with a porch on the front elevation, follow the discharge from the upper eave before deciding where the porch gutter should end. One small porch leader might be receiving runoff from the main roof as well as the porch.\n\nTest the available slope along the low edge and make sure any outlet change leaves enough room beside steps or a walkway. If the old trough needs an unusual bracket to fit the fascia, record that detail before the metal is ordered.",
     "gutter_guards": "One place to check after leaves fall is the Elizabethville porch gutter below an upper leader. Watch whether water spreads across the whole cover or arrives in a narrow stream that skips the opening. The area under the stream may need a different treatment from the rest of the guard run.\n\nAsk the installer to explain how that corner can be reached later. A short, removable section over an outlet gives you a way to clear it and look for slow flow during the next rain."
+  },
+  {
+    "name": "Berrysburg",
+    "slug": "berrysburg-pa",
+    "county": "dauphin",
+    "kind": "borough",
+    "zips": [
+      "17005",
+      "17023"
+    ],
+    "neighbors": [
+      "millersburg-pa",
+      "halifax-pa",
+      "west-hanover-township-pa"
+    ],
+    "meta": {
+      "town": "Roofing, siding, windows, and gutters in Berrysburg, PA. Get a written scope around the features of your house.",
+      "roofing": "Roofing in Berrysburg, PA. Compare roof replacement details before choosing materials.",
+      "roof_repair": "Roof repair in Berrysburg, PA. Trace water entry and get a written scope for the repair.",
+      "siding": "Siding in Berrysburg, PA. Review cladding, trim, and the drainage behind them.",
+      "windows": "Window replacement in Berrysburg, PA. Compare how new units fit and drain in existing openings.",
+      "gutters": "Gutters in Berrysburg, PA. Plan gutter outlets and where downspouts will discharge.",
+      "gutter_guards": "Gutter guards in Berrysburg, PA. Check fit at the roof edge and access for maintenance."
+    },
+    "research": {
+      "housing": {
+        "units": 123,
+        "units_moe": 32,
+        "median_year": 1938,
+        "pct_detached": 78,
+        "pct_attached": 4,
+        "pct_pre1939": 59,
+        "detached": 96,
+        "attached": 5,
+        "older": 73
+      },
+      "scope": "Berrysburg",
+      "permit": "For exterior work in Berrysburg, check with Berrysburg Borough about approvals before changing framing, window openings, or the roofline.",
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=16000US4205856",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/1/query?where=GEOID%3D%274204305856%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/PUMA_TAD_TAZ_UGA_ZCTA/MapServer/2",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.dauphincounty.gov/about-the-county/municipalities"
+      ]
+    },
+    "town": "If your house has a low porch roof below the main eave, price the two slopes together. A taller gutter or thicker roof edge can change where the porch sheds water and how the window trim below it dries. A sketch of the front elevation can show where the porch gutter ends relative to each window.\n\nThe housing figures cover Berrysburg Borough in Dauphin County.",
+    "roofing": "On a house with original plank decking, have the roofer look for widened gaps and old nail splits before specifying fasteners. Photograph the areas that need new boards so the decking charge can be checked after tear-off. Ask whether the eave needs wider boards to hold the edge metal.",
+    "roof_repair": "When a stain at an upstairs ceiling follows a chimney, check the back of the chimney and the mortar above the roof first. The rain path may continue behind an otherwise sound metal apron. Include a photo of the upper mortar joints in the repair notes.",
+    "siding": "Where wood siding ends against an older stone foundation, check the first board and the sill behind it for decay. Show the proposed bottom edge on the estimate so exposed foundation vents stay open. Check whether the siding corner has already been packed with mortar.",
+    "windows": "A house with sash-weight pockets may still leak air beside a new insert. Before choosing how to replace the window, ask whether those pockets can be sealed and whether the original casing can be saved. The old weight openings may be accessible after removing only the stops.",
+    "gutters": "Set a new porch outlet where a downspout can pass the railing without emptying onto the bottom step. If the line has to cross a walk, compare routing it along the house with using a drain with a visible outlet farther downhill. Leave enough clearance to remove the porch rail without bending the leader.",
+    "gutter_guards": "Check a guard sample on the existing metal before replacing anything. An uneven porch eave can leave the front of the cover unsupported, so identify the low brackets and straighten the run before measuring the cover."
+  },
+  {
+    "name": "Colonial Park",
+    "slug": "colonial-park-pa",
+    "county": "dauphin",
+    "kind": "CDP in Lower Paxton Township",
+    "zips": [
+      "17109",
+      "17112",
+      "17111"
+    ],
+    "neighbors": [
+      "lower-paxton-township-pa",
+      "penbrook-pa",
+      "paxtang-pa"
+    ],
+    "meta": {
+      "town": "Roofing, siding, windows, and gutters in Colonial Park, PA. Get a written scope around the features of your house.",
+      "roofing": "Roofing in Colonial Park, PA. Compare roof replacement details before choosing materials.",
+      "roof_repair": "Roof repair in Colonial Park, PA. Trace water entry and get a written scope for the repair.",
+      "siding": "Siding in Colonial Park, PA. Review cladding, trim, and the drainage behind them.",
+      "windows": "Window replacement in Colonial Park, PA. Compare how new units fit and drain in existing openings.",
+      "gutters": "Gutters in Colonial Park, PA. Plan gutter outlets and where downspouts will discharge.",
+      "gutter_guards": "Gutter guards in Colonial Park, PA. Check fit at the roof edge and access for maintenance."
+    },
+    "research": {
+      "housing": {
+        "units": 7439,
+        "units_moe": 516,
+        "median_year": 1969,
+        "pct_detached": 45,
+        "pct_attached": 4,
+        "pct_pre1939": 9,
+        "detached": 3365,
+        "attached": 314,
+        "older": 654
+      },
+      "scope": "the Colonial Park Census-designated place",
+      "permit": "For exterior work in Colonial Park, check with Lower Paxton Township about approvals before changing framing, window openings, or the roofline.",
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=16000US4215328",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/5/query?where=GEOID%3D%274215328%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/PUMA_TAD_TAZ_UGA_ZCTA/MapServer/2",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.dauphincounty.gov/about-the-county/municipalities"
+      ]
+    },
+    "town": "Detached homes and buildings with several units are both represented in this Census community. On a property with a projecting garage, trace the garage roof and the exterior wall together before deciding which part belongs in the scope.\n\nThe housing figures describe the Census-designated place of Colonial Park in Dauphin County.",
+    "roofing": "During replacement on a split roofline, compare the attic space over the main rooms with the one over the garage. Identify which section has a usable eave intake before ordering a ridge vent for the entire house.",
+    "roof_repair": "When paint peels along the drywall beside the garage, follow the flashing from the roof edge toward the wall. One missing diverter can soak the corner where the gutter ends even when the shingles above are intact.",
+    "siding": "A shallow garage return leaves little room for siding trim and a gutter end cap. Ask the installer to draw the joint and show how the flashing extends far enough to move runoff past the wall.",
+    "windows": "At a double window above the garage, confirm the condition of the support underneath the center mullion before sizing a replacement. Movement there can make both windows hard to operate even when the outer frame looks straight.",
+    "gutters": "If runoff reaches a driveway seam, test whether water continues toward the garage when the leader is flowing. A better gutter layout may keep the outlet in place and change the route below it. Look for a low spot where driveway runoff collects near the garage threshold.",
+    "gutter_guards": "A garage valley can send a broad sheet of water onto one short guard section. Make the test location part of the discussion and check whether the cover accepts the flow without letting it run down the garage face."
+  },
+  {
+    "name": "Conewago Township",
+    "slug": "conewago-township-dauphin-county-pa",
+    "county": "dauphin",
+    "kind": "township",
+    "zips": [
+      "17022",
+      "17033"
+    ],
+    "neighbors": [
+      "derry-township-pa",
+      "hershey-pa",
+      "middletown-pa"
+    ],
+    "meta": {
+      "town": "Roofing, siding, windows, and gutters in Conewago Township, PA (Dauphin County). Get a written scope around the features of your house.",
+      "roofing": "Roofing in Conewago Township, PA (Dauphin County). Compare roof replacement details before choosing materials.",
+      "roof_repair": "Roof repair in Conewago Township, PA (Dauphin County). Trace water entry and get a written scope for the repair.",
+      "siding": "Siding in Conewago Township, PA (Dauphin County). Review cladding, trim, and the drainage behind them.",
+      "windows": "Window replacement in Conewago Township, PA (Dauphin County). Compare how new units fit and drain in existing openings.",
+      "gutters": "Gutters in Conewago Township, PA (Dauphin County). Plan gutter outlets and where downspouts will discharge.",
+      "gutter_guards": "Gutter guards in Conewago Township, PA (Dauphin County). Check fit at the roof edge and access for maintenance."
+    },
+    "research": {
+      "housing": {
+        "units": 1223,
+        "units_moe": 74,
+        "median_year": 1978,
+        "pct_detached": 82,
+        "pct_attached": 6,
+        "pct_pre1939": 14,
+        "detached": 1008,
+        "attached": 75,
+        "older": 177
+      },
+      "scope": "Conewago Township in Dauphin County",
+      "permit": "For exterior work in Conewago Township, check with Conewago Township about approvals before changing framing, window openings, or the roofline.",
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=06000US4204315640",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/1/query?where=GEOID%3D%274204315640%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/PUMA_TAD_TAZ_UGA_ZCTA/MapServer/2",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.dauphincounty.gov/about-the-county/municipalities"
+      ]
+    },
+    "town": "On a detached house with a rear addition, decide whether the new and old walls drain independently. That question can keep a small roof joint from being left between two contracts when the siding and roof are both due.\n\nThe housing figures cover Conewago Township in Dauphin County.",
+    "roofing": "Include a roof deck inspection where an addition changed the original line of rafters. A visible dip near the joint deserves an explanation and a written plan for any preparation before shingles are set.",
+    "roof_repair": "Start at the upper end of the roof where it meets the addition wall. If the stain appears during sideways rain, look for gaps in the step flashing where the wall changes material above the wet spot.",
+    "siding": "Check the joint between the older cladding and the wider trim used on an addition. Specify which side laps over the other so that meltwater and rain can leave the assembly without crossing into the corner.",
+    "windows": "Before repairing the trim on a wide rear window, look at the sill from both sides of the opening. A replacement with an integral flange can require access to more of the wall than a frame insert.",
+    "gutters": "Where the original and added eaves are at different heights, follow the discharge from each roof in a rain. One gutter may be functioning while the extension below it fills faster than its outlet can drain.",
+    "gutter_guards": "Ask how often the guard will need to be opened on the back elevation. If the only access is from a narrow deck, it may make sense to place the removable section farther along the trough."
+  },
+  {
+    "name": "Dauphin",
+    "slug": "dauphin-pa",
+    "county": "dauphin",
+    "kind": "borough",
+    "zips": [
+      "17018"
+    ],
+    "neighbors": [
+      "susquehanna-township-pa",
+      "halifax-pa",
+      "harrisburg-pa"
+    ],
+    "meta": {
+      "town": "Roofing, siding, windows, and gutters in Dauphin, PA. Get a written scope around the features of your house.",
+      "roofing": "Roofing in Dauphin, PA. Compare roof replacement details before choosing materials.",
+      "roof_repair": "Roof repair in Dauphin, PA. Trace water entry and get a written scope for the repair.",
+      "siding": "Siding in Dauphin, PA. Review cladding, trim, and the drainage behind them.",
+      "windows": "Window replacement in Dauphin, PA. Compare how new units fit and drain in existing openings.",
+      "gutters": "Gutters in Dauphin, PA. Plan gutter outlets and where downspouts will discharge.",
+      "gutter_guards": "Gutter guards in Dauphin, PA. Check fit at the roof edge and access for maintenance."
+    },
+    "research": {
+      "housing": {
+        "units": 555,
+        "units_moe": 157,
+        "median_year": 1947,
+        "pct_detached": 81,
+        "pct_attached": 1,
+        "pct_pre1939": 38,
+        "detached": 449,
+        "attached": 3,
+        "older": 213
+      },
+      "scope": "Dauphin",
+      "permit": "For exterior work in Dauphin, check with Dauphin Borough about approvals before changing framing, window openings, or the roofline.",
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=16000US4218272",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/1/query?where=GEOID%3D%274204318272%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/PUMA_TAD_TAZ_UGA_ZCTA/MapServer/2",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.dauphincounty.gov/about-the-county/municipalities"
+      ]
+    },
+    "town": "Where an older house has a side wing, treat the wing as a separate exterior assembly until its roof and window heights have been measured. That helps keep a narrow trim detail from determining the scope of a much larger job.\n\nThe housing figures cover Dauphin Borough in Dauphin County.",
+    "roofing": "On a reroof that includes a side wing, ask how the crew will transition the roof covering across the change in slope. Take photos of the existing joint and note how much wall siding may need to come off.",
+    "roof_repair": "A brown line along a ceiling joist may appear well away from the opening where rain got in. Have the roofer map the stain back up the framing before deciding to lift shingles directly above it. Map any darkened deck seams on the same roof sketch used for the repair.",
+    "siding": "If the side wing has different cladding than the original house, inspect how their corner pieces are fastened. Replacing the newer material may be enough when the older corner still sheds water and gives the new trim a stable edge.",
+    "windows": "For high windows on an older gable, measure access and opening depth as part of the estimate. Ask whether the installer can rebuild a worn exterior sill while keeping the original interior plaster and casing around the opening. Check each sill end from outside.",
+    "gutters": "Walk the route from a side-wing gutter to the ground outlet before selecting the downspout size. Two elbows close together can make it difficult to reach a blockage that looks like an undersized gutter when you only watch the trough from the ground.",
+    "gutter_guards": "Before attaching covers to a narrow eave, confirm where the roof projects over the trough. A long projection can leave very little opening for a cover once the installer accounts for the fasteners and gutter lip."
+  },
+  {
+    "name": "East Hanover Township",
+    "slug": "east-hanover-township-pa",
+    "county": "dauphin",
+    "kind": "township",
+    "zips": [
+      "17112",
+      "17028",
+      "17036",
+      "17078",
+      "17033"
+    ],
+    "neighbors": [
+      "west-hanover-township-pa",
+      "linglestown-pa",
+      "hershey-pa"
+    ],
+    "meta": {
+      "town": "Roofing, siding, windows, and gutters in East Hanover Township, PA. Get a written scope around the features of your house.",
+      "roofing": "Roofing in East Hanover Township, PA. Compare roof replacement details before choosing materials.",
+      "roof_repair": "Roof repair in East Hanover Township, PA. Trace water entry and get a written scope for the repair.",
+      "siding": "Siding in East Hanover Township, PA. Review cladding, trim, and the drainage behind them.",
+      "windows": "Window replacement in East Hanover Township, PA. Compare how new units fit and drain in existing openings.",
+      "gutters": "Gutters in East Hanover Township, PA. Plan gutter outlets and where downspouts will discharge.",
+      "gutter_guards": "Gutter guards in East Hanover Township, PA. Check fit at the roof edge and access for maintenance."
+    },
+    "research": {
+      "housing": {
+        "units": 2471,
+        "units_moe": 202,
+        "median_year": 1987,
+        "pct_detached": 69,
+        "pct_attached": 8,
+        "pct_pre1939": 10,
+        "detached": 1708,
+        "attached": 196,
+        "older": 243
+      },
+      "scope": "East Hanover Township",
+      "permit": "For exterior work in East Hanover Township, check with East Hanover Township about approvals before changing framing, window openings, or the roofline.",
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=06000US4204321208",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/1/query?where=GEOID%3D%274204321208%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/PUMA_TAD_TAZ_UGA_ZCTA/MapServer/2",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.dauphincounty.gov/about-the-county/municipalities"
+      ]
+    },
+    "town": "An exterior project on a detached house can have several different trouble spots even when a single roof covers them. Follow the water past the garage, entrance, and foundation before grouping those repairs under one estimate.\n\nThe housing figures cover East Hanover Township in Dauphin County.",
+    "roofing": "A roof with a wide central ridge can still have short, isolated attic bays. Ask which bays connect to the ridge and how intake will be provided at their lower edges before paying for continuous exhaust.",
+    "roof_repair": "A drip at the center of a covered entry can travel down a seam from the upper corner. Identify the weather conditions that cause the leak and ask the roofer to inspect that seam while the area is dry.",
+    "siding": "If replacing siding beside a garage door, discuss the thickness of the new panels and the depth left for trim. The bottom of that trim needs room to dry above pavement that can stay wet.",
+    "windows": "A replacement picture window can need different support than two separate units. Have the installer measure the width, verify the framing at each side, and state where the heavy glass will bear on the existing opening.",
+    "gutters": "On an eave above a garage apron, lay out the downspout so a parked car leaves room to service it. A short extra run along the fascia may be worthwhile if it moves the outlet clear of traffic.",
+    "gutter_guards": "Compare a cover where the gutter is straight with a test section around a corner. Watch for a high seam at the miter that backs up water and collects debris even after the main run has been covered."
+  },
+  {
+    "name": "Gratz",
+    "slug": "gratz-pa",
+    "county": "dauphin",
+    "kind": "borough",
+    "zips": [
+      "17048",
+      "17030"
+    ],
+    "neighbors": [
+      "millersburg-pa",
+      "halifax-pa",
+      "west-hanover-township-pa"
+    ],
+    "meta": {
+      "town": "Roofing, siding, windows, and gutters in Gratz, PA. Get a written scope around the features of your house.",
+      "roofing": "Roofing in Gratz, PA. Compare roof replacement details before choosing materials.",
+      "roof_repair": "Roof repair in Gratz, PA. Trace water entry and get a written scope for the repair.",
+      "siding": "Siding in Gratz, PA. Review cladding, trim, and the drainage behind them.",
+      "windows": "Window replacement in Gratz, PA. Compare how new units fit and drain in existing openings.",
+      "gutters": "Gutters in Gratz, PA. Plan gutter outlets and where downspouts will discharge.",
+      "gutter_guards": "Gutter guards in Gratz, PA. Check fit at the roof edge and access for maintenance."
+    },
+    "research": {
+      "housing": {
+        "units": 443,
+        "units_moe": 195,
+        "median_year": 1938,
+        "pct_detached": 74,
+        "pct_attached": 8,
+        "pct_pre1939": 64,
+        "detached": 327,
+        "attached": 35,
+        "older": 283
+      },
+      "scope": "Gratz",
+      "permit": "For exterior work in Gratz, check with Gratz Borough about approvals before changing framing, window openings, or the roofline.",
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=16000US4230600",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/1/query?where=GEOID%3D%274204330600%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/PUMA_TAD_TAZ_UGA_ZCTA/MapServer/2",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.dauphincounty.gov/about-the-county/municipalities"
+      ]
+    },
+    "town": "On an earlier house with a shallow bay roof, compare the roof edge, upper sash trim, and sill before choosing finishes. Each detail can account for a damp wall beneath the bay, and the same stain can survive piecemeal repairs. Have the estimator mark which bay details can open for inspection without removing original trim.\n\nThe housing figures cover Gratz Borough in Dauphin County.",
+    "roofing": "A small metal bay roof may use a different edge and fastening detail from the main roof. Include that section in the material list and ask what will happen where the metal turns up the wall. Have the roofer identify where the bay roof fastens to the wall framing.",
+    "roof_repair": "Look for a loose back edge on a bay roof before sealing cracks around its windows. When rain is driven against the wall, water can run down the enclosure and show up at the sill several feet away. Inspect the end of the bay's metal cap before replacing any window seal.",
+    "siding": "If exterior boards meet carved or profiled trim, make a sketch of the pieces that are part of the original opening. This gives a siding crew a way to price repairs around the trim without assuming it all comes off.",
+    "windows": "Measure how far the bay's stools project indoors and check whether any sag is visible at the outside sill. A full-frame estimate should describe the support below the opening and what happens to the side returns. The depth of the bay frame can also determine where the interior trim lands.",
+    "gutters": "A small front roof can release water right along a window unless its gutter ends are planned precisely. Check whether there is a route from the bay to a downspout that can stay clear of the siding trim. Draw the elbow clearances before choosing an outlet beside the bay.",
+    "gutter_guards": "Show the installer each change in direction on a bay gutter before selecting a guard profile. Three small pieces around a bay need solid joins and a way to get at the exposed ends after leaves collect."
+  },
+  {
+    "name": "Halifax Township",
+    "slug": "halifax-township-pa",
+    "county": "dauphin",
+    "kind": "township",
+    "zips": [
+      "17032"
+    ],
+    "neighbors": [
+      "halifax-pa",
+      "millersburg-pa",
+      "linglestown-pa"
+    ],
+    "meta": {
+      "town": "Roofing, siding, windows, and gutters in Halifax Township, PA. Get a written scope around the features of your house.",
+      "roofing": "Roofing in Halifax Township, PA. Compare roof replacement details before choosing materials.",
+      "roof_repair": "Roof repair in Halifax Township, PA. Trace water entry and get a written scope for the repair.",
+      "siding": "Siding in Halifax Township, PA. Review cladding, trim, and the drainage behind them.",
+      "windows": "Window replacement in Halifax Township, PA. Compare how new units fit and drain in existing openings.",
+      "gutters": "Gutters in Halifax Township, PA. Plan gutter outlets and where downspouts will discharge.",
+      "gutter_guards": "Gutter guards in Halifax Township, PA. Check fit at the roof edge and access for maintenance."
+    },
+    "research": {
+      "housing": {
+        "units": 1463,
+        "units_moe": 150,
+        "median_year": 1980,
+        "pct_detached": 77,
+        "pct_attached": 1,
+        "pct_pre1939": 16,
+        "detached": 1126,
+        "attached": 12,
+        "older": 229
+      },
+      "scope": "Halifax Township",
+      "permit": "For exterior work in Halifax Township, check with Halifax Township about approvals before changing framing, window openings, or the roofline.",
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=06000US4204332040",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/1/query?where=GEOID%3D%274204332040%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/PUMA_TAD_TAZ_UGA_ZCTA/MapServer/2",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.dauphincounty.gov/about-the-county/municipalities"
+      ]
+    },
+    "town": "Check a detached house in sections when the driveway meets the garage below a higher main roof. The same eave can protect a doorway, feed a lower trough, and determine where siding needs extra clearance.\n\nThe housing figures cover Halifax Township in Dauphin County.",
+    "roofing": "At the upper roof, measure how far the drip edge clears the fascia and locate every point where shingle runoff drops onto a lower plane. Ask the roofer to show in writing how those lower surfaces will receive it.",
+    "roof_repair": "Photograph the location of a leak relative to a roof valley and compare it with the outside plan. If the stain is under the end of the valley, inspect the underlayment and water path between the two roof planes.",
+    "siding": "Before adding siding over a wall that backs onto a slope, look for splash staining near grade. Define where the bottom edge will stop and what material will protect the exposed wall below it.",
+    "windows": "For a walkout-level remodel, ask about the depth of the masonry or framed wall before ordering replacements. Different depths can change trim and sill drainage even when the original windows look alike from the yard. Bring photos of the inside trim.",
+    "gutters": "Consider a long leader separately from the length of gutter that feeds it. If you find a past extension stuck into a downhill drain, test that old connection before paying for a new run above it. Locate that drain's outlet and photograph the existing transition at grade.",
+    "gutter_guards": "If a trough bends where it passes the garage, look at the support under each proposed seam in the cover. A cover that flexes above the bend can lift or collect fine debris before the rest of the run shows a problem."
+  },
+  {
+    "name": "Lawnton",
+    "slug": "lawnton-pa",
+    "county": "dauphin",
+    "kind": "CDP in Swatara Township",
+    "zips": [
+      "17111"
+    ],
+    "neighbors": [
+      "swatara-township-pa",
+      "paxtang-pa",
+      "penbrook-pa"
+    ],
+    "meta": {
+      "town": "Roofing, siding, windows, and gutters in Lawnton, PA. Get a written scope around the features of your house.",
+      "roofing": "Roofing in Lawnton, PA. Compare roof replacement details before choosing materials.",
+      "roof_repair": "Roof repair in Lawnton, PA. Trace water entry and get a written scope for the repair.",
+      "siding": "Siding in Lawnton, PA. Review cladding, trim, and the drainage behind them.",
+      "windows": "Window replacement in Lawnton, PA. Compare how new units fit and drain in existing openings.",
+      "gutters": "Gutters in Lawnton, PA. Plan gutter outlets and where downspouts will discharge.",
+      "gutter_guards": "Gutter guards in Lawnton, PA. Check fit at the roof edge and access for maintenance."
+    },
+    "research": {
+      "housing": {
+        "units": 1959,
+        "units_moe": 249,
+        "median_year": 1976,
+        "pct_detached": 60,
+        "pct_attached": 11,
+        "pct_pre1939": 3,
+        "detached": 1185,
+        "attached": 225,
+        "older": 63
+      },
+      "scope": "the Lawnton Census-designated place",
+      "permit": "For exterior work in Lawnton, check with Swatara Township about approvals before changing framing, window openings, or the roofline.",
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=16000US4241944",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/5/query?where=GEOID%3D%274241944%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/PUMA_TAD_TAZ_UGA_ZCTA/MapServer/2",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.dauphincounty.gov/about-the-county/municipalities"
+      ]
+    },
+    "town": "A detached home can have more than one wall depth after a garage or living space has been enclosed. Take the differences into account when comparing what a roof or siding quote includes around the old opening.\n\nThe housing figures describe the Census-designated place of Lawnton in Dauphin County.",
+    "roofing": "At the edge of an enclosed carport, find out if the shallow roof shares framing with the higher house. The deck and underlayment schedule should follow the measured slope at that edge instead of relying on the main roof specification.",
+    "roof_repair": "If a small ceiling stain appears under a plumbing stack when the rain is coming from one side, examine the boot seam facing that direction. Include the shingles around the boot in the inspection so the patch can be priced accurately.",
+    "siding": "A former vehicle opening can leave a broad framed patch beneath continuous siding. Ask whether the wall sheathing is flush across the patch and how the replacement cladding will be kept flat at that transition.",
+    "windows": "Take rough opening measurements on both sides of an enclosed porch where windows seem to match. A quote that assumes all the openings are square can miss the shimming or sill work needed at one end.",
+    "gutters": "A downspout next to a narrow front walk should have a defined destination beyond the paving. Test whether the elbow sends water sideways during a rain and see whether the discharge can stay clear of pedestrian space. Check whether a longer outlet can follow the edge of the walk.",
+    "gutter_guards": "At a short roof edge above an entrance, a shallow guard may have limited space to slope toward the front. Have the contractor show how the piece rests on the gutter before deciding how to cover the other elevations."
+  },
+  {
+    "name": "Londonderry Township",
+    "slug": "londonderry-township-pa",
+    "county": "dauphin",
+    "kind": "township",
+    "zips": [
+      "17057",
+      "17022",
+      "17036"
+    ],
+    "neighbors": [
+      "middletown-pa",
+      "lower-swatara-township-pa",
+      "highspire-pa"
+    ],
+    "meta": {
+      "town": "Roofing, siding, windows, and gutters in Londonderry Township, PA. Get a written scope around the features of your house.",
+      "roofing": "Roofing in Londonderry Township, PA. Compare roof replacement details before choosing materials.",
+      "roof_repair": "Roof repair in Londonderry Township, PA. Trace water entry and get a written scope for the repair.",
+      "siding": "Siding in Londonderry Township, PA. Review cladding, trim, and the drainage behind them.",
+      "windows": "Window replacement in Londonderry Township, PA. Compare how new units fit and drain in existing openings.",
+      "gutters": "Gutters in Londonderry Township, PA. Plan gutter outlets and where downspouts will discharge.",
+      "gutter_guards": "Gutter guards in Londonderry Township, PA. Check fit at the roof edge and access for maintenance."
+    },
+    "research": {
+      "housing": {
+        "units": 1975,
+        "units_moe": 224,
+        "median_year": 1978,
+        "pct_detached": 82,
+        "pct_attached": 2,
+        "pct_pre1939": 6,
+        "detached": 1612,
+        "attached": 39,
+        "older": 115
+      },
+      "scope": "Londonderry Township",
+      "permit": "For exterior work in Londonderry Township, check with Londonderry Township about approvals before changing framing, window openings, or the roofline.",
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=06000US4204344464",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/1/query?where=GEOID%3D%274204344464%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/PUMA_TAD_TAZ_UGA_ZCTA/MapServer/2",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.dauphincounty.gov/about-the-county/municipalities"
+      ]
+    },
+    "town": "When exterior bids cover a house and an attached garage, ask contractors to identify the related work line by line. A roof-to-wall repair may involve the garage shingles, the wall above, and a gutter outlet below.\n\nThe housing figures cover Londonderry Township in Dauphin County.",
+    "roofing": "On a gable with an attached garage, determine whether the attic air can move through the joining wall. Record where the eave and ridge will be vented and where a separate attic section needs its own plan.",
+    "roof_repair": "If water appears near the garage door mechanism, look along the header and the framing above before treating the door seal. Wind-driven rain at the roof junction can reach the header from a point well to one side.",
+    "siding": "Check how the trim wraps around the wall where a garage bumps out. Measure the exposed edge and show how a new siding corner will keep the bottom of the trim away from the concrete.",
+    "windows": "For a high bathroom window, compare a new unit's privacy glass and sash operation with the depth of the old frame. Taller exterior trim can affect how much light still reaches the room. Compare the privacy glass after dark with the bathroom light on.",
+    "gutters": "Before ordering seamless gutters, draw the two outlets nearest the driveway and check lengths below them. That lets you compare a single route away from the foundation with separate discharges serving each roof. Include the clearance needed for the garage apron and any side gates.",
+    "gutter_guards": "A heavy shade line on one elevation can keep fine debris wet against a screen. Look at how that material can be brushed off from safe access, and decide whether a short run beside the garage should use a different profile."
+  },
+  {
+    "name": "Lykens",
+    "slug": "lykens-pa",
+    "county": "dauphin",
+    "kind": "borough",
+    "zips": [
+      "17048"
+    ],
+    "neighbors": [
+      "millersburg-pa",
+      "halifax-pa",
+      "west-hanover-township-pa"
+    ],
+    "meta": {
+      "town": "Roofing, siding, windows, and gutters in Lykens, PA. Get a written scope around the features of your house.",
+      "roofing": "Roofing in Lykens, PA. Compare roof replacement details before choosing materials.",
+      "roof_repair": "Roof repair in Lykens, PA. Trace water entry and get a written scope for the repair.",
+      "siding": "Siding in Lykens, PA. Review cladding, trim, and the drainage behind them.",
+      "windows": "Window replacement in Lykens, PA. Compare how new units fit and drain in existing openings.",
+      "gutters": "Gutters in Lykens, PA. Plan gutter outlets and where downspouts will discharge.",
+      "gutter_guards": "Gutter guards in Lykens, PA. Check fit at the roof edge and access for maintenance."
+    },
+    "research": {
+      "housing": {
+        "units": 970,
+        "units_moe": 180,
+        "median_year": 1938,
+        "pct_detached": 60,
+        "pct_attached": 20,
+        "pct_pre1939": 56,
+        "detached": 580,
+        "attached": 198,
+        "older": 541
+      },
+      "scope": "Lykens",
+      "permit": "For exterior work in Lykens, check with Lykens Borough about approvals before changing framing, window openings, or the roofline.",
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=16000US4245592",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/1/query?where=GEOID%3D%274204345592%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/PUMA_TAD_TAZ_UGA_ZCTA/MapServer/2",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.dauphincounty.gov/about-the-county/municipalities"
+      ]
+    },
+    "town": "On a house with an older front elevation, give the replacement crews a common drawing for the porch, window openings, and upper eave. Thin clearances make it easy for one change to interfere with a detail someone else is pricing. Ask which portions of the front cornice need to be removed and which can be left in place.\n\nThe housing figures cover Lykens Borough in Dauphin County.",
+    "roofing": "Before selecting shingles on a house with more than one masonry stack, inventory the flashings separately. One stack may have good counterflashing while another needs masonry work before roof work can be completed. Ask whether the masonry cap needs work before access to the upper roof is removed.",
+    "roof_repair": "If water shows up beneath a second-floor window during rain, examine the small roof above the window as well as the sill. Find out whether the sidewall flashing runs behind the trim to the end of the roof. Look at the underside of the upper sill for water traveling along the trim.",
+    "siding": "With attached houses, confirm where the siding and trim terminate at the party line. A margin that is backed and flashed can allow the project to end cleanly without changing the existing finish on the adjacent exterior. Record where the adjacent wall begins.",
+    "windows": "Check the wood beneath an upper sash before ordering a replacement with thicker jambs. On an older opening, an insert that keeps the outside trim may still reduce the view and the clear opening indoors. Measure each sash channel before trying to match replacement units across the front.",
+    "gutters": "A downspout moved even a short distance toward another entrance on a shared elevation can change whose sidewalk sees the runoff. Verify the property line and the existing outlet before the gutter is cut for a new drop. Draw the new route beside the existing property line and porch piers.",
+    "gutter_guards": "For a shared or closely spaced porch edge, identify which part of the gutter is on the property before ordering a cover. Ask how either owner could reach the outlet if small debris passes through."
+  },
+  {
+    "name": "Middle Paxton Township",
+    "slug": "middle-paxton-township-pa",
+    "county": "dauphin",
+    "kind": "township",
+    "zips": [
+      "17018",
+      "17112",
+      "17110"
+    ],
+    "neighbors": [
+      "halifax-pa",
+      "susquehanna-township-pa",
+      "linglestown-pa"
+    ],
+    "meta": {
+      "town": "Roofing, siding, windows, and gutters in Middle Paxton Township, PA. Get a written scope around the features of your house.",
+      "roofing": "Roofing in Middle Paxton Township, PA. Compare roof replacement details before choosing materials.",
+      "roof_repair": "Roof repair in Middle Paxton Township, PA. Trace water entry and get a written scope for the repair.",
+      "siding": "Siding in Middle Paxton Township, PA. Review cladding, trim, and the drainage behind them.",
+      "windows": "Window replacement in Middle Paxton Township, PA. Compare how new units fit and drain in existing openings.",
+      "gutters": "Gutters in Middle Paxton Township, PA. Plan gutter outlets and where downspouts will discharge.",
+      "gutter_guards": "Gutter guards in Middle Paxton Township, PA. Check fit at the roof edge and access for maintenance."
+    },
+    "research": {
+      "housing": {
+        "units": 2507,
+        "units_moe": 189,
+        "median_year": 1976,
+        "pct_detached": 91,
+        "pct_attached": 2,
+        "pct_pre1939": 8,
+        "detached": 2275,
+        "attached": 53,
+        "older": 200
+      },
+      "scope": "Middle Paxton Township",
+      "permit": "For exterior work in Middle Paxton Township, check with Middle Paxton Township about approvals before changing framing, window openings, or the roofline.",
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=06000US4204349040",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/1/query?where=GEOID%3D%274204349040%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/PUMA_TAD_TAZ_UGA_ZCTA/MapServer/2",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.dauphincounty.gov/about-the-county/municipalities"
+      ]
+    },
+    "town": "On a detached house with two drainage elevations, compare a roof or gutter proposal with the grade below the house. The cheapest outlet to reach from the eave may put the discharge in the worst place for the foundation.\n\nThe housing figures cover Middle Paxton Township in Dauphin County.",
+    "roofing": "Locate changes in pitch between the back roof and a walkout-level extension. Ask the roofer to note where material choices and underlayment change so you can compare roof bids on the same sections.",
+    "roof_repair": "A ceiling mark on the low side of a house can come from water that is tracking across a roof deck joint. Request photographs of nearby penetrations and wet sheathing before choosing how large the repair should be.",
+    "siding": "On a wall with a sloped foundation line, pick the siding termination from the wettest part of the grade. An even visual line may still require different clearance details at each end of the wall.",
+    "windows": "If you want a deep sill on a walkout-level window, review where its exterior drainage will emerge. Ask about framing depth and the room left below the sill before picking a frame type.",
+    "gutters": "Lay out downspouts against the fall of the lot and see where overflow could cross steps. A longer leader can be worth pricing if it avoids sending roof water along the base of a retaining wall.",
+    "gutter_guards": "A guard on the lower gutter should be evaluated while the upper outlet is running. If the stream hits only one part of the cover, ask whether spreading or redirecting that discharge is feasible."
+  },
+  {
+    "name": "Paxtonia",
+    "slug": "paxtonia-pa",
+    "county": "dauphin",
+    "kind": "CDP in Lower Paxton Township",
+    "zips": [
+      "17112"
+    ],
+    "neighbors": [
+      "lower-paxton-township-pa",
+      "linglestown-pa",
+      "west-hanover-township-pa"
+    ],
+    "meta": {
+      "town": "Roofing, siding, windows, and gutters in Paxtonia, PA. Get a written scope around the features of your house.",
+      "roofing": "Roofing in Paxtonia, PA. Compare roof replacement details before choosing materials.",
+      "roof_repair": "Roof repair in Paxtonia, PA. Trace water entry and get a written scope for the repair.",
+      "siding": "Siding in Paxtonia, PA. Review cladding, trim, and the drainage behind them.",
+      "windows": "Window replacement in Paxtonia, PA. Compare how new units fit and drain in existing openings.",
+      "gutters": "Gutters in Paxtonia, PA. Plan gutter outlets and where downspouts will discharge.",
+      "gutter_guards": "Gutter guards in Paxtonia, PA. Check fit at the roof edge and access for maintenance."
+    },
+    "research": {
+      "housing": {
+        "units": 1896,
+        "units_moe": 345,
+        "median_year": 1975,
+        "pct_detached": 65,
+        "pct_attached": 8,
+        "pct_pre1939": 9,
+        "detached": 1237,
+        "attached": 158,
+        "older": 166
+      },
+      "scope": "the Paxtonia Census-designated place",
+      "permit": "For exterior work in Paxtonia, check with Lower Paxton Township about approvals before changing framing, window openings, or the roofline.",
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=16000US4258528",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/5/query?where=GEOID%3D%274258528%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/PUMA_TAD_TAZ_UGA_ZCTA/MapServer/2",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.dauphincounty.gov/about-the-county/municipalities"
+      ]
+    },
+    "town": "When a house has both older openings and a later garage bay, schedule the roof and trim inspections together. The measurements can show which changes can be made independently and which depend on the order of the work.\n\nThe housing figures describe the Census-designated place of Paxtonia in Dauphin County.",
+    "roofing": "On a roof with a clipped gable or other short ridge, verify that the available exhaust area is adequate before ordering ridge material. Ask how the installer will balance it with the usable intake along each eave.",
+    "roof_repair": "An intermittent garage leak can stem from the nails holding a roof vent as well as the cap above it. Ask the inspector to look for raised fasteners and brittle seals before recommending a new opening. A photograph of the vent base can help document the specific leak path.",
+    "siding": "Inspect both siding ends where a garage wall meets an attached house. If the old joint has trapped dirt or moisture, locate the path water uses to exit the trim before the new panels go on.",
+    "windows": "For an opening assembled from two windows with a shared header, check the whole rough opening before using outside trim dimensions. A new center mullion may change the glass area and the support needed below. Include the trim depth on both sides.",
+    "gutters": "On a long shallow eave, compare the existing outlet height with the fascia at the opposite end. If the gutter cannot lower enough, ask what it would take to drain the run in two directions. Show each outlet height on the sketch and mark the distance to the corner.",
+    "gutter_guards": "For a guard fitted below a short metal roof extension, ask how much of the gutter remains usable after the rear edge is set. A narrow opening at that point may need a separate cover detail."
+  },
+  {
+    "name": "Pillow",
+    "slug": "pillow-pa",
+    "county": "dauphin",
+    "kind": "borough",
+    "zips": [
+      "17080"
+    ],
+    "neighbors": [
+      "millersburg-pa",
+      "halifax-pa",
+      "west-hanover-township-pa"
+    ],
+    "meta": {
+      "town": "Roofing, siding, windows, and gutters in Pillow, PA. Get a written scope around the features of your house.",
+      "roofing": "Roofing in Pillow, PA. Compare roof replacement details before choosing materials.",
+      "roof_repair": "Roof repair in Pillow, PA. Trace water entry and get a written scope for the repair.",
+      "siding": "Siding in Pillow, PA. Review cladding, trim, and the drainage behind them.",
+      "windows": "Window replacement in Pillow, PA. Compare how new units fit and drain in existing openings.",
+      "gutters": "Gutters in Pillow, PA. Plan gutter outlets and where downspouts will discharge.",
+      "gutter_guards": "Gutter guards in Pillow, PA. Check fit at the roof edge and access for maintenance."
+    },
+    "research": {
+      "housing": {
+        "units": 115,
+        "units_moe": 27,
+        "median_year": 1938,
+        "pct_detached": 78,
+        "pct_attached": 6,
+        "pct_pre1939": 63,
+        "detached": 90,
+        "attached": 7,
+        "older": 73
+      },
+      "scope": "Pillow",
+      "permit": "For exterior work in Pillow, check with Pillow Borough about approvals before changing framing, window openings, or the roofline.",
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=16000US4260264",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/1/query?where=GEOID%3D%274204360264%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/PUMA_TAD_TAZ_UGA_ZCTA/MapServer/2",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.dauphincounty.gov/about-the-county/municipalities"
+      ]
+    },
+    "town": "A small older house may have original framing behind several layers of exterior finish. Look for the points where a porch or rear addition joins it so estimates can distinguish surface work from repairs to older wood. In the estimate, separate work on the original exterior from repairs at the newer junction.\n\nThe housing figures cover Pillow Borough in Dauphin County.",
+    "roofing": "At an original gable with plank sheathing, check the ends of the planks near the rake before ordering new trim. Splits there can leave the edge fasteners with little sound wood even on a roof that appears flat. Note any areas where an earlier repair already sistered an edge board.",
+    "roof_repair": "For a wet spot below a porch connection, inspect the wall immediately above the roof before opening the entire low slope. Past siding repairs may have covered the flashing that should carry rain away from that joint. Ask for a photo of the old flashing before the siding is closed.",
+    "siding": "Ask how exterior insulation would affect the depth of the existing window casings. On an older wall, a small increase in thickness can require new trim and an extended sill to keep drips away from the siding. Check the header trim for that clearance too.",
+    "windows": "If some windows still have storm panels, decide separately which openings need sash or sill repair. A new unit can be priced alongside repair without assuming every frame on the elevation is in the same condition. A paired opening may have one solid sill and one that needs repair.",
+    "gutters": "Where roof drainage passes a short stoop, check for stains below the old brackets. Water may be washing behind the trough if the drip edge ends above the gap rather than lapping over the back face of the metal. A rain test can show where water first leaves the roof edge.",
+    "gutter_guards": "A small gutter with irregular hanger spacing needs support before covers go on. Ask which hangers will be replaced and whether a removable cover near the end would still clear the old fascia and the outside trim."
+  },
+  {
+    "name": "Progress",
+    "slug": "progress-pa",
+    "county": "dauphin",
+    "kind": "CDP in Susquehanna Township",
+    "zips": [
+      "17109",
+      "17110"
+    ],
+    "neighbors": [
+      "penbrook-pa",
+      "paxtang-pa",
+      "susquehanna-township-pa"
+    ],
+    "meta": {
+      "town": "Roofing, siding, windows, and gutters in Progress, PA. Get a written scope around the features of your house.",
+      "roofing": "Roofing in Progress, PA. Compare roof replacement details before choosing materials.",
+      "roof_repair": "Roof repair in Progress, PA. Trace water entry and get a written scope for the repair.",
+      "siding": "Siding in Progress, PA. Review cladding, trim, and the drainage behind them.",
+      "windows": "Window replacement in Progress, PA. Compare how new units fit and drain in existing openings.",
+      "gutters": "Gutters in Progress, PA. Plan gutter outlets and where downspouts will discharge.",
+      "gutter_guards": "Gutter guards in Progress, PA. Check fit at the roof edge and access for maintenance."
+    },
+    "research": {
+      "housing": {
+        "units": 4828,
+        "units_moe": 491,
+        "median_year": 1960,
+        "pct_detached": 62,
+        "pct_attached": 3,
+        "pct_pre1939": 15,
+        "detached": 2991,
+        "attached": 142,
+        "older": 709
+      },
+      "scope": "the Progress Census-designated place",
+      "permit": "For exterior work in Progress, check with Susquehanna Township about approvals before changing framing, window openings, or the roofline.",
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=16000US4262736",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/5/query?where=GEOID%3D%274262736%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/PUMA_TAD_TAZ_UGA_ZCTA/MapServer/2",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.dauphincounty.gov/about-the-county/municipalities"
+      ]
+    },
+    "town": "When budgeting work on a mid-century house, separate later additions from finishes that may date to the original construction. You can coordinate the roof, window, and wall quotes once the contractor has identified what each area is built over.\n\nThe housing figures describe the Census-designated place of Progress in Dauphin County.",
+    "roofing": "At a roof vent on an older attic, check its condition and the location of vents added during past reroofs. Settle how exhaust will work across the attic before deciding which openings should be retained or closed.",
+    "roof_repair": "When discoloration appears beside a skylight, photograph the upper corners after rain and check the lower wall during the next dry period. Moisture that persists away from a storm may lead to a different inspection than a flashing leak.",
+    "siding": "Check the depth of the existing siding above a masonry band before choosing a replacement. That transition may need a drip edge to carry water off the ledge even if the new cladding otherwise fits.",
+    "windows": "A broad living-room window framed by narrower casements needs support along the full sill. Ask how a new assembly would be leveled and drained at the center as well as beside the two outer jambs. Check whether the center sill needs reinforcement.",
+    "gutters": "If a downspout runs beside an air-conditioning unit, check whether runoff keeps the base and nearby soil wet. Moving the bottom of the leader may be enough to protect that part of the wall. Keep the discharge path away from the service area beside the equipment.",
+    "gutter_guards": "Review how a guard will sit above a curved or uneven fascia. Ask for an installed sample where the fascia changes shape so its pitch and attachment can be judged before full installation."
+  },
+  {
+    "name": "Royalton",
+    "slug": "royalton-pa",
+    "county": "dauphin",
+    "kind": "borough",
+    "zips": [
+      "17057"
+    ],
+    "neighbors": [
+      "middletown-pa",
+      "lower-swatara-township-pa",
+      "highspire-pa"
+    ],
+    "meta": {
+      "town": "Roofing, siding, windows, and gutters in Royalton, PA. Get a written scope around the features of your house.",
+      "roofing": "Roofing in Royalton, PA. Compare roof replacement details before choosing materials.",
+      "roof_repair": "Roof repair in Royalton, PA. Trace water entry and get a written scope for the repair.",
+      "siding": "Siding in Royalton, PA. Review cladding, trim, and the drainage behind them.",
+      "windows": "Window replacement in Royalton, PA. Compare how new units fit and drain in existing openings.",
+      "gutters": "Gutters in Royalton, PA. Plan gutter outlets and where downspouts will discharge.",
+      "gutter_guards": "Gutter guards in Royalton, PA. Check fit at the roof edge and access for maintenance."
+    },
+    "research": {
+      "housing": {
+        "units": 503,
+        "units_moe": 121,
+        "median_year": 1954,
+        "pct_detached": 58,
+        "pct_attached": 30,
+        "pct_pre1939": 36,
+        "detached": 294,
+        "attached": 150,
+        "older": 179
+      },
+      "scope": "Royalton",
+      "permit": "For exterior work in Royalton, check with Royalton Borough about approvals before changing framing, window openings, or the roofline.",
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=16000US4266560",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/1/query?where=GEOID%3D%274204366560%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/PUMA_TAD_TAZ_UGA_ZCTA/MapServer/2",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.dauphincounty.gov/about-the-county/municipalities"
+      ]
+    },
+    "town": "Where attached dwellings meet detached homes, measure the property edges before planning work from roof to grade. A leader or a trim return may look like a small detail until access and drainage need to be agreed. Include a photo of the gutter outlet and the wall beside it when describing your project.\n\nThe housing figures cover Royalton Borough in Dauphin County.",
+    "roofing": "Measure to the end wall of the house before deciding how much roofing belongs in the replacement. For an attached house, include the roof edge treatment where the adjacent surface will stay in place. Inspect the edge from inside your attic if the adjoining slope limits exterior access.",
+    "roof_repair": "A leak near the shared wall deserves an inspection of the wall cap and shingle laps on your side. Ask for photographs showing whose surfaces the repair can reach and where another owner's permission would be required. Also check for staining where the shared wall meets the deck.",
+    "siding": "At the end of an attached wall, look at the narrow face where new cladding returns to the older finish. That small face can need a custom flashing piece even when the main panels use standard trim. Ask where the flashing will be visible.",
+    "windows": "When front windows open close to a walk, include sash swing and screen removal in the choice of replacement. Compare those clearances against the existing opening before paying for a unit that changes the way the room ventilates. Check where the screen can be removed safely.",
+    "gutters": "Plot the outlet on a drawing with doors, paving, and lot edges. If the first choice sheds water onto a neighboring walk, price an extension that stays inside the property or an approved connection to existing underground drainage. Record the outlet's distance from the lot edge before approving the layout.",
+    "gutter_guards": "At the end of a gutter next to another roof, ask how the installer will seal around the side of the guard without blocking the trough. Leave an accessible place to clear the last outlet."
+  },
+  {
+    "name": "Rutherford",
+    "slug": "rutherford-pa",
+    "county": "dauphin",
+    "kind": "CDP in Swatara Township",
+    "zips": [
+      "17111",
+      "17036"
+    ],
+    "neighbors": [
+      "swatara-township-pa",
+      "hummelstown-pa",
+      "paxtang-pa"
+    ],
+    "meta": {
+      "town": "Roofing, siding, windows, and gutters in Rutherford, PA. Get a written scope around the features of your house.",
+      "roofing": "Roofing in Rutherford, PA. Compare roof replacement details before choosing materials.",
+      "roof_repair": "Roof repair in Rutherford, PA. Trace water entry and get a written scope for the repair.",
+      "siding": "Siding in Rutherford, PA. Review cladding, trim, and the drainage behind them.",
+      "windows": "Window replacement in Rutherford, PA. Compare how new units fit and drain in existing openings.",
+      "gutters": "Gutters in Rutherford, PA. Plan gutter outlets and where downspouts will discharge.",
+      "gutter_guards": "Gutter guards in Rutherford, PA. Check fit at the roof edge and access for maintenance."
+    },
+    "research": {
+      "housing": {
+        "units": 2441,
+        "units_moe": 357,
+        "median_year": 1980,
+        "pct_detached": 56,
+        "pct_attached": 29,
+        "pct_pre1939": 7,
+        "detached": 1356,
+        "attached": 707,
+        "older": 170
+      },
+      "scope": "the Rutherford Census-designated place",
+      "permit": "For exterior work in Rutherford, check with Swatara Township about approvals before changing framing, window openings, or the roofline.",
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=16000US4266864",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/5/query?where=GEOID%3D%274266864%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/PUMA_TAD_TAZ_UGA_ZCTA/MapServer/2",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.dauphincounty.gov/about-the-county/municipalities"
+      ]
+    },
+    "town": "The local housing stock includes a substantial share of attached units. A good starting point is the junction where your roof or siding meets adjoining work, followed by the downspout path from that junction to the ground.\n\nThe housing figures describe the Census-designated place of Rutherford in Dauphin County.",
+    "roofing": "Check the construction at a party-wall roof line before pricing a tear-off to that edge. Ask what will be exposed during the work and which flashing or termination will keep the next roof plane dry.",
+    "roof_repair": "A wet party-wall corner can have several possible routes from the exterior. If there is a short roof return above it, inspect that return as well as the longer seam before assigning the damage to one surface.",
+    "siding": "When the same siding profile appears across several units, compare color and panel thickness at the property edge. Matching the appearance may call for a different trim width to allow drainage where old and new panels meet.",
+    "windows": "A shallow entry window can have a narrow trim allowance next to a shared wall. The quote should show the proposed frame dimensions and how the installer will keep the opening drainable on the tight side.",
+    "gutters": "Find out where the upper gutter ends relative to the adjoining unit. If the outlet is yours but the trough joins another run, decide how to support and seal the joint before changing its pitch. Account for the existing outlet when pricing a change in slope.",
+    "gutter_guards": "A guard on one side of a common-looking eave may direct more debris toward the open end. Ask how the covered section ends and whether the outlet remains accessible after the edge treatment is fitted."
+  },
+  {
+    "name": "Skyline View",
+    "slug": "skyline-view-pa",
+    "county": "dauphin",
+    "kind": "CDP in West Hanover Township",
+    "zips": [
+      "17112"
+    ],
+    "neighbors": [
+      "west-hanover-township-pa",
+      "linglestown-pa",
+      "lower-paxton-township-pa"
+    ],
+    "meta": {
+      "town": "Roofing, siding, windows, and gutters in Skyline View, PA. Get a written scope around the features of your house.",
+      "roofing": "Roofing in Skyline View, PA. Compare roof replacement details before choosing materials.",
+      "roof_repair": "Roof repair in Skyline View, PA. Trace water entry and get a written scope for the repair.",
+      "siding": "Siding in Skyline View, PA. Review cladding, trim, and the drainage behind them.",
+      "windows": "Window replacement in Skyline View, PA. Compare how new units fit and drain in existing openings.",
+      "gutters": "Gutters in Skyline View, PA. Plan gutter outlets and where downspouts will discharge.",
+      "gutter_guards": "Gutter guards in Skyline View, PA. Check fit at the roof edge and access for maintenance."
+    },
+    "research": {
+      "housing": {
+        "units": 2351,
+        "units_moe": 352,
+        "median_year": 2002,
+        "pct_detached": 45,
+        "pct_attached": 43,
+        "pct_pre1939": 1,
+        "detached": 1050,
+        "attached": 1020,
+        "older": 21
+      },
+      "scope": "the Skyline View Census-designated place",
+      "permit": "For exterior work in Skyline View, check with West Hanover Township about approvals before changing framing, window openings, or the roofline.",
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=16000US4271032",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/5/query?where=GEOID%3D%274271032%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/PUMA_TAD_TAZ_UGA_ZCTA/MapServer/2",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.dauphincounty.gov/about-the-county/municipalities"
+      ]
+    },
+    "town": "The Census community includes many attached homes as well as detached ones. Before exterior work starts on an attached unit, find out which roof edges, gutters, and cladding transitions are yours to change.\n\nThe housing figures describe the Census-designated place of Skyline View in Dauphin County.",
+    "roofing": "If an attached roof has short dormer cheeks that reach the neighboring roof, identify which shingles and flashings can be lifted from your side. Put the boundary and the sequence of work in the scope.",
+    "roof_repair": "During a roof leak visit, show the roofer any marks where a dormer meets the party side of the attic. Check which seams can be inspected without taking apart the adjoining roof. Use the attic photos to locate the seam on the roof plan.",
+    "siding": "On a front bump-out with a narrow siding strip beside each window, measure whether a replacement panel can move when temperatures change. Ask how the contractor will work the trim and water barrier into that space.",
+    "windows": "If the windows sit in a matched row, review the glass dimensions and exterior trim profile as part of the estimate. A replacement can fit the rough opening while changing the visible glass or shutter spacing.",
+    "gutters": "Where a paired roof drains toward one entry, confirm whether each home has a separate outlet. Note the elevations of both eaves so that altering one run will keep the roof drainage on the intended side.",
+    "gutter_guards": "A cover that goes across a bay over a paired entrance can complicate cleaning from the walk. Keep the outlet serviceable and ask whether the section immediately above it can lift without disturbing the trim."
+  },
+  {
+    "name": "South Hanover Township",
+    "slug": "south-hanover-township-pa",
+    "county": "dauphin",
+    "kind": "township",
+    "zips": [
+      "17036",
+      "17033",
+      "17111"
+    ],
+    "neighbors": [
+      "hummelstown-pa",
+      "derry-township-pa",
+      "hershey-pa"
+    ],
+    "meta": {
+      "town": "Roofing, siding, windows, and gutters in South Hanover Township, PA. Get a written scope around the features of your house.",
+      "roofing": "Roofing in South Hanover Township, PA. Compare roof replacement details before choosing materials.",
+      "roof_repair": "Roof repair in South Hanover Township, PA. Trace water entry and get a written scope for the repair.",
+      "siding": "Siding in South Hanover Township, PA. Review cladding, trim, and the drainage behind them.",
+      "windows": "Window replacement in South Hanover Township, PA. Compare how new units fit and drain in existing openings.",
+      "gutters": "Gutters in South Hanover Township, PA. Plan gutter outlets and where downspouts will discharge.",
+      "gutter_guards": "Gutter guards in South Hanover Township, PA. Check fit at the roof edge and access for maintenance."
+    },
+    "research": {
+      "housing": {
+        "units": 2922,
+        "units_moe": 197,
+        "median_year": 1996,
+        "pct_detached": 58,
+        "pct_attached": 19,
+        "pct_pre1939": 4,
+        "detached": 1685,
+        "attached": 564,
+        "older": 120
+      },
+      "scope": "South Hanover Township",
+      "permit": "For exterior work in South Hanover Township, check with South Hanover Township about approvals before changing framing, window openings, or the roofline.",
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=06000US4204372200",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/1/query?where=GEOID%3D%274204372200%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/PUMA_TAD_TAZ_UGA_ZCTA/MapServer/2",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.dauphincounty.gov/about-the-county/municipalities"
+      ]
+    },
+    "town": "On an attached unit or a house with a narrow side yard, compare the exterior schedule with the space required to open the wall or unload roof material. Plan how water will be diverted while those sections are exposed.\n\nThe housing figures cover South Hanover Township in Dauphin County.",
+    "roofing": "Before replacing roofing next to a higher neighboring wall, confirm the location of the step flashing and where the roof crew can gain access. The scope should explain whether any adjacent siding needs to come loose.",
+    "roof_repair": "A single stain beneath a roof-to-wall joint can be the first sign that the flashing terminates short of the gutter. Examine the joint end and the siding directly below it as part of the same inspection.",
+    "siding": "When siding surrounds a deck ledger, determine how far the existing metal extends above the deck boards. Include the transition in the quote and specify how the new water barrier laps over the flashing.",
+    "windows": "On the wall above a raised deck, check how far an operable sash can swing before it meets the railing or furniture. Use that dimension along with the existing opening size when choosing a replacement.",
+    "gutters": "If two leaders discharge below a deck, inspect the area while one outlet is flowing. Price an accessible route before installing new gutter above a connection that will be hidden again by the deck. Mark the proposed pipe route on the deck plan before ordering the gutter.",
+    "gutter_guards": "For a gutter pressed close to an upper wall, examine the guard seam and the siding clearance together. A tight fit below the trim can make the cover difficult to remove for seasonal outlet checks."
+  },
+  {
+    "name": "Upper Paxton Township",
+    "slug": "upper-paxton-township-pa",
+    "county": "dauphin",
+    "kind": "township",
+    "zips": [
+      "17061",
+      "17017"
+    ],
+    "neighbors": [
+      "millersburg-pa",
+      "halifax-pa",
+      "linglestown-pa"
+    ],
+    "meta": {
+      "town": "Roofing, siding, windows, and gutters in Upper Paxton Township, PA. Get a written scope around the features of your house.",
+      "roofing": "Roofing in Upper Paxton Township, PA. Compare roof replacement details before choosing materials.",
+      "roof_repair": "Roof repair in Upper Paxton Township, PA. Trace water entry and get a written scope for the repair.",
+      "siding": "Siding in Upper Paxton Township, PA. Review cladding, trim, and the drainage behind them.",
+      "windows": "Window replacement in Upper Paxton Township, PA. Compare how new units fit and drain in existing openings.",
+      "gutters": "Gutters in Upper Paxton Township, PA. Plan gutter outlets and where downspouts will discharge.",
+      "gutter_guards": "Gutter guards in Upper Paxton Township, PA. Check fit at the roof edge and access for maintenance."
+    },
+    "research": {
+      "housing": {
+        "units": 1810,
+        "units_moe": 157,
+        "median_year": 1975,
+        "pct_detached": 66,
+        "pct_attached": 9,
+        "pct_pre1939": 26,
+        "detached": 1194,
+        "attached": 159,
+        "older": 464
+      },
+      "scope": "Upper Paxton Township",
+      "permit": "For exterior work in Upper Paxton Township, check with Upper Paxton Township about approvals before changing framing, window openings, or the roofline.",
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=06000US4204379216",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/1/query?where=GEOID%3D%274204379216%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/PUMA_TAD_TAZ_UGA_ZCTA/MapServer/2",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.dauphincounty.gov/about-the-county/municipalities"
+      ]
+    },
+    "town": "Give each rear extension its own measurements when planning exterior work on a detached home. The low roof and the windows below it may need different trim clearances than the main house even if they share siding.\n\nThe housing figures cover Upper Paxton Township in Dauphin County.",
+    "roofing": "A narrow roof that covers a rear extension can have a concealed transition against the main wall. Ask how much cladding will need to come off to replace the flashing and restore the drainage plane above it.",
+    "roof_repair": "Before repairing shingles where a low roof meets the wall, check how much of the vertical flashing is hidden. Staining below the wall break can continue if the same short flashing gets covered again.",
+    "siding": "At a rear extension, measure the projection of the original trim before deciding how far new siding can extend. The proposed edge should allow a cap above it without forcing water under the old casing.",
+    "windows": "If the rear addition has windows directly under a roof overhang, measure the room for head flashing before removing the old frame. A tall replacement may reduce the space needed to drain the opening.",
+    "gutters": "Compare outlets on the main eave and the rear eave for both capacity and maintenance access. One shorter run may merit its own outlet if the longer route would pass directly over a door. Look for separate fascia boards at the ends of the two runs.",
+    "gutter_guards": "For a guard on a short eave where two roof edges approach, look for leaves landing at the inside angle. Ask how the corner joint sheds debris and how it can be unclipped for a closer inspection."
+  },
+  {
+    "name": "Williamstown",
+    "slug": "williamstown-pa",
+    "county": "dauphin",
+    "kind": "borough",
+    "zips": [
+      "17098"
+    ],
+    "neighbors": [
+      "west-hanover-township-pa",
+      "millersburg-pa",
+      "halifax-pa"
+    ],
+    "meta": {
+      "town": "Roofing, siding, windows, and gutters in Williamstown, PA. Get a written scope around the features of your house.",
+      "roofing": "Roofing in Williamstown, PA. Compare roof replacement details before choosing materials.",
+      "roof_repair": "Roof repair in Williamstown, PA. Trace water entry and get a written scope for the repair.",
+      "siding": "Siding in Williamstown, PA. Review cladding, trim, and the drainage behind them.",
+      "windows": "Window replacement in Williamstown, PA. Compare how new units fit and drain in existing openings.",
+      "gutters": "Gutters in Williamstown, PA. Plan gutter outlets and where downspouts will discharge.",
+      "gutter_guards": "Gutter guards in Williamstown, PA. Check fit at the roof edge and access for maintenance."
+    },
+    "research": {
+      "housing": {
+        "units": 638,
+        "units_moe": 62,
+        "median_year": 1938,
+        "pct_detached": 62,
+        "pct_attached": 15,
+        "pct_pre1939": 63,
+        "detached": 395,
+        "attached": 93,
+        "older": 402
+      },
+      "scope": "Williamstown",
+      "permit": "For exterior work in Williamstown, check with Williamstown Borough about approvals before changing framing, window openings, or the roofline.",
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=16000US4285320",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/1/query?where=GEOID%3D%274204385320%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/PUMA_TAD_TAZ_UGA_ZCTA/MapServer/2",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.dauphincounty.gov/about-the-county/municipalities"
+      ]
+    },
+    "town": "On a house with early framing and a later porch enclosure, look at how the front window head and roof flashing meet. An exterior quote can include both when they sit within the same small section of wall. Plan staging near the porch early so the entrance can stay usable while the exterior is open.\n\nThe housing figures cover Williamstown Borough in Dauphin County.",
+    "roofing": "A reroof on a house with an enclosed porch starts with measuring that porch slope. Compare the materials that can be used there with the main roof materials and define how their upper edges will meet. Include the terminations at each end of the porch as separate details.",
+    "roof_repair": "If wet marks appear beneath the porch ceiling, inspect the seam at the main wall and ask when the stain first showed. That can narrow an inspection before removing several feet of enclosed ceiling. Record the location of any damaged boards in relation to the porch posts.",
+    "siding": "A thick layer of outside trim around an older porch enclosure may conceal the original opening. Decide whether that trim can be reused and how the new siding ends against it when the porch wall is pieced in.",
+    "windows": "Where an older double-hung sash has gaps at the meeting rail, check the frame and sill for movement before choosing an insert. A damaged sill can need a wider repair than the sash and trim itself. Check the exterior stool for gaps left by former storm windows.",
+    "gutters": "Before adding a continuous gutter to an older front elevation, see how much height the existing porch fascia provides along the whole run. Plan where the outlet can pass the cornice and drain clear of the front door. Measure the cornice projection before deciding which elbows will fit under it.",
+    "gutter_guards": "At the eave of a low porch, make sure the guard fits without holding water against the first line of roofing. Have the estimator show how it ends at the sides when the gutter extends beyond the roof."
   }
 ]

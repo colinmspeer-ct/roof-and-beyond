@@ -353,6 +353,56 @@ def build_researched_copy(town: dict) -> dict:
         "gutters": f"About {detached}% of {name} housing units are single-family detached. For {name}, the ACS counts about {total} units overall.",
         "gutter-guards": f"The ACS counts roughly {total} units in {name}. About {attached}% share the single-family attached classification there.",
     }
+    if geo := fact.get("scope"):
+        year_built = str(year)
+        margin = f"{h['units_moe']:,}"
+        detached_units = f"{h['detached']:,}"
+        attached_units = f"{h['attached']:,}"
+        older_units = f"{h['older']:,}"
+        details = {
+            "roofing": (
+                f"In {geo}, the ACS estimates {year_built} as the median building year. "
+                f"Of {name}’s estimated {total} housing units, about {older_units} date to 1939 or earlier. "
+                f"For {name}, the median measures building age. Look for {name} reroofing records to date the covering."
+            ),
+            "roof-repair": (
+                f"The ACS count for {geo} is estimated at {total} housing units. "
+                f"Among those {name} units, about {older_units} were built before 1940. "
+                f"That is roughly {old}% of the {name} housing stock. "
+                f"By year built, {year_built} is the median for {name}."
+            ),
+            "siding": (
+                f"About {detached_units} detached single-family homes are estimated in {geo}. "
+                f"That is roughly {detached}% of {name}’s {total} housing units. "
+                f"The attached count for {name} is about {attached_units} single-family units, or {attached}%. "
+                f"If your {name} house shares a wall, mark the siding boundary."
+            ),
+            "windows": (
+                f"The Census survey places the median in {geo} at {year_built} by year built. "
+                f"In {name}, about {old}% of the estimated {total} units date to 1939 or earlier. "
+                f"For an opening in a {name} house, look for evidence of later framing."
+            ),
+            "gutters": (
+                f"About {detached}% of housing in {geo} is single-family detached. "
+                f"The survey puts the {name} detached estimate at {detached_units}, out of {total} housing units. "
+                f"On an unattached home in {name}, check runoff and ground slope on each side."
+            ),
+            "gutter-guards": (
+                f"The ACS estimates {attached_units} single-family attached homes for {geo}. "
+                f"That is roughly {attached}% of {name}’s estimated {total} housing units. "
+                f"The survey puts the detached count for {name} at {detached_units}, or roughly {detached}%. "
+                f"On an attached home in {name}, check who can open the cover for cleaning."
+            ),
+        }
+        overview = (
+            f"The ACS estimates {total} housing units in {geo}, with a margin of error of {margin} units. "
+            f"In {name}, the estimated median building year is {year_built}. "
+            f"For {name}, approximately {older_units} units date to 1939 or earlier. "
+            f"The estimated {name} stock includes about {detached_units} detached houses ({detached}%) "
+            f"and {attached_units} attached single-family homes ({attached}%)."
+        )
+    else:
+        overview = f"The ACS estimates {total} housing units in {name}. The median construction year in {name} is {year}. About {detached}% are detached houses. The attached single-family share in {name} is {attached}%. The total for {name} carries a margin of error of {h['units_moe']:,} units."
     for service, (_, _, cost_q, cost, scope_q, scope) in SERVICE_GUIDANCE.items():
         services[service] = {
             "answer": details[service],
@@ -363,7 +413,7 @@ def build_researched_copy(town: dict) -> dict:
             ],
         }
     return {
-        "answer": f"The ACS estimates {total} housing units in {name}. The median construction year in {name} is {year}. About {detached}% are detached houses. The attached single-family share in {name} is {attached}%. The total for {name} carries a margin of error of {h['units_moe']:,} units.",
+        "answer": overview,
         "riskLead": "",
         "localSections": [
             *([{"heading": f"Weather records near {name}", "paragraphs": [fact["storm"]]}] if fact.get("storm") else []),

@@ -19000,6 +19000,2226 @@
           ]
         }
       }
+    },
+    "berrysburg-pa": {
+      "answer": "The ACS estimates 123 housing units in Berrysburg, with a margin of error of 32 units. In Berrysburg, the estimated median building year is 1938. For Berrysburg, approximately 73 units date to 1939 or earlier. The estimated Berrysburg stock includes about 96 detached houses (78%) and 5 attached single-family homes (4%).",
+      "riskLead": "",
+      "localSections": [
+        {
+          "heading": "Permit and property checks in Berrysburg",
+          "paragraphs": [
+            "For exterior work in Berrysburg, check with Berrysburg Borough about approvals before changing framing, window openings, or the roofline."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Where can I confirm exterior permit requirements in Berrysburg?",
+          "a": "For exterior work in Berrysburg, check with Berrysburg Borough about approvals before changing framing, window openings, or the roofline."
+        }
+      ],
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=16000US4205856",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/1/query?where=GEOID%3D%274204305856%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/PUMA_TAD_TAZ_UGA_ZCTA/MapServer/2",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.dauphincounty.gov/about-the-county/municipalities"
+      ],
+      "services": {
+        "roofing": {
+          "answer": "In Berrysburg, the ACS estimates 1938 as the median building year. Of Berrysburg’s estimated 123 housing units, about 73 date to 1939 or earlier. For Berrysburg, the median measures building age. Look for Berrysburg reroofing records to date the covering.",
+          "priceNote": "Published band, not a local bid. Jack Gray, RRO, Pennsylvania Roof Replacement Cost Guide (Roof Observations, updated January 11, 2026) puts architectural asphalt near $7.10 per square foot installed on a simple 6/12 pitch, about $12,070 for 1,700 square feet of roof, including that table's tear-off allowance. Three-tab asphalt is near $6.45 per square foot. The guide says complexity can add as much as 30 percent. Angi, Philadelphia shingle costs, updated May 26, 2026, shows project totals about $7,695 to $24,624, typical near $10,773. Slate on that Pennsylvania table starts near $24 per square foot. None of these figures is a Roof & Beyond price.",
+          "faqs": [
+            {
+              "q": "Can I tell how old a roof is from Berrysburg housing figures?",
+              "a": "Look for an installation record for your Berrysburg house. The Census dates the structure itself."
+            },
+            {
+              "q": "For a Berrysburg reroof, what changes the estimate?",
+              "a": "Roof area, the number of layers to remove, and any decking repairs shape the estimate for a Berrysburg house."
+            }
+          ]
+        },
+        "roof-repair": {
+          "answer": "The ACS count for Berrysburg is estimated at 123 housing units. Among those Berrysburg units, about 73 were built before 1940. That is roughly 59% of the Berrysburg housing stock. By year built, 1938 is the median for Berrysburg.",
+          "priceNote": "A repair is not a percentage of a replacement. The January 11, 2026 Pennsylvania guide prices full roofs (about $6.45 per square foot for 3-tab and about $7.10 for architectural asphalt on a simple 6/12), not one number for a flashing repair. If the field is done, that replacement band is the published context. The visit decides which scope this house is.",
+          "faqs": [
+            {
+              "q": "Where should I look first for a leak in Berrysburg?",
+              "a": "Photograph where the stain appears inside your Berrysburg home and note whether it shows up during wind-driven rain."
+            },
+            {
+              "q": "What affects roof repair cost in Berrysburg?",
+              "a": "For roof repair in Berrysburg, the scope depends on the entry point and how far water has reached underneath."
+            }
+          ]
+        },
+        "siding": {
+          "answer": "About 96 detached single-family homes are estimated in Berrysburg. That is roughly 78% of Berrysburg’s 123 housing units. The attached count for Berrysburg is about 5 single-family units, or 4%. If your Berrysburg house shares a wall, mark the siding boundary.",
+          "priceNote": "Angi, vinyl siding in Philadelphia, updated February 25, 2026: about $2 to $9 per square foot installed, and a typical project about $6,277 to $16,986. That is a Philadelphia vinyl band. Brick and stone are not in it. It is not a bid for this house.",
+          "faqs": [
+            {
+              "q": "Can I replace one wall of siding in Berrysburg?",
+              "a": "Ask whether the sound siding at your Berrysburg house can stay and how the installer will finish the adjoining corners."
+            },
+            {
+              "q": "What affects siding cost in Berrysburg?",
+              "a": "The wall area at a Berrysburg home is only part of the scope. Corner trim and repairs to the wall beneath also matter."
+            }
+          ]
+        },
+        "windows": {
+          "answer": "The Census survey places the median in Berrysburg at 1938 by year built. In Berrysburg, about 59% of the estimated 123 units date to 1939 or earlier. For an opening in a Berrysburg house, look for evidence of later framing.",
+          "priceNote": "Modernize, Window Replacement Cost in Pennsylvania, updated August 27, 2026: about $1,028 per window installed as a statewide average. The same guide's city table only runs from about $1,019 to $1,038, and it lists both Lancaster and York at $1,028, so it does not show a meaningful local discount. Count the openings on this house.",
+          "faqs": [
+            {
+              "q": "Does every window in my Berrysburg house need the same installation?",
+              "a": "A sound frame may take an insert at your Berrysburg house. A deteriorated sill may call for a full-frame scope."
+            },
+            {
+              "q": "How is window replacement priced in Berrysburg?",
+              "a": "The count, size, and condition of the openings at your Berrysburg house help decide the scope window by window."
+            }
+          ]
+        },
+        "gutters": {
+          "answer": "About 78% of housing in Berrysburg is single-family detached. The survey puts the Berrysburg detached estimate at 96, out of 123 housing units. On an unattached home in Berrysburg, check runoff and ground slope on each side.",
+          "priceNote": "Angi, gutter installation in Philadelphia, updated July 8, 2026: about $5 to $36 per linear foot, aluminum about $7 to $12, and a typical project about $737 to $1,998. Outlet location and fascia condition move a job around inside that band. This is not a local bid.",
+          "faqs": [
+            {
+              "q": "Where should the downspouts at my Berrysburg home go?",
+              "a": "Walk the lot at your Berrysburg home and look for a path that carries runoff clear of the foundation."
+            },
+            {
+              "q": "What changes the cost of gutters in Berrysburg?",
+              "a": "Measure the gutter runs at the Berrysburg house and identify every outlet. Fascia repairs and difficult access add work."
+            }
+          ]
+        },
+        "gutter-guards": {
+          "answer": "The ACS estimates 5 single-family attached homes for Berrysburg. That is roughly 4% of Berrysburg’s estimated 123 housing units. The survey puts the detached count for Berrysburg at 96, or roughly 78%. On an attached home in Berrysburg, check who can open the cover for cleaning.",
+          "priceNote": "The same Angi Philadelphia gutter guide, updated July 8, 2026, lists gutter guards around $4 to $11 per linear foot. A cover does not mean the gutter never needs a look, and it is the wrong first step when the trough or the fascia has already failed.",
+          "faqs": [
+            {
+              "q": "What should I check before adding gutter guards in Berrysburg?",
+              "a": "Look inside the gutters at your Berrysburg house to see whether needles, leaves, or shingle grit are clogging the outlets."
+            },
+            {
+              "q": "What affects the cost of gutter guards in Berrysburg?",
+              "a": "The length and profile of each gutter on your Berrysburg house affect the fit. Repair loose gutters before covering them."
+            }
+          ]
+        }
+      }
+    },
+    "colonial-park-pa": {
+      "answer": "The ACS estimates 7,439 housing units in the Colonial Park Census-designated place, with a margin of error of 516 units. In Colonial Park, the estimated median building year is 1969. For Colonial Park, approximately 654 units date to 1939 or earlier. The estimated Colonial Park stock includes about 3,365 detached houses (45%) and 314 attached single-family homes (4%).",
+      "riskLead": "",
+      "localSections": [
+        {
+          "heading": "Permit and property checks in Colonial Park",
+          "paragraphs": [
+            "For exterior work in Colonial Park, check with Lower Paxton Township about approvals before changing framing, window openings, or the roofline."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Where can I confirm exterior permit requirements in Colonial Park?",
+          "a": "For exterior work in Colonial Park, check with Lower Paxton Township about approvals before changing framing, window openings, or the roofline."
+        }
+      ],
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=16000US4215328",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/5/query?where=GEOID%3D%274215328%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/PUMA_TAD_TAZ_UGA_ZCTA/MapServer/2",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.dauphincounty.gov/about-the-county/municipalities"
+      ],
+      "services": {
+        "roofing": {
+          "answer": "In the Colonial Park Census-designated place, the ACS estimates 1969 as the median building year. Of Colonial Park’s estimated 7,439 housing units, about 654 date to 1939 or earlier. For Colonial Park, the median measures building age. Look for Colonial Park reroofing records to date the covering.",
+          "priceNote": "Published band, not a local bid. Jack Gray, RRO, Pennsylvania Roof Replacement Cost Guide (Roof Observations, updated January 11, 2026) puts architectural asphalt near $7.10 per square foot installed on a simple 6/12 pitch, about $12,070 for 1,700 square feet of roof, including that table's tear-off allowance. Three-tab asphalt is near $6.45 per square foot. The guide says complexity can add as much as 30 percent. Angi, Philadelphia shingle costs, updated May 26, 2026, shows project totals about $7,695 to $24,624, typical near $10,773. Slate on that Pennsylvania table starts near $24 per square foot. None of these figures is a Roof & Beyond price.",
+          "faqs": [
+            {
+              "q": "Can I tell how old a roof is from Colonial Park housing figures?",
+              "a": "Look for an installation record for your Colonial Park house. The Census dates the structure itself."
+            },
+            {
+              "q": "For a Colonial Park reroof, what changes the estimate?",
+              "a": "Roof area, the number of layers to remove, and any decking repairs shape the estimate for a Colonial Park house."
+            }
+          ]
+        },
+        "roof-repair": {
+          "answer": "The ACS count for the Colonial Park Census-designated place is estimated at 7,439 housing units. Among those Colonial Park units, about 654 were built before 1940. That is roughly 9% of the Colonial Park housing stock. By year built, 1969 is the median for Colonial Park.",
+          "priceNote": "A repair is not a percentage of a replacement. The January 11, 2026 Pennsylvania guide prices full roofs (about $6.45 per square foot for 3-tab and about $7.10 for architectural asphalt on a simple 6/12), not one number for a flashing repair. If the field is done, that replacement band is the published context. The visit decides which scope this house is.",
+          "faqs": [
+            {
+              "q": "Where should I look first for a leak in Colonial Park?",
+              "a": "Photograph where the stain appears inside your Colonial Park home and note whether it shows up during wind-driven rain."
+            },
+            {
+              "q": "What affects roof repair cost in Colonial Park?",
+              "a": "For roof repair in Colonial Park, the scope depends on the entry point and how far water has reached underneath."
+            }
+          ]
+        },
+        "siding": {
+          "answer": "About 3,365 detached single-family homes are estimated in the Colonial Park Census-designated place. That is roughly 45% of Colonial Park’s 7,439 housing units. The attached count for Colonial Park is about 314 single-family units, or 4%. If your Colonial Park house shares a wall, mark the siding boundary.",
+          "priceNote": "Angi, vinyl siding in Philadelphia, updated February 25, 2026: about $2 to $9 per square foot installed, and a typical project about $6,277 to $16,986. That is a Philadelphia vinyl band. Brick and stone are not in it. It is not a bid for this house.",
+          "faqs": [
+            {
+              "q": "Can I replace one wall of siding in Colonial Park?",
+              "a": "Ask whether the sound siding at your Colonial Park house can stay and how the installer will finish the adjoining corners."
+            },
+            {
+              "q": "What affects siding cost in Colonial Park?",
+              "a": "The wall area at a Colonial Park home is only part of the scope. Corner trim and repairs to the wall beneath also matter."
+            }
+          ]
+        },
+        "windows": {
+          "answer": "The Census survey places the median in the Colonial Park Census-designated place at 1969 by year built. In Colonial Park, about 9% of the estimated 7,439 units date to 1939 or earlier. For an opening in a Colonial Park house, look for evidence of later framing.",
+          "priceNote": "Modernize, Window Replacement Cost in Pennsylvania, updated August 27, 2026: about $1,028 per window installed as a statewide average. The same guide's city table only runs from about $1,019 to $1,038, and it lists both Lancaster and York at $1,028, so it does not show a meaningful local discount. Count the openings on this house.",
+          "faqs": [
+            {
+              "q": "Does every window in my Colonial Park house need the same installation?",
+              "a": "A sound frame may take an insert at your Colonial Park house. A deteriorated sill may call for a full-frame scope."
+            },
+            {
+              "q": "How is window replacement priced in Colonial Park?",
+              "a": "The count, size, and condition of the openings at your Colonial Park house help decide the scope window by window."
+            }
+          ]
+        },
+        "gutters": {
+          "answer": "About 45% of housing in the Colonial Park Census-designated place is single-family detached. The survey puts the Colonial Park detached estimate at 3,365, out of 7,439 housing units. On an unattached home in Colonial Park, check runoff and ground slope on each side.",
+          "priceNote": "Angi, gutter installation in Philadelphia, updated July 8, 2026: about $5 to $36 per linear foot, aluminum about $7 to $12, and a typical project about $737 to $1,998. Outlet location and fascia condition move a job around inside that band. This is not a local bid.",
+          "faqs": [
+            {
+              "q": "Where should the downspouts at my Colonial Park home go?",
+              "a": "Walk the lot at your Colonial Park home and look for a path that carries runoff clear of the foundation."
+            },
+            {
+              "q": "What changes the cost of gutters in Colonial Park?",
+              "a": "Measure the gutter runs at the Colonial Park house and identify every outlet. Fascia repairs and difficult access add work."
+            }
+          ]
+        },
+        "gutter-guards": {
+          "answer": "The ACS estimates 314 single-family attached homes for the Colonial Park Census-designated place. That is roughly 4% of Colonial Park’s estimated 7,439 housing units. The survey puts the detached count for Colonial Park at 3,365, or roughly 45%. On an attached home in Colonial Park, check who can open the cover for cleaning.",
+          "priceNote": "The same Angi Philadelphia gutter guide, updated July 8, 2026, lists gutter guards around $4 to $11 per linear foot. A cover does not mean the gutter never needs a look, and it is the wrong first step when the trough or the fascia has already failed.",
+          "faqs": [
+            {
+              "q": "What should I check before adding gutter guards in Colonial Park?",
+              "a": "Look inside the gutters at your Colonial Park house to see whether needles, leaves, or shingle grit are clogging the outlets."
+            },
+            {
+              "q": "What affects the cost of gutter guards in Colonial Park?",
+              "a": "The length and profile of each gutter on your Colonial Park house affect the fit. Repair loose gutters before covering them."
+            }
+          ]
+        }
+      }
+    },
+    "conewago-township-dauphin-county-pa": {
+      "answer": "The ACS estimates 1,223 housing units in Conewago Township in Dauphin County, with a margin of error of 74 units. In Conewago Township, the estimated median building year is 1978. For Conewago Township, approximately 177 units date to 1939 or earlier. The estimated Conewago Township stock includes about 1,008 detached houses (82%) and 75 attached single-family homes (6%).",
+      "riskLead": "",
+      "localSections": [
+        {
+          "heading": "Permit and property checks in Conewago Township",
+          "paragraphs": [
+            "For exterior work in Conewago Township, check with Conewago Township about approvals before changing framing, window openings, or the roofline."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Where can I confirm exterior permit requirements in Conewago Township?",
+          "a": "For exterior work in Conewago Township, check with Conewago Township about approvals before changing framing, window openings, or the roofline."
+        }
+      ],
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=06000US4204315640",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/1/query?where=GEOID%3D%274204315640%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/PUMA_TAD_TAZ_UGA_ZCTA/MapServer/2",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.dauphincounty.gov/about-the-county/municipalities"
+      ],
+      "services": {
+        "roofing": {
+          "answer": "In Conewago Township in Dauphin County, the ACS estimates 1978 as the median building year. Of Conewago Township’s estimated 1,223 housing units, about 177 date to 1939 or earlier. For Conewago Township, the median measures building age. Look for Conewago Township reroofing records to date the covering.",
+          "priceNote": "Published band, not a local bid. Jack Gray, RRO, Pennsylvania Roof Replacement Cost Guide (Roof Observations, updated January 11, 2026) puts architectural asphalt near $7.10 per square foot installed on a simple 6/12 pitch, about $12,070 for 1,700 square feet of roof, including that table's tear-off allowance. Three-tab asphalt is near $6.45 per square foot. The guide says complexity can add as much as 30 percent. Angi, Philadelphia shingle costs, updated May 26, 2026, shows project totals about $7,695 to $24,624, typical near $10,773. Slate on that Pennsylvania table starts near $24 per square foot. None of these figures is a Roof & Beyond price.",
+          "faqs": [
+            {
+              "q": "Can I tell how old a roof is from Conewago Township housing figures?",
+              "a": "Look for an installation record for your Conewago Township house. The Census dates the structure itself."
+            },
+            {
+              "q": "For a Conewago Township reroof, what changes the estimate?",
+              "a": "Roof area, the number of layers to remove, and any decking repairs shape the estimate for a Conewago Township house."
+            }
+          ]
+        },
+        "roof-repair": {
+          "answer": "The ACS count for Conewago Township in Dauphin County is estimated at 1,223 housing units. Among those Conewago Township units, about 177 were built before 1940. That is roughly 14% of the Conewago Township housing stock. By year built, 1978 is the median for Conewago Township.",
+          "priceNote": "A repair is not a percentage of a replacement. The January 11, 2026 Pennsylvania guide prices full roofs (about $6.45 per square foot for 3-tab and about $7.10 for architectural asphalt on a simple 6/12), not one number for a flashing repair. If the field is done, that replacement band is the published context. The visit decides which scope this house is.",
+          "faqs": [
+            {
+              "q": "Where should I look first for a leak in Conewago Township?",
+              "a": "Photograph where the stain appears inside your Conewago Township home and note whether it shows up during wind-driven rain."
+            },
+            {
+              "q": "What affects roof repair cost in Conewago Township?",
+              "a": "For roof repair in Conewago Township, the scope depends on the entry point and how far water has reached underneath."
+            }
+          ]
+        },
+        "siding": {
+          "answer": "About 1,008 detached single-family homes are estimated in Conewago Township in Dauphin County. That is roughly 82% of Conewago Township’s 1,223 housing units. The attached count for Conewago Township is about 75 single-family units, or 6%. If your Conewago Township house shares a wall, mark the siding boundary.",
+          "priceNote": "Angi, vinyl siding in Philadelphia, updated February 25, 2026: about $2 to $9 per square foot installed, and a typical project about $6,277 to $16,986. That is a Philadelphia vinyl band. Brick and stone are not in it. It is not a bid for this house.",
+          "faqs": [
+            {
+              "q": "Can I replace one wall of siding in Conewago Township?",
+              "a": "Ask whether the sound siding at your Conewago Township house can stay and how the installer will finish the adjoining corners."
+            },
+            {
+              "q": "What affects siding cost in Conewago Township?",
+              "a": "The wall area at a Conewago Township home is only part of the scope. Corner trim and repairs to the wall beneath also matter."
+            }
+          ]
+        },
+        "windows": {
+          "answer": "The Census survey places the median in Conewago Township in Dauphin County at 1978 by year built. In Conewago Township, about 14% of the estimated 1,223 units date to 1939 or earlier. For an opening in a Conewago Township house, look for evidence of later framing.",
+          "priceNote": "Modernize, Window Replacement Cost in Pennsylvania, updated August 27, 2026: about $1,028 per window installed as a statewide average. The same guide's city table only runs from about $1,019 to $1,038, and it lists both Lancaster and York at $1,028, so it does not show a meaningful local discount. Count the openings on this house.",
+          "faqs": [
+            {
+              "q": "Does every window in my Conewago Township house need the same installation?",
+              "a": "A sound frame may take an insert at your Conewago Township house. A deteriorated sill may call for a full-frame scope."
+            },
+            {
+              "q": "How is window replacement priced in Conewago Township?",
+              "a": "The count, size, and condition of the openings at your Conewago Township house help decide the scope window by window."
+            }
+          ]
+        },
+        "gutters": {
+          "answer": "About 82% of housing in Conewago Township in Dauphin County is single-family detached. The survey puts the Conewago Township detached estimate at 1,008, out of 1,223 housing units. On an unattached home in Conewago Township, check runoff and ground slope on each side.",
+          "priceNote": "Angi, gutter installation in Philadelphia, updated July 8, 2026: about $5 to $36 per linear foot, aluminum about $7 to $12, and a typical project about $737 to $1,998. Outlet location and fascia condition move a job around inside that band. This is not a local bid.",
+          "faqs": [
+            {
+              "q": "Where should the downspouts at my Conewago Township home go?",
+              "a": "Walk the lot at your Conewago Township home and look for a path that carries runoff clear of the foundation."
+            },
+            {
+              "q": "What changes the cost of gutters in Conewago Township?",
+              "a": "Measure the gutter runs at the Conewago Township house and identify every outlet. Fascia repairs and difficult access add work."
+            }
+          ]
+        },
+        "gutter-guards": {
+          "answer": "The ACS estimates 75 single-family attached homes for Conewago Township in Dauphin County. That is roughly 6% of Conewago Township’s estimated 1,223 housing units. The survey puts the detached count for Conewago Township at 1,008, or roughly 82%. On an attached home in Conewago Township, check who can open the cover for cleaning.",
+          "priceNote": "The same Angi Philadelphia gutter guide, updated July 8, 2026, lists gutter guards around $4 to $11 per linear foot. A cover does not mean the gutter never needs a look, and it is the wrong first step when the trough or the fascia has already failed.",
+          "faqs": [
+            {
+              "q": "What should I check before adding gutter guards in Conewago Township?",
+              "a": "Look inside the gutters at your Conewago Township house to see whether needles, leaves, or shingle grit are clogging the outlets."
+            },
+            {
+              "q": "What affects the cost of gutter guards in Conewago Township?",
+              "a": "The length and profile of each gutter on your Conewago Township house affect the fit. Repair loose gutters before covering them."
+            }
+          ]
+        }
+      }
+    },
+    "dauphin-pa": {
+      "answer": "The ACS estimates 555 housing units in Dauphin, with a margin of error of 157 units. In Dauphin, the estimated median building year is 1947. For Dauphin, approximately 213 units date to 1939 or earlier. The estimated Dauphin stock includes about 449 detached houses (81%) and 3 attached single-family homes (1%).",
+      "riskLead": "",
+      "localSections": [
+        {
+          "heading": "Permit and property checks in Dauphin",
+          "paragraphs": [
+            "For exterior work in Dauphin, check with Dauphin Borough about approvals before changing framing, window openings, or the roofline."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Where can I confirm exterior permit requirements in Dauphin?",
+          "a": "For exterior work in Dauphin, check with Dauphin Borough about approvals before changing framing, window openings, or the roofline."
+        }
+      ],
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=16000US4218272",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/1/query?where=GEOID%3D%274204318272%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/PUMA_TAD_TAZ_UGA_ZCTA/MapServer/2",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.dauphincounty.gov/about-the-county/municipalities"
+      ],
+      "services": {
+        "roofing": {
+          "answer": "In Dauphin, the ACS estimates 1947 as the median building year. Of Dauphin’s estimated 555 housing units, about 213 date to 1939 or earlier. For Dauphin, the median measures building age. Look for Dauphin reroofing records to date the covering.",
+          "priceNote": "Published band, not a local bid. Jack Gray, RRO, Pennsylvania Roof Replacement Cost Guide (Roof Observations, updated January 11, 2026) puts architectural asphalt near $7.10 per square foot installed on a simple 6/12 pitch, about $12,070 for 1,700 square feet of roof, including that table's tear-off allowance. Three-tab asphalt is near $6.45 per square foot. The guide says complexity can add as much as 30 percent. Angi, Philadelphia shingle costs, updated May 26, 2026, shows project totals about $7,695 to $24,624, typical near $10,773. Slate on that Pennsylvania table starts near $24 per square foot. None of these figures is a Roof & Beyond price.",
+          "faqs": [
+            {
+              "q": "Can I tell how old a roof is from Dauphin housing figures?",
+              "a": "Look for an installation record for your Dauphin house. The Census dates the structure itself."
+            },
+            {
+              "q": "For a Dauphin reroof, what changes the estimate?",
+              "a": "Roof area, the number of layers to remove, and any decking repairs shape the estimate for a Dauphin house."
+            }
+          ]
+        },
+        "roof-repair": {
+          "answer": "The ACS count for Dauphin is estimated at 555 housing units. Among those Dauphin units, about 213 were built before 1940. That is roughly 38% of the Dauphin housing stock. By year built, 1947 is the median for Dauphin.",
+          "priceNote": "A repair is not a percentage of a replacement. The January 11, 2026 Pennsylvania guide prices full roofs (about $6.45 per square foot for 3-tab and about $7.10 for architectural asphalt on a simple 6/12), not one number for a flashing repair. If the field is done, that replacement band is the published context. The visit decides which scope this house is.",
+          "faqs": [
+            {
+              "q": "Where should I look first for a leak in Dauphin?",
+              "a": "Photograph where the stain appears inside your Dauphin home and note whether it shows up during wind-driven rain."
+            },
+            {
+              "q": "What affects roof repair cost in Dauphin?",
+              "a": "For roof repair in Dauphin, the scope depends on the entry point and how far water has reached underneath."
+            }
+          ]
+        },
+        "siding": {
+          "answer": "About 449 detached single-family homes are estimated in Dauphin. That is roughly 81% of Dauphin’s 555 housing units. The attached count for Dauphin is about 3 single-family units, or 1%. If your Dauphin house shares a wall, mark the siding boundary.",
+          "priceNote": "Angi, vinyl siding in Philadelphia, updated February 25, 2026: about $2 to $9 per square foot installed, and a typical project about $6,277 to $16,986. That is a Philadelphia vinyl band. Brick and stone are not in it. It is not a bid for this house.",
+          "faqs": [
+            {
+              "q": "Can I replace one wall of siding in Dauphin?",
+              "a": "Ask whether the sound siding at your Dauphin house can stay and how the installer will finish the adjoining corners."
+            },
+            {
+              "q": "What affects siding cost in Dauphin?",
+              "a": "The wall area at a Dauphin home is only part of the scope. Corner trim and repairs to the wall beneath also matter."
+            }
+          ]
+        },
+        "windows": {
+          "answer": "The Census survey places the median in Dauphin at 1947 by year built. In Dauphin, about 38% of the estimated 555 units date to 1939 or earlier. For an opening in a Dauphin house, look for evidence of later framing.",
+          "priceNote": "Modernize, Window Replacement Cost in Pennsylvania, updated August 27, 2026: about $1,028 per window installed as a statewide average. The same guide's city table only runs from about $1,019 to $1,038, and it lists both Lancaster and York at $1,028, so it does not show a meaningful local discount. Count the openings on this house.",
+          "faqs": [
+            {
+              "q": "Does every window in my Dauphin house need the same installation?",
+              "a": "A sound frame may take an insert at your Dauphin house. A deteriorated sill may call for a full-frame scope."
+            },
+            {
+              "q": "How is window replacement priced in Dauphin?",
+              "a": "The count, size, and condition of the openings at your Dauphin house help decide the scope window by window."
+            }
+          ]
+        },
+        "gutters": {
+          "answer": "About 81% of housing in Dauphin is single-family detached. The survey puts the Dauphin detached estimate at 449, out of 555 housing units. On an unattached home in Dauphin, check runoff and ground slope on each side.",
+          "priceNote": "Angi, gutter installation in Philadelphia, updated July 8, 2026: about $5 to $36 per linear foot, aluminum about $7 to $12, and a typical project about $737 to $1,998. Outlet location and fascia condition move a job around inside that band. This is not a local bid.",
+          "faqs": [
+            {
+              "q": "Where should the downspouts at my Dauphin home go?",
+              "a": "Walk the lot at your Dauphin home and look for a path that carries runoff clear of the foundation."
+            },
+            {
+              "q": "What changes the cost of gutters in Dauphin?",
+              "a": "Measure the gutter runs at the Dauphin house and identify every outlet. Fascia repairs and difficult access add work."
+            }
+          ]
+        },
+        "gutter-guards": {
+          "answer": "The ACS estimates 3 single-family attached homes for Dauphin. That is roughly 1% of Dauphin’s estimated 555 housing units. The survey puts the detached count for Dauphin at 449, or roughly 81%. On an attached home in Dauphin, check who can open the cover for cleaning.",
+          "priceNote": "The same Angi Philadelphia gutter guide, updated July 8, 2026, lists gutter guards around $4 to $11 per linear foot. A cover does not mean the gutter never needs a look, and it is the wrong first step when the trough or the fascia has already failed.",
+          "faqs": [
+            {
+              "q": "What should I check before adding gutter guards in Dauphin?",
+              "a": "Look inside the gutters at your Dauphin house to see whether needles, leaves, or shingle grit are clogging the outlets."
+            },
+            {
+              "q": "What affects the cost of gutter guards in Dauphin?",
+              "a": "The length and profile of each gutter on your Dauphin house affect the fit. Repair loose gutters before covering them."
+            }
+          ]
+        }
+      }
+    },
+    "east-hanover-township-pa": {
+      "answer": "The ACS estimates 2,471 housing units in East Hanover Township, with a margin of error of 202 units. In East Hanover Township, the estimated median building year is 1987. For East Hanover Township, approximately 243 units date to 1939 or earlier. The estimated East Hanover Township stock includes about 1,708 detached houses (69%) and 196 attached single-family homes (8%).",
+      "riskLead": "",
+      "localSections": [
+        {
+          "heading": "Permit and property checks in East Hanover Township",
+          "paragraphs": [
+            "For exterior work in East Hanover Township, check with East Hanover Township about approvals before changing framing, window openings, or the roofline."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Where can I confirm exterior permit requirements in East Hanover Township?",
+          "a": "For exterior work in East Hanover Township, check with East Hanover Township about approvals before changing framing, window openings, or the roofline."
+        }
+      ],
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=06000US4204321208",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/1/query?where=GEOID%3D%274204321208%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/PUMA_TAD_TAZ_UGA_ZCTA/MapServer/2",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.dauphincounty.gov/about-the-county/municipalities"
+      ],
+      "services": {
+        "roofing": {
+          "answer": "In East Hanover Township, the ACS estimates 1987 as the median building year. Of East Hanover Township’s estimated 2,471 housing units, about 243 date to 1939 or earlier. For East Hanover Township, the median measures building age. Look for East Hanover Township reroofing records to date the covering.",
+          "priceNote": "Published band, not a local bid. Jack Gray, RRO, Pennsylvania Roof Replacement Cost Guide (Roof Observations, updated January 11, 2026) puts architectural asphalt near $7.10 per square foot installed on a simple 6/12 pitch, about $12,070 for 1,700 square feet of roof, including that table's tear-off allowance. Three-tab asphalt is near $6.45 per square foot. The guide says complexity can add as much as 30 percent. Angi, Philadelphia shingle costs, updated May 26, 2026, shows project totals about $7,695 to $24,624, typical near $10,773. Slate on that Pennsylvania table starts near $24 per square foot. None of these figures is a Roof & Beyond price.",
+          "faqs": [
+            {
+              "q": "Can I tell how old a roof is from East Hanover Township housing figures?",
+              "a": "Look for an installation record for your East Hanover Township house. The Census dates the structure itself."
+            },
+            {
+              "q": "For a East Hanover Township reroof, what changes the estimate?",
+              "a": "Roof area, the number of layers to remove, and any decking repairs shape the estimate for a East Hanover Township house."
+            }
+          ]
+        },
+        "roof-repair": {
+          "answer": "The ACS count for East Hanover Township is estimated at 2,471 housing units. Among those East Hanover Township units, about 243 were built before 1940. That is roughly 10% of the East Hanover Township housing stock. By year built, 1987 is the median for East Hanover Township.",
+          "priceNote": "A repair is not a percentage of a replacement. The January 11, 2026 Pennsylvania guide prices full roofs (about $6.45 per square foot for 3-tab and about $7.10 for architectural asphalt on a simple 6/12), not one number for a flashing repair. If the field is done, that replacement band is the published context. The visit decides which scope this house is.",
+          "faqs": [
+            {
+              "q": "Where should I look first for a leak in East Hanover Township?",
+              "a": "Photograph where the stain appears inside your East Hanover Township home and note whether it shows up during wind-driven rain."
+            },
+            {
+              "q": "What affects roof repair cost in East Hanover Township?",
+              "a": "For roof repair in East Hanover Township, the scope depends on the entry point and how far water has reached underneath."
+            }
+          ]
+        },
+        "siding": {
+          "answer": "About 1,708 detached single-family homes are estimated in East Hanover Township. That is roughly 69% of East Hanover Township’s 2,471 housing units. The attached count for East Hanover Township is about 196 single-family units, or 8%. If your East Hanover Township house shares a wall, mark the siding boundary.",
+          "priceNote": "Angi, vinyl siding in Philadelphia, updated February 25, 2026: about $2 to $9 per square foot installed, and a typical project about $6,277 to $16,986. That is a Philadelphia vinyl band. Brick and stone are not in it. It is not a bid for this house.",
+          "faqs": [
+            {
+              "q": "Can I replace one wall of siding in East Hanover Township?",
+              "a": "Ask whether the sound siding at your East Hanover Township house can stay and how the installer will finish the adjoining corners."
+            },
+            {
+              "q": "What affects siding cost in East Hanover Township?",
+              "a": "The wall area at a East Hanover Township home is only part of the scope. Corner trim and repairs to the wall beneath also matter."
+            }
+          ]
+        },
+        "windows": {
+          "answer": "The Census survey places the median in East Hanover Township at 1987 by year built. In East Hanover Township, about 10% of the estimated 2,471 units date to 1939 or earlier. For an opening in a East Hanover Township house, look for evidence of later framing.",
+          "priceNote": "Modernize, Window Replacement Cost in Pennsylvania, updated August 27, 2026: about $1,028 per window installed as a statewide average. The same guide's city table only runs from about $1,019 to $1,038, and it lists both Lancaster and York at $1,028, so it does not show a meaningful local discount. Count the openings on this house.",
+          "faqs": [
+            {
+              "q": "Does every window in my East Hanover Township house need the same installation?",
+              "a": "A sound frame may take an insert at your East Hanover Township house. A deteriorated sill may call for a full-frame scope."
+            },
+            {
+              "q": "How is window replacement priced in East Hanover Township?",
+              "a": "The count, size, and condition of the openings at your East Hanover Township house help decide the scope window by window."
+            }
+          ]
+        },
+        "gutters": {
+          "answer": "About 69% of housing in East Hanover Township is single-family detached. The survey puts the East Hanover Township detached estimate at 1,708, out of 2,471 housing units. On an unattached home in East Hanover Township, check runoff and ground slope on each side.",
+          "priceNote": "Angi, gutter installation in Philadelphia, updated July 8, 2026: about $5 to $36 per linear foot, aluminum about $7 to $12, and a typical project about $737 to $1,998. Outlet location and fascia condition move a job around inside that band. This is not a local bid.",
+          "faqs": [
+            {
+              "q": "Where should the downspouts at my East Hanover Township home go?",
+              "a": "Walk the lot at your East Hanover Township home and look for a path that carries runoff clear of the foundation."
+            },
+            {
+              "q": "What changes the cost of gutters in East Hanover Township?",
+              "a": "Measure the gutter runs at the East Hanover Township house and identify every outlet. Fascia repairs and difficult access add work."
+            }
+          ]
+        },
+        "gutter-guards": {
+          "answer": "The ACS estimates 196 single-family attached homes for East Hanover Township. That is roughly 8% of East Hanover Township’s estimated 2,471 housing units. The survey puts the detached count for East Hanover Township at 1,708, or roughly 69%. On an attached home in East Hanover Township, check who can open the cover for cleaning.",
+          "priceNote": "The same Angi Philadelphia gutter guide, updated July 8, 2026, lists gutter guards around $4 to $11 per linear foot. A cover does not mean the gutter never needs a look, and it is the wrong first step when the trough or the fascia has already failed.",
+          "faqs": [
+            {
+              "q": "What should I check before adding gutter guards in East Hanover Township?",
+              "a": "Look inside the gutters at your East Hanover Township house to see whether needles, leaves, or shingle grit are clogging the outlets."
+            },
+            {
+              "q": "What affects the cost of gutter guards in East Hanover Township?",
+              "a": "The length and profile of each gutter on your East Hanover Township house affect the fit. Repair loose gutters before covering them."
+            }
+          ]
+        }
+      }
+    },
+    "gratz-pa": {
+      "answer": "The ACS estimates 443 housing units in Gratz, with a margin of error of 195 units. In Gratz, the estimated median building year is 1938. For Gratz, approximately 283 units date to 1939 or earlier. The estimated Gratz stock includes about 327 detached houses (74%) and 35 attached single-family homes (8%).",
+      "riskLead": "",
+      "localSections": [
+        {
+          "heading": "Permit and property checks in Gratz",
+          "paragraphs": [
+            "For exterior work in Gratz, check with Gratz Borough about approvals before changing framing, window openings, or the roofline."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Where can I confirm exterior permit requirements in Gratz?",
+          "a": "For exterior work in Gratz, check with Gratz Borough about approvals before changing framing, window openings, or the roofline."
+        }
+      ],
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=16000US4230600",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/1/query?where=GEOID%3D%274204330600%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/PUMA_TAD_TAZ_UGA_ZCTA/MapServer/2",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.dauphincounty.gov/about-the-county/municipalities"
+      ],
+      "services": {
+        "roofing": {
+          "answer": "In Gratz, the ACS estimates 1938 as the median building year. Of Gratz’s estimated 443 housing units, about 283 date to 1939 or earlier. For Gratz, the median measures building age. Look for Gratz reroofing records to date the covering.",
+          "priceNote": "Published band, not a local bid. Jack Gray, RRO, Pennsylvania Roof Replacement Cost Guide (Roof Observations, updated January 11, 2026) puts architectural asphalt near $7.10 per square foot installed on a simple 6/12 pitch, about $12,070 for 1,700 square feet of roof, including that table's tear-off allowance. Three-tab asphalt is near $6.45 per square foot. The guide says complexity can add as much as 30 percent. Angi, Philadelphia shingle costs, updated May 26, 2026, shows project totals about $7,695 to $24,624, typical near $10,773. Slate on that Pennsylvania table starts near $24 per square foot. None of these figures is a Roof & Beyond price.",
+          "faqs": [
+            {
+              "q": "Can I tell how old a roof is from Gratz housing figures?",
+              "a": "Look for an installation record for your Gratz house. The Census dates the structure itself."
+            },
+            {
+              "q": "For a Gratz reroof, what changes the estimate?",
+              "a": "Roof area, the number of layers to remove, and any decking repairs shape the estimate for a Gratz house."
+            }
+          ]
+        },
+        "roof-repair": {
+          "answer": "The ACS count for Gratz is estimated at 443 housing units. Among those Gratz units, about 283 were built before 1940. That is roughly 64% of the Gratz housing stock. By year built, 1938 is the median for Gratz.",
+          "priceNote": "A repair is not a percentage of a replacement. The January 11, 2026 Pennsylvania guide prices full roofs (about $6.45 per square foot for 3-tab and about $7.10 for architectural asphalt on a simple 6/12), not one number for a flashing repair. If the field is done, that replacement band is the published context. The visit decides which scope this house is.",
+          "faqs": [
+            {
+              "q": "Where should I look first for a leak in Gratz?",
+              "a": "Photograph where the stain appears inside your Gratz home and note whether it shows up during wind-driven rain."
+            },
+            {
+              "q": "What affects roof repair cost in Gratz?",
+              "a": "For roof repair in Gratz, the scope depends on the entry point and how far water has reached underneath."
+            }
+          ]
+        },
+        "siding": {
+          "answer": "About 327 detached single-family homes are estimated in Gratz. That is roughly 74% of Gratz’s 443 housing units. The attached count for Gratz is about 35 single-family units, or 8%. If your Gratz house shares a wall, mark the siding boundary.",
+          "priceNote": "Angi, vinyl siding in Philadelphia, updated February 25, 2026: about $2 to $9 per square foot installed, and a typical project about $6,277 to $16,986. That is a Philadelphia vinyl band. Brick and stone are not in it. It is not a bid for this house.",
+          "faqs": [
+            {
+              "q": "Can I replace one wall of siding in Gratz?",
+              "a": "Ask whether the sound siding at your Gratz house can stay and how the installer will finish the adjoining corners."
+            },
+            {
+              "q": "What affects siding cost in Gratz?",
+              "a": "The wall area at a Gratz home is only part of the scope. Corner trim and repairs to the wall beneath also matter."
+            }
+          ]
+        },
+        "windows": {
+          "answer": "The Census survey places the median in Gratz at 1938 by year built. In Gratz, about 64% of the estimated 443 units date to 1939 or earlier. For an opening in a Gratz house, look for evidence of later framing.",
+          "priceNote": "Modernize, Window Replacement Cost in Pennsylvania, updated August 27, 2026: about $1,028 per window installed as a statewide average. The same guide's city table only runs from about $1,019 to $1,038, and it lists both Lancaster and York at $1,028, so it does not show a meaningful local discount. Count the openings on this house.",
+          "faqs": [
+            {
+              "q": "Does every window in my Gratz house need the same installation?",
+              "a": "A sound frame may take an insert at your Gratz house. A deteriorated sill may call for a full-frame scope."
+            },
+            {
+              "q": "How is window replacement priced in Gratz?",
+              "a": "The count, size, and condition of the openings at your Gratz house help decide the scope window by window."
+            }
+          ]
+        },
+        "gutters": {
+          "answer": "About 74% of housing in Gratz is single-family detached. The survey puts the Gratz detached estimate at 327, out of 443 housing units. On an unattached home in Gratz, check runoff and ground slope on each side.",
+          "priceNote": "Angi, gutter installation in Philadelphia, updated July 8, 2026: about $5 to $36 per linear foot, aluminum about $7 to $12, and a typical project about $737 to $1,998. Outlet location and fascia condition move a job around inside that band. This is not a local bid.",
+          "faqs": [
+            {
+              "q": "Where should the downspouts at my Gratz home go?",
+              "a": "Walk the lot at your Gratz home and look for a path that carries runoff clear of the foundation."
+            },
+            {
+              "q": "What changes the cost of gutters in Gratz?",
+              "a": "Measure the gutter runs at the Gratz house and identify every outlet. Fascia repairs and difficult access add work."
+            }
+          ]
+        },
+        "gutter-guards": {
+          "answer": "The ACS estimates 35 single-family attached homes for Gratz. That is roughly 8% of Gratz’s estimated 443 housing units. The survey puts the detached count for Gratz at 327, or roughly 74%. On an attached home in Gratz, check who can open the cover for cleaning.",
+          "priceNote": "The same Angi Philadelphia gutter guide, updated July 8, 2026, lists gutter guards around $4 to $11 per linear foot. A cover does not mean the gutter never needs a look, and it is the wrong first step when the trough or the fascia has already failed.",
+          "faqs": [
+            {
+              "q": "What should I check before adding gutter guards in Gratz?",
+              "a": "Look inside the gutters at your Gratz house to see whether needles, leaves, or shingle grit are clogging the outlets."
+            },
+            {
+              "q": "What affects the cost of gutter guards in Gratz?",
+              "a": "The length and profile of each gutter on your Gratz house affect the fit. Repair loose gutters before covering them."
+            }
+          ]
+        }
+      }
+    },
+    "halifax-township-pa": {
+      "answer": "The ACS estimates 1,463 housing units in Halifax Township, with a margin of error of 150 units. In Halifax Township, the estimated median building year is 1980. For Halifax Township, approximately 229 units date to 1939 or earlier. The estimated Halifax Township stock includes about 1,126 detached houses (77%) and 12 attached single-family homes (1%).",
+      "riskLead": "",
+      "localSections": [
+        {
+          "heading": "Permit and property checks in Halifax Township",
+          "paragraphs": [
+            "For exterior work in Halifax Township, check with Halifax Township about approvals before changing framing, window openings, or the roofline."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Where can I confirm exterior permit requirements in Halifax Township?",
+          "a": "For exterior work in Halifax Township, check with Halifax Township about approvals before changing framing, window openings, or the roofline."
+        }
+      ],
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=06000US4204332040",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/1/query?where=GEOID%3D%274204332040%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/PUMA_TAD_TAZ_UGA_ZCTA/MapServer/2",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.dauphincounty.gov/about-the-county/municipalities"
+      ],
+      "services": {
+        "roofing": {
+          "answer": "In Halifax Township, the ACS estimates 1980 as the median building year. Of Halifax Township’s estimated 1,463 housing units, about 229 date to 1939 or earlier. For Halifax Township, the median measures building age. Look for Halifax Township reroofing records to date the covering.",
+          "priceNote": "Published band, not a local bid. Jack Gray, RRO, Pennsylvania Roof Replacement Cost Guide (Roof Observations, updated January 11, 2026) puts architectural asphalt near $7.10 per square foot installed on a simple 6/12 pitch, about $12,070 for 1,700 square feet of roof, including that table's tear-off allowance. Three-tab asphalt is near $6.45 per square foot. The guide says complexity can add as much as 30 percent. Angi, Philadelphia shingle costs, updated May 26, 2026, shows project totals about $7,695 to $24,624, typical near $10,773. Slate on that Pennsylvania table starts near $24 per square foot. None of these figures is a Roof & Beyond price.",
+          "faqs": [
+            {
+              "q": "Can I tell how old a roof is from Halifax Township housing figures?",
+              "a": "Look for an installation record for your Halifax Township house. The Census dates the structure itself."
+            },
+            {
+              "q": "For a Halifax Township reroof, what changes the estimate?",
+              "a": "Roof area, the number of layers to remove, and any decking repairs shape the estimate for a Halifax Township house."
+            }
+          ]
+        },
+        "roof-repair": {
+          "answer": "The ACS count for Halifax Township is estimated at 1,463 housing units. Among those Halifax Township units, about 229 were built before 1940. That is roughly 16% of the Halifax Township housing stock. By year built, 1980 is the median for Halifax Township.",
+          "priceNote": "A repair is not a percentage of a replacement. The January 11, 2026 Pennsylvania guide prices full roofs (about $6.45 per square foot for 3-tab and about $7.10 for architectural asphalt on a simple 6/12), not one number for a flashing repair. If the field is done, that replacement band is the published context. The visit decides which scope this house is.",
+          "faqs": [
+            {
+              "q": "Where should I look first for a leak in Halifax Township?",
+              "a": "Photograph where the stain appears inside your Halifax Township home and note whether it shows up during wind-driven rain."
+            },
+            {
+              "q": "What affects roof repair cost in Halifax Township?",
+              "a": "For roof repair in Halifax Township, the scope depends on the entry point and how far water has reached underneath."
+            }
+          ]
+        },
+        "siding": {
+          "answer": "About 1,126 detached single-family homes are estimated in Halifax Township. That is roughly 77% of Halifax Township’s 1,463 housing units. The attached count for Halifax Township is about 12 single-family units, or 1%. If your Halifax Township house shares a wall, mark the siding boundary.",
+          "priceNote": "Angi, vinyl siding in Philadelphia, updated February 25, 2026: about $2 to $9 per square foot installed, and a typical project about $6,277 to $16,986. That is a Philadelphia vinyl band. Brick and stone are not in it. It is not a bid for this house.",
+          "faqs": [
+            {
+              "q": "Can I replace one wall of siding in Halifax Township?",
+              "a": "Ask whether the sound siding at your Halifax Township house can stay and how the installer will finish the adjoining corners."
+            },
+            {
+              "q": "What affects siding cost in Halifax Township?",
+              "a": "The wall area at a Halifax Township home is only part of the scope. Corner trim and repairs to the wall beneath also matter."
+            }
+          ]
+        },
+        "windows": {
+          "answer": "The Census survey places the median in Halifax Township at 1980 by year built. In Halifax Township, about 16% of the estimated 1,463 units date to 1939 or earlier. For an opening in a Halifax Township house, look for evidence of later framing.",
+          "priceNote": "Modernize, Window Replacement Cost in Pennsylvania, updated August 27, 2026: about $1,028 per window installed as a statewide average. The same guide's city table only runs from about $1,019 to $1,038, and it lists both Lancaster and York at $1,028, so it does not show a meaningful local discount. Count the openings on this house.",
+          "faqs": [
+            {
+              "q": "Does every window in my Halifax Township house need the same installation?",
+              "a": "A sound frame may take an insert at your Halifax Township house. A deteriorated sill may call for a full-frame scope."
+            },
+            {
+              "q": "How is window replacement priced in Halifax Township?",
+              "a": "The count, size, and condition of the openings at your Halifax Township house help decide the scope window by window."
+            }
+          ]
+        },
+        "gutters": {
+          "answer": "About 77% of housing in Halifax Township is single-family detached. The survey puts the Halifax Township detached estimate at 1,126, out of 1,463 housing units. On an unattached home in Halifax Township, check runoff and ground slope on each side.",
+          "priceNote": "Angi, gutter installation in Philadelphia, updated July 8, 2026: about $5 to $36 per linear foot, aluminum about $7 to $12, and a typical project about $737 to $1,998. Outlet location and fascia condition move a job around inside that band. This is not a local bid.",
+          "faqs": [
+            {
+              "q": "Where should the downspouts at my Halifax Township home go?",
+              "a": "Walk the lot at your Halifax Township home and look for a path that carries runoff clear of the foundation."
+            },
+            {
+              "q": "What changes the cost of gutters in Halifax Township?",
+              "a": "Measure the gutter runs at the Halifax Township house and identify every outlet. Fascia repairs and difficult access add work."
+            }
+          ]
+        },
+        "gutter-guards": {
+          "answer": "The ACS estimates 12 single-family attached homes for Halifax Township. That is roughly 1% of Halifax Township’s estimated 1,463 housing units. The survey puts the detached count for Halifax Township at 1,126, or roughly 77%. On an attached home in Halifax Township, check who can open the cover for cleaning.",
+          "priceNote": "The same Angi Philadelphia gutter guide, updated July 8, 2026, lists gutter guards around $4 to $11 per linear foot. A cover does not mean the gutter never needs a look, and it is the wrong first step when the trough or the fascia has already failed.",
+          "faqs": [
+            {
+              "q": "What should I check before adding gutter guards in Halifax Township?",
+              "a": "Look inside the gutters at your Halifax Township house to see whether needles, leaves, or shingle grit are clogging the outlets."
+            },
+            {
+              "q": "What affects the cost of gutter guards in Halifax Township?",
+              "a": "The length and profile of each gutter on your Halifax Township house affect the fit. Repair loose gutters before covering them."
+            }
+          ]
+        }
+      }
+    },
+    "lawnton-pa": {
+      "answer": "The ACS estimates 1,959 housing units in the Lawnton Census-designated place, with a margin of error of 249 units. In Lawnton, the estimated median building year is 1976. For Lawnton, approximately 63 units date to 1939 or earlier. The estimated Lawnton stock includes about 1,185 detached houses (60%) and 225 attached single-family homes (11%).",
+      "riskLead": "",
+      "localSections": [
+        {
+          "heading": "Permit and property checks in Lawnton",
+          "paragraphs": [
+            "For exterior work in Lawnton, check with Swatara Township about approvals before changing framing, window openings, or the roofline."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Where can I confirm exterior permit requirements in Lawnton?",
+          "a": "For exterior work in Lawnton, check with Swatara Township about approvals before changing framing, window openings, or the roofline."
+        }
+      ],
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=16000US4241944",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/5/query?where=GEOID%3D%274241944%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/PUMA_TAD_TAZ_UGA_ZCTA/MapServer/2",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.dauphincounty.gov/about-the-county/municipalities"
+      ],
+      "services": {
+        "roofing": {
+          "answer": "In the Lawnton Census-designated place, the ACS estimates 1976 as the median building year. Of Lawnton’s estimated 1,959 housing units, about 63 date to 1939 or earlier. For Lawnton, the median measures building age. Look for Lawnton reroofing records to date the covering.",
+          "priceNote": "Published band, not a local bid. Jack Gray, RRO, Pennsylvania Roof Replacement Cost Guide (Roof Observations, updated January 11, 2026) puts architectural asphalt near $7.10 per square foot installed on a simple 6/12 pitch, about $12,070 for 1,700 square feet of roof, including that table's tear-off allowance. Three-tab asphalt is near $6.45 per square foot. The guide says complexity can add as much as 30 percent. Angi, Philadelphia shingle costs, updated May 26, 2026, shows project totals about $7,695 to $24,624, typical near $10,773. Slate on that Pennsylvania table starts near $24 per square foot. None of these figures is a Roof & Beyond price.",
+          "faqs": [
+            {
+              "q": "Can I tell how old a roof is from Lawnton housing figures?",
+              "a": "Look for an installation record for your Lawnton house. The Census dates the structure itself."
+            },
+            {
+              "q": "For a Lawnton reroof, what changes the estimate?",
+              "a": "Roof area, the number of layers to remove, and any decking repairs shape the estimate for a Lawnton house."
+            }
+          ]
+        },
+        "roof-repair": {
+          "answer": "The ACS count for the Lawnton Census-designated place is estimated at 1,959 housing units. Among those Lawnton units, about 63 were built before 1940. That is roughly 3% of the Lawnton housing stock. By year built, 1976 is the median for Lawnton.",
+          "priceNote": "A repair is not a percentage of a replacement. The January 11, 2026 Pennsylvania guide prices full roofs (about $6.45 per square foot for 3-tab and about $7.10 for architectural asphalt on a simple 6/12), not one number for a flashing repair. If the field is done, that replacement band is the published context. The visit decides which scope this house is.",
+          "faqs": [
+            {
+              "q": "Where should I look first for a leak in Lawnton?",
+              "a": "Photograph where the stain appears inside your Lawnton home and note whether it shows up during wind-driven rain."
+            },
+            {
+              "q": "What affects roof repair cost in Lawnton?",
+              "a": "For roof repair in Lawnton, the scope depends on the entry point and how far water has reached underneath."
+            }
+          ]
+        },
+        "siding": {
+          "answer": "About 1,185 detached single-family homes are estimated in the Lawnton Census-designated place. That is roughly 60% of Lawnton’s 1,959 housing units. The attached count for Lawnton is about 225 single-family units, or 11%. If your Lawnton house shares a wall, mark the siding boundary.",
+          "priceNote": "Angi, vinyl siding in Philadelphia, updated February 25, 2026: about $2 to $9 per square foot installed, and a typical project about $6,277 to $16,986. That is a Philadelphia vinyl band. Brick and stone are not in it. It is not a bid for this house.",
+          "faqs": [
+            {
+              "q": "Can I replace one wall of siding in Lawnton?",
+              "a": "Ask whether the sound siding at your Lawnton house can stay and how the installer will finish the adjoining corners."
+            },
+            {
+              "q": "What affects siding cost in Lawnton?",
+              "a": "The wall area at a Lawnton home is only part of the scope. Corner trim and repairs to the wall beneath also matter."
+            }
+          ]
+        },
+        "windows": {
+          "answer": "The Census survey places the median in the Lawnton Census-designated place at 1976 by year built. In Lawnton, about 3% of the estimated 1,959 units date to 1939 or earlier. For an opening in a Lawnton house, look for evidence of later framing.",
+          "priceNote": "Modernize, Window Replacement Cost in Pennsylvania, updated August 27, 2026: about $1,028 per window installed as a statewide average. The same guide's city table only runs from about $1,019 to $1,038, and it lists both Lancaster and York at $1,028, so it does not show a meaningful local discount. Count the openings on this house.",
+          "faqs": [
+            {
+              "q": "Does every window in my Lawnton house need the same installation?",
+              "a": "A sound frame may take an insert at your Lawnton house. A deteriorated sill may call for a full-frame scope."
+            },
+            {
+              "q": "How is window replacement priced in Lawnton?",
+              "a": "The count, size, and condition of the openings at your Lawnton house help decide the scope window by window."
+            }
+          ]
+        },
+        "gutters": {
+          "answer": "About 60% of housing in the Lawnton Census-designated place is single-family detached. The survey puts the Lawnton detached estimate at 1,185, out of 1,959 housing units. On an unattached home in Lawnton, check runoff and ground slope on each side.",
+          "priceNote": "Angi, gutter installation in Philadelphia, updated July 8, 2026: about $5 to $36 per linear foot, aluminum about $7 to $12, and a typical project about $737 to $1,998. Outlet location and fascia condition move a job around inside that band. This is not a local bid.",
+          "faqs": [
+            {
+              "q": "Where should the downspouts at my Lawnton home go?",
+              "a": "Walk the lot at your Lawnton home and look for a path that carries runoff clear of the foundation."
+            },
+            {
+              "q": "What changes the cost of gutters in Lawnton?",
+              "a": "Measure the gutter runs at the Lawnton house and identify every outlet. Fascia repairs and difficult access add work."
+            }
+          ]
+        },
+        "gutter-guards": {
+          "answer": "The ACS estimates 225 single-family attached homes for the Lawnton Census-designated place. That is roughly 11% of Lawnton’s estimated 1,959 housing units. The survey puts the detached count for Lawnton at 1,185, or roughly 60%. On an attached home in Lawnton, check who can open the cover for cleaning.",
+          "priceNote": "The same Angi Philadelphia gutter guide, updated July 8, 2026, lists gutter guards around $4 to $11 per linear foot. A cover does not mean the gutter never needs a look, and it is the wrong first step when the trough or the fascia has already failed.",
+          "faqs": [
+            {
+              "q": "What should I check before adding gutter guards in Lawnton?",
+              "a": "Look inside the gutters at your Lawnton house to see whether needles, leaves, or shingle grit are clogging the outlets."
+            },
+            {
+              "q": "What affects the cost of gutter guards in Lawnton?",
+              "a": "The length and profile of each gutter on your Lawnton house affect the fit. Repair loose gutters before covering them."
+            }
+          ]
+        }
+      }
+    },
+    "londonderry-township-pa": {
+      "answer": "The ACS estimates 1,975 housing units in Londonderry Township, with a margin of error of 224 units. In Londonderry Township, the estimated median building year is 1978. For Londonderry Township, approximately 115 units date to 1939 or earlier. The estimated Londonderry Township stock includes about 1,612 detached houses (82%) and 39 attached single-family homes (2%).",
+      "riskLead": "",
+      "localSections": [
+        {
+          "heading": "Permit and property checks in Londonderry Township",
+          "paragraphs": [
+            "For exterior work in Londonderry Township, check with Londonderry Township about approvals before changing framing, window openings, or the roofline."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Where can I confirm exterior permit requirements in Londonderry Township?",
+          "a": "For exterior work in Londonderry Township, check with Londonderry Township about approvals before changing framing, window openings, or the roofline."
+        }
+      ],
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=06000US4204344464",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/1/query?where=GEOID%3D%274204344464%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/PUMA_TAD_TAZ_UGA_ZCTA/MapServer/2",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.dauphincounty.gov/about-the-county/municipalities"
+      ],
+      "services": {
+        "roofing": {
+          "answer": "In Londonderry Township, the ACS estimates 1978 as the median building year. Of Londonderry Township’s estimated 1,975 housing units, about 115 date to 1939 or earlier. For Londonderry Township, the median measures building age. Look for Londonderry Township reroofing records to date the covering.",
+          "priceNote": "Published band, not a local bid. Jack Gray, RRO, Pennsylvania Roof Replacement Cost Guide (Roof Observations, updated January 11, 2026) puts architectural asphalt near $7.10 per square foot installed on a simple 6/12 pitch, about $12,070 for 1,700 square feet of roof, including that table's tear-off allowance. Three-tab asphalt is near $6.45 per square foot. The guide says complexity can add as much as 30 percent. Angi, Philadelphia shingle costs, updated May 26, 2026, shows project totals about $7,695 to $24,624, typical near $10,773. Slate on that Pennsylvania table starts near $24 per square foot. None of these figures is a Roof & Beyond price.",
+          "faqs": [
+            {
+              "q": "Can I tell how old a roof is from Londonderry Township housing figures?",
+              "a": "Look for an installation record for your Londonderry Township house. The Census dates the structure itself."
+            },
+            {
+              "q": "For a Londonderry Township reroof, what changes the estimate?",
+              "a": "Roof area, the number of layers to remove, and any decking repairs shape the estimate for a Londonderry Township house."
+            }
+          ]
+        },
+        "roof-repair": {
+          "answer": "The ACS count for Londonderry Township is estimated at 1,975 housing units. Among those Londonderry Township units, about 115 were built before 1940. That is roughly 6% of the Londonderry Township housing stock. By year built, 1978 is the median for Londonderry Township.",
+          "priceNote": "A repair is not a percentage of a replacement. The January 11, 2026 Pennsylvania guide prices full roofs (about $6.45 per square foot for 3-tab and about $7.10 for architectural asphalt on a simple 6/12), not one number for a flashing repair. If the field is done, that replacement band is the published context. The visit decides which scope this house is.",
+          "faqs": [
+            {
+              "q": "Where should I look first for a leak in Londonderry Township?",
+              "a": "Photograph where the stain appears inside your Londonderry Township home and note whether it shows up during wind-driven rain."
+            },
+            {
+              "q": "What affects roof repair cost in Londonderry Township?",
+              "a": "For roof repair in Londonderry Township, the scope depends on the entry point and how far water has reached underneath."
+            }
+          ]
+        },
+        "siding": {
+          "answer": "About 1,612 detached single-family homes are estimated in Londonderry Township. That is roughly 82% of Londonderry Township’s 1,975 housing units. The attached count for Londonderry Township is about 39 single-family units, or 2%. If your Londonderry Township house shares a wall, mark the siding boundary.",
+          "priceNote": "Angi, vinyl siding in Philadelphia, updated February 25, 2026: about $2 to $9 per square foot installed, and a typical project about $6,277 to $16,986. That is a Philadelphia vinyl band. Brick and stone are not in it. It is not a bid for this house.",
+          "faqs": [
+            {
+              "q": "Can I replace one wall of siding in Londonderry Township?",
+              "a": "Ask whether the sound siding at your Londonderry Township house can stay and how the installer will finish the adjoining corners."
+            },
+            {
+              "q": "What affects siding cost in Londonderry Township?",
+              "a": "The wall area at a Londonderry Township home is only part of the scope. Corner trim and repairs to the wall beneath also matter."
+            }
+          ]
+        },
+        "windows": {
+          "answer": "The Census survey places the median in Londonderry Township at 1978 by year built. In Londonderry Township, about 6% of the estimated 1,975 units date to 1939 or earlier. For an opening in a Londonderry Township house, look for evidence of later framing.",
+          "priceNote": "Modernize, Window Replacement Cost in Pennsylvania, updated August 27, 2026: about $1,028 per window installed as a statewide average. The same guide's city table only runs from about $1,019 to $1,038, and it lists both Lancaster and York at $1,028, so it does not show a meaningful local discount. Count the openings on this house.",
+          "faqs": [
+            {
+              "q": "Does every window in my Londonderry Township house need the same installation?",
+              "a": "A sound frame may take an insert at your Londonderry Township house. A deteriorated sill may call for a full-frame scope."
+            },
+            {
+              "q": "How is window replacement priced in Londonderry Township?",
+              "a": "The count, size, and condition of the openings at your Londonderry Township house help decide the scope window by window."
+            }
+          ]
+        },
+        "gutters": {
+          "answer": "About 82% of housing in Londonderry Township is single-family detached. The survey puts the Londonderry Township detached estimate at 1,612, out of 1,975 housing units. On an unattached home in Londonderry Township, check runoff and ground slope on each side.",
+          "priceNote": "Angi, gutter installation in Philadelphia, updated July 8, 2026: about $5 to $36 per linear foot, aluminum about $7 to $12, and a typical project about $737 to $1,998. Outlet location and fascia condition move a job around inside that band. This is not a local bid.",
+          "faqs": [
+            {
+              "q": "Where should the downspouts at my Londonderry Township home go?",
+              "a": "Walk the lot at your Londonderry Township home and look for a path that carries runoff clear of the foundation."
+            },
+            {
+              "q": "What changes the cost of gutters in Londonderry Township?",
+              "a": "Measure the gutter runs at the Londonderry Township house and identify every outlet. Fascia repairs and difficult access add work."
+            }
+          ]
+        },
+        "gutter-guards": {
+          "answer": "The ACS estimates 39 single-family attached homes for Londonderry Township. That is roughly 2% of Londonderry Township’s estimated 1,975 housing units. The survey puts the detached count for Londonderry Township at 1,612, or roughly 82%. On an attached home in Londonderry Township, check who can open the cover for cleaning.",
+          "priceNote": "The same Angi Philadelphia gutter guide, updated July 8, 2026, lists gutter guards around $4 to $11 per linear foot. A cover does not mean the gutter never needs a look, and it is the wrong first step when the trough or the fascia has already failed.",
+          "faqs": [
+            {
+              "q": "What should I check before adding gutter guards in Londonderry Township?",
+              "a": "Look inside the gutters at your Londonderry Township house to see whether needles, leaves, or shingle grit are clogging the outlets."
+            },
+            {
+              "q": "What affects the cost of gutter guards in Londonderry Township?",
+              "a": "The length and profile of each gutter on your Londonderry Township house affect the fit. Repair loose gutters before covering them."
+            }
+          ]
+        }
+      }
+    },
+    "lykens-pa": {
+      "answer": "The ACS estimates 970 housing units in Lykens, with a margin of error of 180 units. In Lykens, the estimated median building year is 1938. For Lykens, approximately 541 units date to 1939 or earlier. The estimated Lykens stock includes about 580 detached houses (60%) and 198 attached single-family homes (20%).",
+      "riskLead": "",
+      "localSections": [
+        {
+          "heading": "Permit and property checks in Lykens",
+          "paragraphs": [
+            "For exterior work in Lykens, check with Lykens Borough about approvals before changing framing, window openings, or the roofline."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Where can I confirm exterior permit requirements in Lykens?",
+          "a": "For exterior work in Lykens, check with Lykens Borough about approvals before changing framing, window openings, or the roofline."
+        }
+      ],
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=16000US4245592",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/1/query?where=GEOID%3D%274204345592%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/PUMA_TAD_TAZ_UGA_ZCTA/MapServer/2",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.dauphincounty.gov/about-the-county/municipalities"
+      ],
+      "services": {
+        "roofing": {
+          "answer": "In Lykens, the ACS estimates 1938 as the median building year. Of Lykens’s estimated 970 housing units, about 541 date to 1939 or earlier. For Lykens, the median measures building age. Look for Lykens reroofing records to date the covering.",
+          "priceNote": "Published band, not a local bid. Jack Gray, RRO, Pennsylvania Roof Replacement Cost Guide (Roof Observations, updated January 11, 2026) puts architectural asphalt near $7.10 per square foot installed on a simple 6/12 pitch, about $12,070 for 1,700 square feet of roof, including that table's tear-off allowance. Three-tab asphalt is near $6.45 per square foot. The guide says complexity can add as much as 30 percent. Angi, Philadelphia shingle costs, updated May 26, 2026, shows project totals about $7,695 to $24,624, typical near $10,773. Slate on that Pennsylvania table starts near $24 per square foot. None of these figures is a Roof & Beyond price.",
+          "faqs": [
+            {
+              "q": "Can I tell how old a roof is from Lykens housing figures?",
+              "a": "Look for an installation record for your Lykens house. The Census dates the structure itself."
+            },
+            {
+              "q": "For a Lykens reroof, what changes the estimate?",
+              "a": "Roof area, the number of layers to remove, and any decking repairs shape the estimate for a Lykens house."
+            }
+          ]
+        },
+        "roof-repair": {
+          "answer": "The ACS count for Lykens is estimated at 970 housing units. Among those Lykens units, about 541 were built before 1940. That is roughly 56% of the Lykens housing stock. By year built, 1938 is the median for Lykens.",
+          "priceNote": "A repair is not a percentage of a replacement. The January 11, 2026 Pennsylvania guide prices full roofs (about $6.45 per square foot for 3-tab and about $7.10 for architectural asphalt on a simple 6/12), not one number for a flashing repair. If the field is done, that replacement band is the published context. The visit decides which scope this house is.",
+          "faqs": [
+            {
+              "q": "Where should I look first for a leak in Lykens?",
+              "a": "Photograph where the stain appears inside your Lykens home and note whether it shows up during wind-driven rain."
+            },
+            {
+              "q": "What affects roof repair cost in Lykens?",
+              "a": "For roof repair in Lykens, the scope depends on the entry point and how far water has reached underneath."
+            }
+          ]
+        },
+        "siding": {
+          "answer": "About 580 detached single-family homes are estimated in Lykens. That is roughly 60% of Lykens’s 970 housing units. The attached count for Lykens is about 198 single-family units, or 20%. If your Lykens house shares a wall, mark the siding boundary.",
+          "priceNote": "Angi, vinyl siding in Philadelphia, updated February 25, 2026: about $2 to $9 per square foot installed, and a typical project about $6,277 to $16,986. That is a Philadelphia vinyl band. Brick and stone are not in it. It is not a bid for this house.",
+          "faqs": [
+            {
+              "q": "Can I replace one wall of siding in Lykens?",
+              "a": "Ask whether the sound siding at your Lykens house can stay and how the installer will finish the adjoining corners."
+            },
+            {
+              "q": "What affects siding cost in Lykens?",
+              "a": "The wall area at a Lykens home is only part of the scope. Corner trim and repairs to the wall beneath also matter."
+            }
+          ]
+        },
+        "windows": {
+          "answer": "The Census survey places the median in Lykens at 1938 by year built. In Lykens, about 56% of the estimated 970 units date to 1939 or earlier. For an opening in a Lykens house, look for evidence of later framing.",
+          "priceNote": "Modernize, Window Replacement Cost in Pennsylvania, updated August 27, 2026: about $1,028 per window installed as a statewide average. The same guide's city table only runs from about $1,019 to $1,038, and it lists both Lancaster and York at $1,028, so it does not show a meaningful local discount. Count the openings on this house.",
+          "faqs": [
+            {
+              "q": "Does every window in my Lykens house need the same installation?",
+              "a": "A sound frame may take an insert at your Lykens house. A deteriorated sill may call for a full-frame scope."
+            },
+            {
+              "q": "How is window replacement priced in Lykens?",
+              "a": "The count, size, and condition of the openings at your Lykens house help decide the scope window by window."
+            }
+          ]
+        },
+        "gutters": {
+          "answer": "About 60% of housing in Lykens is single-family detached. The survey puts the Lykens detached estimate at 580, out of 970 housing units. On an unattached home in Lykens, check runoff and ground slope on each side.",
+          "priceNote": "Angi, gutter installation in Philadelphia, updated July 8, 2026: about $5 to $36 per linear foot, aluminum about $7 to $12, and a typical project about $737 to $1,998. Outlet location and fascia condition move a job around inside that band. This is not a local bid.",
+          "faqs": [
+            {
+              "q": "Where should the downspouts at my Lykens home go?",
+              "a": "Walk the lot at your Lykens home and look for a path that carries runoff clear of the foundation."
+            },
+            {
+              "q": "What changes the cost of gutters in Lykens?",
+              "a": "Measure the gutter runs at the Lykens house and identify every outlet. Fascia repairs and difficult access add work."
+            }
+          ]
+        },
+        "gutter-guards": {
+          "answer": "The ACS estimates 198 single-family attached homes for Lykens. That is roughly 20% of Lykens’s estimated 970 housing units. The survey puts the detached count for Lykens at 580, or roughly 60%. On an attached home in Lykens, check who can open the cover for cleaning.",
+          "priceNote": "The same Angi Philadelphia gutter guide, updated July 8, 2026, lists gutter guards around $4 to $11 per linear foot. A cover does not mean the gutter never needs a look, and it is the wrong first step when the trough or the fascia has already failed.",
+          "faqs": [
+            {
+              "q": "What should I check before adding gutter guards in Lykens?",
+              "a": "Look inside the gutters at your Lykens house to see whether needles, leaves, or shingle grit are clogging the outlets."
+            },
+            {
+              "q": "What affects the cost of gutter guards in Lykens?",
+              "a": "The length and profile of each gutter on your Lykens house affect the fit. Repair loose gutters before covering them."
+            }
+          ]
+        }
+      }
+    },
+    "middle-paxton-township-pa": {
+      "answer": "The ACS estimates 2,507 housing units in Middle Paxton Township, with a margin of error of 189 units. In Middle Paxton Township, the estimated median building year is 1976. For Middle Paxton Township, approximately 200 units date to 1939 or earlier. The estimated Middle Paxton Township stock includes about 2,275 detached houses (91%) and 53 attached single-family homes (2%).",
+      "riskLead": "",
+      "localSections": [
+        {
+          "heading": "Permit and property checks in Middle Paxton Township",
+          "paragraphs": [
+            "For exterior work in Middle Paxton Township, check with Middle Paxton Township about approvals before changing framing, window openings, or the roofline."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Where can I confirm exterior permit requirements in Middle Paxton Township?",
+          "a": "For exterior work in Middle Paxton Township, check with Middle Paxton Township about approvals before changing framing, window openings, or the roofline."
+        }
+      ],
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=06000US4204349040",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/1/query?where=GEOID%3D%274204349040%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/PUMA_TAD_TAZ_UGA_ZCTA/MapServer/2",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.dauphincounty.gov/about-the-county/municipalities"
+      ],
+      "services": {
+        "roofing": {
+          "answer": "In Middle Paxton Township, the ACS estimates 1976 as the median building year. Of Middle Paxton Township’s estimated 2,507 housing units, about 200 date to 1939 or earlier. For Middle Paxton Township, the median measures building age. Look for Middle Paxton Township reroofing records to date the covering.",
+          "priceNote": "Published band, not a local bid. Jack Gray, RRO, Pennsylvania Roof Replacement Cost Guide (Roof Observations, updated January 11, 2026) puts architectural asphalt near $7.10 per square foot installed on a simple 6/12 pitch, about $12,070 for 1,700 square feet of roof, including that table's tear-off allowance. Three-tab asphalt is near $6.45 per square foot. The guide says complexity can add as much as 30 percent. Angi, Philadelphia shingle costs, updated May 26, 2026, shows project totals about $7,695 to $24,624, typical near $10,773. Slate on that Pennsylvania table starts near $24 per square foot. None of these figures is a Roof & Beyond price.",
+          "faqs": [
+            {
+              "q": "Can I tell how old a roof is from Middle Paxton Township housing figures?",
+              "a": "Look for an installation record for your Middle Paxton Township house. The Census dates the structure itself."
+            },
+            {
+              "q": "For a Middle Paxton Township reroof, what changes the estimate?",
+              "a": "Roof area, the number of layers to remove, and any decking repairs shape the estimate for a Middle Paxton Township house."
+            }
+          ]
+        },
+        "roof-repair": {
+          "answer": "The ACS count for Middle Paxton Township is estimated at 2,507 housing units. Among those Middle Paxton Township units, about 200 were built before 1940. That is roughly 8% of the Middle Paxton Township housing stock. By year built, 1976 is the median for Middle Paxton Township.",
+          "priceNote": "A repair is not a percentage of a replacement. The January 11, 2026 Pennsylvania guide prices full roofs (about $6.45 per square foot for 3-tab and about $7.10 for architectural asphalt on a simple 6/12), not one number for a flashing repair. If the field is done, that replacement band is the published context. The visit decides which scope this house is.",
+          "faqs": [
+            {
+              "q": "Where should I look first for a leak in Middle Paxton Township?",
+              "a": "Photograph where the stain appears inside your Middle Paxton Township home and note whether it shows up during wind-driven rain."
+            },
+            {
+              "q": "What affects roof repair cost in Middle Paxton Township?",
+              "a": "For roof repair in Middle Paxton Township, the scope depends on the entry point and how far water has reached underneath."
+            }
+          ]
+        },
+        "siding": {
+          "answer": "About 2,275 detached single-family homes are estimated in Middle Paxton Township. That is roughly 91% of Middle Paxton Township’s 2,507 housing units. The attached count for Middle Paxton Township is about 53 single-family units, or 2%. If your Middle Paxton Township house shares a wall, mark the siding boundary.",
+          "priceNote": "Angi, vinyl siding in Philadelphia, updated February 25, 2026: about $2 to $9 per square foot installed, and a typical project about $6,277 to $16,986. That is a Philadelphia vinyl band. Brick and stone are not in it. It is not a bid for this house.",
+          "faqs": [
+            {
+              "q": "Can I replace one wall of siding in Middle Paxton Township?",
+              "a": "Ask whether the sound siding at your Middle Paxton Township house can stay and how the installer will finish the adjoining corners."
+            },
+            {
+              "q": "What affects siding cost in Middle Paxton Township?",
+              "a": "The wall area at a Middle Paxton Township home is only part of the scope. Corner trim and repairs to the wall beneath also matter."
+            }
+          ]
+        },
+        "windows": {
+          "answer": "The Census survey places the median in Middle Paxton Township at 1976 by year built. In Middle Paxton Township, about 8% of the estimated 2,507 units date to 1939 or earlier. For an opening in a Middle Paxton Township house, look for evidence of later framing.",
+          "priceNote": "Modernize, Window Replacement Cost in Pennsylvania, updated August 27, 2026: about $1,028 per window installed as a statewide average. The same guide's city table only runs from about $1,019 to $1,038, and it lists both Lancaster and York at $1,028, so it does not show a meaningful local discount. Count the openings on this house.",
+          "faqs": [
+            {
+              "q": "Does every window in my Middle Paxton Township house need the same installation?",
+              "a": "A sound frame may take an insert at your Middle Paxton Township house. A deteriorated sill may call for a full-frame scope."
+            },
+            {
+              "q": "How is window replacement priced in Middle Paxton Township?",
+              "a": "The count, size, and condition of the openings at your Middle Paxton Township house help decide the scope window by window."
+            }
+          ]
+        },
+        "gutters": {
+          "answer": "About 91% of housing in Middle Paxton Township is single-family detached. The survey puts the Middle Paxton Township detached estimate at 2,275, out of 2,507 housing units. On an unattached home in Middle Paxton Township, check runoff and ground slope on each side.",
+          "priceNote": "Angi, gutter installation in Philadelphia, updated July 8, 2026: about $5 to $36 per linear foot, aluminum about $7 to $12, and a typical project about $737 to $1,998. Outlet location and fascia condition move a job around inside that band. This is not a local bid.",
+          "faqs": [
+            {
+              "q": "Where should the downspouts at my Middle Paxton Township home go?",
+              "a": "Walk the lot at your Middle Paxton Township home and look for a path that carries runoff clear of the foundation."
+            },
+            {
+              "q": "What changes the cost of gutters in Middle Paxton Township?",
+              "a": "Measure the gutter runs at the Middle Paxton Township house and identify every outlet. Fascia repairs and difficult access add work."
+            }
+          ]
+        },
+        "gutter-guards": {
+          "answer": "The ACS estimates 53 single-family attached homes for Middle Paxton Township. That is roughly 2% of Middle Paxton Township’s estimated 2,507 housing units. The survey puts the detached count for Middle Paxton Township at 2,275, or roughly 91%. On an attached home in Middle Paxton Township, check who can open the cover for cleaning.",
+          "priceNote": "The same Angi Philadelphia gutter guide, updated July 8, 2026, lists gutter guards around $4 to $11 per linear foot. A cover does not mean the gutter never needs a look, and it is the wrong first step when the trough or the fascia has already failed.",
+          "faqs": [
+            {
+              "q": "What should I check before adding gutter guards in Middle Paxton Township?",
+              "a": "Look inside the gutters at your Middle Paxton Township house to see whether needles, leaves, or shingle grit are clogging the outlets."
+            },
+            {
+              "q": "What affects the cost of gutter guards in Middle Paxton Township?",
+              "a": "The length and profile of each gutter on your Middle Paxton Township house affect the fit. Repair loose gutters before covering them."
+            }
+          ]
+        }
+      }
+    },
+    "paxtonia-pa": {
+      "answer": "The ACS estimates 1,896 housing units in the Paxtonia Census-designated place, with a margin of error of 345 units. In Paxtonia, the estimated median building year is 1975. For Paxtonia, approximately 166 units date to 1939 or earlier. The estimated Paxtonia stock includes about 1,237 detached houses (65%) and 158 attached single-family homes (8%).",
+      "riskLead": "",
+      "localSections": [
+        {
+          "heading": "Permit and property checks in Paxtonia",
+          "paragraphs": [
+            "For exterior work in Paxtonia, check with Lower Paxton Township about approvals before changing framing, window openings, or the roofline."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Where can I confirm exterior permit requirements in Paxtonia?",
+          "a": "For exterior work in Paxtonia, check with Lower Paxton Township about approvals before changing framing, window openings, or the roofline."
+        }
+      ],
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=16000US4258528",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/5/query?where=GEOID%3D%274258528%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/PUMA_TAD_TAZ_UGA_ZCTA/MapServer/2",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.dauphincounty.gov/about-the-county/municipalities"
+      ],
+      "services": {
+        "roofing": {
+          "answer": "In the Paxtonia Census-designated place, the ACS estimates 1975 as the median building year. Of Paxtonia’s estimated 1,896 housing units, about 166 date to 1939 or earlier. For Paxtonia, the median measures building age. Look for Paxtonia reroofing records to date the covering.",
+          "priceNote": "Published band, not a local bid. Jack Gray, RRO, Pennsylvania Roof Replacement Cost Guide (Roof Observations, updated January 11, 2026) puts architectural asphalt near $7.10 per square foot installed on a simple 6/12 pitch, about $12,070 for 1,700 square feet of roof, including that table's tear-off allowance. Three-tab asphalt is near $6.45 per square foot. The guide says complexity can add as much as 30 percent. Angi, Philadelphia shingle costs, updated May 26, 2026, shows project totals about $7,695 to $24,624, typical near $10,773. Slate on that Pennsylvania table starts near $24 per square foot. None of these figures is a Roof & Beyond price.",
+          "faqs": [
+            {
+              "q": "Can I tell how old a roof is from Paxtonia housing figures?",
+              "a": "Look for an installation record for your Paxtonia house. The Census dates the structure itself."
+            },
+            {
+              "q": "For a Paxtonia reroof, what changes the estimate?",
+              "a": "Roof area, the number of layers to remove, and any decking repairs shape the estimate for a Paxtonia house."
+            }
+          ]
+        },
+        "roof-repair": {
+          "answer": "The ACS count for the Paxtonia Census-designated place is estimated at 1,896 housing units. Among those Paxtonia units, about 166 were built before 1940. That is roughly 9% of the Paxtonia housing stock. By year built, 1975 is the median for Paxtonia.",
+          "priceNote": "A repair is not a percentage of a replacement. The January 11, 2026 Pennsylvania guide prices full roofs (about $6.45 per square foot for 3-tab and about $7.10 for architectural asphalt on a simple 6/12), not one number for a flashing repair. If the field is done, that replacement band is the published context. The visit decides which scope this house is.",
+          "faqs": [
+            {
+              "q": "Where should I look first for a leak in Paxtonia?",
+              "a": "Photograph where the stain appears inside your Paxtonia home and note whether it shows up during wind-driven rain."
+            },
+            {
+              "q": "What affects roof repair cost in Paxtonia?",
+              "a": "For roof repair in Paxtonia, the scope depends on the entry point and how far water has reached underneath."
+            }
+          ]
+        },
+        "siding": {
+          "answer": "About 1,237 detached single-family homes are estimated in the Paxtonia Census-designated place. That is roughly 65% of Paxtonia’s 1,896 housing units. The attached count for Paxtonia is about 158 single-family units, or 8%. If your Paxtonia house shares a wall, mark the siding boundary.",
+          "priceNote": "Angi, vinyl siding in Philadelphia, updated February 25, 2026: about $2 to $9 per square foot installed, and a typical project about $6,277 to $16,986. That is a Philadelphia vinyl band. Brick and stone are not in it. It is not a bid for this house.",
+          "faqs": [
+            {
+              "q": "Can I replace one wall of siding in Paxtonia?",
+              "a": "Ask whether the sound siding at your Paxtonia house can stay and how the installer will finish the adjoining corners."
+            },
+            {
+              "q": "What affects siding cost in Paxtonia?",
+              "a": "The wall area at a Paxtonia home is only part of the scope. Corner trim and repairs to the wall beneath also matter."
+            }
+          ]
+        },
+        "windows": {
+          "answer": "The Census survey places the median in the Paxtonia Census-designated place at 1975 by year built. In Paxtonia, about 9% of the estimated 1,896 units date to 1939 or earlier. For an opening in a Paxtonia house, look for evidence of later framing.",
+          "priceNote": "Modernize, Window Replacement Cost in Pennsylvania, updated August 27, 2026: about $1,028 per window installed as a statewide average. The same guide's city table only runs from about $1,019 to $1,038, and it lists both Lancaster and York at $1,028, so it does not show a meaningful local discount. Count the openings on this house.",
+          "faqs": [
+            {
+              "q": "Does every window in my Paxtonia house need the same installation?",
+              "a": "A sound frame may take an insert at your Paxtonia house. A deteriorated sill may call for a full-frame scope."
+            },
+            {
+              "q": "How is window replacement priced in Paxtonia?",
+              "a": "The count, size, and condition of the openings at your Paxtonia house help decide the scope window by window."
+            }
+          ]
+        },
+        "gutters": {
+          "answer": "About 65% of housing in the Paxtonia Census-designated place is single-family detached. The survey puts the Paxtonia detached estimate at 1,237, out of 1,896 housing units. On an unattached home in Paxtonia, check runoff and ground slope on each side.",
+          "priceNote": "Angi, gutter installation in Philadelphia, updated July 8, 2026: about $5 to $36 per linear foot, aluminum about $7 to $12, and a typical project about $737 to $1,998. Outlet location and fascia condition move a job around inside that band. This is not a local bid.",
+          "faqs": [
+            {
+              "q": "Where should the downspouts at my Paxtonia home go?",
+              "a": "Walk the lot at your Paxtonia home and look for a path that carries runoff clear of the foundation."
+            },
+            {
+              "q": "What changes the cost of gutters in Paxtonia?",
+              "a": "Measure the gutter runs at the Paxtonia house and identify every outlet. Fascia repairs and difficult access add work."
+            }
+          ]
+        },
+        "gutter-guards": {
+          "answer": "The ACS estimates 158 single-family attached homes for the Paxtonia Census-designated place. That is roughly 8% of Paxtonia’s estimated 1,896 housing units. The survey puts the detached count for Paxtonia at 1,237, or roughly 65%. On an attached home in Paxtonia, check who can open the cover for cleaning.",
+          "priceNote": "The same Angi Philadelphia gutter guide, updated July 8, 2026, lists gutter guards around $4 to $11 per linear foot. A cover does not mean the gutter never needs a look, and it is the wrong first step when the trough or the fascia has already failed.",
+          "faqs": [
+            {
+              "q": "What should I check before adding gutter guards in Paxtonia?",
+              "a": "Look inside the gutters at your Paxtonia house to see whether needles, leaves, or shingle grit are clogging the outlets."
+            },
+            {
+              "q": "What affects the cost of gutter guards in Paxtonia?",
+              "a": "The length and profile of each gutter on your Paxtonia house affect the fit. Repair loose gutters before covering them."
+            }
+          ]
+        }
+      }
+    },
+    "pillow-pa": {
+      "answer": "The ACS estimates 115 housing units in Pillow, with a margin of error of 27 units. In Pillow, the estimated median building year is 1938. For Pillow, approximately 73 units date to 1939 or earlier. The estimated Pillow stock includes about 90 detached houses (78%) and 7 attached single-family homes (6%).",
+      "riskLead": "",
+      "localSections": [
+        {
+          "heading": "Permit and property checks in Pillow",
+          "paragraphs": [
+            "For exterior work in Pillow, check with Pillow Borough about approvals before changing framing, window openings, or the roofline."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Where can I confirm exterior permit requirements in Pillow?",
+          "a": "For exterior work in Pillow, check with Pillow Borough about approvals before changing framing, window openings, or the roofline."
+        }
+      ],
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=16000US4260264",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/1/query?where=GEOID%3D%274204360264%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/PUMA_TAD_TAZ_UGA_ZCTA/MapServer/2",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.dauphincounty.gov/about-the-county/municipalities"
+      ],
+      "services": {
+        "roofing": {
+          "answer": "In Pillow, the ACS estimates 1938 as the median building year. Of Pillow’s estimated 115 housing units, about 73 date to 1939 or earlier. For Pillow, the median measures building age. Look for Pillow reroofing records to date the covering.",
+          "priceNote": "Published band, not a local bid. Jack Gray, RRO, Pennsylvania Roof Replacement Cost Guide (Roof Observations, updated January 11, 2026) puts architectural asphalt near $7.10 per square foot installed on a simple 6/12 pitch, about $12,070 for 1,700 square feet of roof, including that table's tear-off allowance. Three-tab asphalt is near $6.45 per square foot. The guide says complexity can add as much as 30 percent. Angi, Philadelphia shingle costs, updated May 26, 2026, shows project totals about $7,695 to $24,624, typical near $10,773. Slate on that Pennsylvania table starts near $24 per square foot. None of these figures is a Roof & Beyond price.",
+          "faqs": [
+            {
+              "q": "Can I tell how old a roof is from Pillow housing figures?",
+              "a": "Look for an installation record for your Pillow house. The Census dates the structure itself."
+            },
+            {
+              "q": "For a Pillow reroof, what changes the estimate?",
+              "a": "Roof area, the number of layers to remove, and any decking repairs shape the estimate for a Pillow house."
+            }
+          ]
+        },
+        "roof-repair": {
+          "answer": "The ACS count for Pillow is estimated at 115 housing units. Among those Pillow units, about 73 were built before 1940. That is roughly 63% of the Pillow housing stock. By year built, 1938 is the median for Pillow.",
+          "priceNote": "A repair is not a percentage of a replacement. The January 11, 2026 Pennsylvania guide prices full roofs (about $6.45 per square foot for 3-tab and about $7.10 for architectural asphalt on a simple 6/12), not one number for a flashing repair. If the field is done, that replacement band is the published context. The visit decides which scope this house is.",
+          "faqs": [
+            {
+              "q": "Where should I look first for a leak in Pillow?",
+              "a": "Photograph where the stain appears inside your Pillow home and note whether it shows up during wind-driven rain."
+            },
+            {
+              "q": "What affects roof repair cost in Pillow?",
+              "a": "For roof repair in Pillow, the scope depends on the entry point and how far water has reached underneath."
+            }
+          ]
+        },
+        "siding": {
+          "answer": "About 90 detached single-family homes are estimated in Pillow. That is roughly 78% of Pillow’s 115 housing units. The attached count for Pillow is about 7 single-family units, or 6%. If your Pillow house shares a wall, mark the siding boundary.",
+          "priceNote": "Angi, vinyl siding in Philadelphia, updated February 25, 2026: about $2 to $9 per square foot installed, and a typical project about $6,277 to $16,986. That is a Philadelphia vinyl band. Brick and stone are not in it. It is not a bid for this house.",
+          "faqs": [
+            {
+              "q": "Can I replace one wall of siding in Pillow?",
+              "a": "Ask whether the sound siding at your Pillow house can stay and how the installer will finish the adjoining corners."
+            },
+            {
+              "q": "What affects siding cost in Pillow?",
+              "a": "The wall area at a Pillow home is only part of the scope. Corner trim and repairs to the wall beneath also matter."
+            }
+          ]
+        },
+        "windows": {
+          "answer": "The Census survey places the median in Pillow at 1938 by year built. In Pillow, about 63% of the estimated 115 units date to 1939 or earlier. For an opening in a Pillow house, look for evidence of later framing.",
+          "priceNote": "Modernize, Window Replacement Cost in Pennsylvania, updated August 27, 2026: about $1,028 per window installed as a statewide average. The same guide's city table only runs from about $1,019 to $1,038, and it lists both Lancaster and York at $1,028, so it does not show a meaningful local discount. Count the openings on this house.",
+          "faqs": [
+            {
+              "q": "Does every window in my Pillow house need the same installation?",
+              "a": "A sound frame may take an insert at your Pillow house. A deteriorated sill may call for a full-frame scope."
+            },
+            {
+              "q": "How is window replacement priced in Pillow?",
+              "a": "The count, size, and condition of the openings at your Pillow house help decide the scope window by window."
+            }
+          ]
+        },
+        "gutters": {
+          "answer": "About 78% of housing in Pillow is single-family detached. The survey puts the Pillow detached estimate at 90, out of 115 housing units. On an unattached home in Pillow, check runoff and ground slope on each side.",
+          "priceNote": "Angi, gutter installation in Philadelphia, updated July 8, 2026: about $5 to $36 per linear foot, aluminum about $7 to $12, and a typical project about $737 to $1,998. Outlet location and fascia condition move a job around inside that band. This is not a local bid.",
+          "faqs": [
+            {
+              "q": "Where should the downspouts at my Pillow home go?",
+              "a": "Walk the lot at your Pillow home and look for a path that carries runoff clear of the foundation."
+            },
+            {
+              "q": "What changes the cost of gutters in Pillow?",
+              "a": "Measure the gutter runs at the Pillow house and identify every outlet. Fascia repairs and difficult access add work."
+            }
+          ]
+        },
+        "gutter-guards": {
+          "answer": "The ACS estimates 7 single-family attached homes for Pillow. That is roughly 6% of Pillow’s estimated 115 housing units. The survey puts the detached count for Pillow at 90, or roughly 78%. On an attached home in Pillow, check who can open the cover for cleaning.",
+          "priceNote": "The same Angi Philadelphia gutter guide, updated July 8, 2026, lists gutter guards around $4 to $11 per linear foot. A cover does not mean the gutter never needs a look, and it is the wrong first step when the trough or the fascia has already failed.",
+          "faqs": [
+            {
+              "q": "What should I check before adding gutter guards in Pillow?",
+              "a": "Look inside the gutters at your Pillow house to see whether needles, leaves, or shingle grit are clogging the outlets."
+            },
+            {
+              "q": "What affects the cost of gutter guards in Pillow?",
+              "a": "The length and profile of each gutter on your Pillow house affect the fit. Repair loose gutters before covering them."
+            }
+          ]
+        }
+      }
+    },
+    "progress-pa": {
+      "answer": "The ACS estimates 4,828 housing units in the Progress Census-designated place, with a margin of error of 491 units. In Progress, the estimated median building year is 1960. For Progress, approximately 709 units date to 1939 or earlier. The estimated Progress stock includes about 2,991 detached houses (62%) and 142 attached single-family homes (3%).",
+      "riskLead": "",
+      "localSections": [
+        {
+          "heading": "Permit and property checks in Progress",
+          "paragraphs": [
+            "For exterior work in Progress, check with Susquehanna Township about approvals before changing framing, window openings, or the roofline."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Where can I confirm exterior permit requirements in Progress?",
+          "a": "For exterior work in Progress, check with Susquehanna Township about approvals before changing framing, window openings, or the roofline."
+        }
+      ],
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=16000US4262736",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/5/query?where=GEOID%3D%274262736%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/PUMA_TAD_TAZ_UGA_ZCTA/MapServer/2",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.dauphincounty.gov/about-the-county/municipalities"
+      ],
+      "services": {
+        "roofing": {
+          "answer": "In the Progress Census-designated place, the ACS estimates 1960 as the median building year. Of Progress’s estimated 4,828 housing units, about 709 date to 1939 or earlier. For Progress, the median measures building age. Look for Progress reroofing records to date the covering.",
+          "priceNote": "Published band, not a local bid. Jack Gray, RRO, Pennsylvania Roof Replacement Cost Guide (Roof Observations, updated January 11, 2026) puts architectural asphalt near $7.10 per square foot installed on a simple 6/12 pitch, about $12,070 for 1,700 square feet of roof, including that table's tear-off allowance. Three-tab asphalt is near $6.45 per square foot. The guide says complexity can add as much as 30 percent. Angi, Philadelphia shingle costs, updated May 26, 2026, shows project totals about $7,695 to $24,624, typical near $10,773. Slate on that Pennsylvania table starts near $24 per square foot. None of these figures is a Roof & Beyond price.",
+          "faqs": [
+            {
+              "q": "Can I tell how old a roof is from Progress housing figures?",
+              "a": "Look for an installation record for your Progress house. The Census dates the structure itself."
+            },
+            {
+              "q": "For a Progress reroof, what changes the estimate?",
+              "a": "Roof area, the number of layers to remove, and any decking repairs shape the estimate for a Progress house."
+            }
+          ]
+        },
+        "roof-repair": {
+          "answer": "The ACS count for the Progress Census-designated place is estimated at 4,828 housing units. Among those Progress units, about 709 were built before 1940. That is roughly 15% of the Progress housing stock. By year built, 1960 is the median for Progress.",
+          "priceNote": "A repair is not a percentage of a replacement. The January 11, 2026 Pennsylvania guide prices full roofs (about $6.45 per square foot for 3-tab and about $7.10 for architectural asphalt on a simple 6/12), not one number for a flashing repair. If the field is done, that replacement band is the published context. The visit decides which scope this house is.",
+          "faqs": [
+            {
+              "q": "Where should I look first for a leak in Progress?",
+              "a": "Photograph where the stain appears inside your Progress home and note whether it shows up during wind-driven rain."
+            },
+            {
+              "q": "What affects roof repair cost in Progress?",
+              "a": "For roof repair in Progress, the scope depends on the entry point and how far water has reached underneath."
+            }
+          ]
+        },
+        "siding": {
+          "answer": "About 2,991 detached single-family homes are estimated in the Progress Census-designated place. That is roughly 62% of Progress’s 4,828 housing units. The attached count for Progress is about 142 single-family units, or 3%. If your Progress house shares a wall, mark the siding boundary.",
+          "priceNote": "Angi, vinyl siding in Philadelphia, updated February 25, 2026: about $2 to $9 per square foot installed, and a typical project about $6,277 to $16,986. That is a Philadelphia vinyl band. Brick and stone are not in it. It is not a bid for this house.",
+          "faqs": [
+            {
+              "q": "Can I replace one wall of siding in Progress?",
+              "a": "Ask whether the sound siding at your Progress house can stay and how the installer will finish the adjoining corners."
+            },
+            {
+              "q": "What affects siding cost in Progress?",
+              "a": "The wall area at a Progress home is only part of the scope. Corner trim and repairs to the wall beneath also matter."
+            }
+          ]
+        },
+        "windows": {
+          "answer": "The Census survey places the median in the Progress Census-designated place at 1960 by year built. In Progress, about 15% of the estimated 4,828 units date to 1939 or earlier. For an opening in a Progress house, look for evidence of later framing.",
+          "priceNote": "Modernize, Window Replacement Cost in Pennsylvania, updated August 27, 2026: about $1,028 per window installed as a statewide average. The same guide's city table only runs from about $1,019 to $1,038, and it lists both Lancaster and York at $1,028, so it does not show a meaningful local discount. Count the openings on this house.",
+          "faqs": [
+            {
+              "q": "Does every window in my Progress house need the same installation?",
+              "a": "A sound frame may take an insert at your Progress house. A deteriorated sill may call for a full-frame scope."
+            },
+            {
+              "q": "How is window replacement priced in Progress?",
+              "a": "The count, size, and condition of the openings at your Progress house help decide the scope window by window."
+            }
+          ]
+        },
+        "gutters": {
+          "answer": "About 62% of housing in the Progress Census-designated place is single-family detached. The survey puts the Progress detached estimate at 2,991, out of 4,828 housing units. On an unattached home in Progress, check runoff and ground slope on each side.",
+          "priceNote": "Angi, gutter installation in Philadelphia, updated July 8, 2026: about $5 to $36 per linear foot, aluminum about $7 to $12, and a typical project about $737 to $1,998. Outlet location and fascia condition move a job around inside that band. This is not a local bid.",
+          "faqs": [
+            {
+              "q": "Where should the downspouts at my Progress home go?",
+              "a": "Walk the lot at your Progress home and look for a path that carries runoff clear of the foundation."
+            },
+            {
+              "q": "What changes the cost of gutters in Progress?",
+              "a": "Measure the gutter runs at the Progress house and identify every outlet. Fascia repairs and difficult access add work."
+            }
+          ]
+        },
+        "gutter-guards": {
+          "answer": "The ACS estimates 142 single-family attached homes for the Progress Census-designated place. That is roughly 3% of Progress’s estimated 4,828 housing units. The survey puts the detached count for Progress at 2,991, or roughly 62%. On an attached home in Progress, check who can open the cover for cleaning.",
+          "priceNote": "The same Angi Philadelphia gutter guide, updated July 8, 2026, lists gutter guards around $4 to $11 per linear foot. A cover does not mean the gutter never needs a look, and it is the wrong first step when the trough or the fascia has already failed.",
+          "faqs": [
+            {
+              "q": "What should I check before adding gutter guards in Progress?",
+              "a": "Look inside the gutters at your Progress house to see whether needles, leaves, or shingle grit are clogging the outlets."
+            },
+            {
+              "q": "What affects the cost of gutter guards in Progress?",
+              "a": "The length and profile of each gutter on your Progress house affect the fit. Repair loose gutters before covering them."
+            }
+          ]
+        }
+      }
+    },
+    "royalton-pa": {
+      "answer": "The ACS estimates 503 housing units in Royalton, with a margin of error of 121 units. In Royalton, the estimated median building year is 1954. For Royalton, approximately 179 units date to 1939 or earlier. The estimated Royalton stock includes about 294 detached houses (58%) and 150 attached single-family homes (30%).",
+      "riskLead": "",
+      "localSections": [
+        {
+          "heading": "Permit and property checks in Royalton",
+          "paragraphs": [
+            "For exterior work in Royalton, check with Royalton Borough about approvals before changing framing, window openings, or the roofline."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Where can I confirm exterior permit requirements in Royalton?",
+          "a": "For exterior work in Royalton, check with Royalton Borough about approvals before changing framing, window openings, or the roofline."
+        }
+      ],
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=16000US4266560",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/1/query?where=GEOID%3D%274204366560%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/PUMA_TAD_TAZ_UGA_ZCTA/MapServer/2",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.dauphincounty.gov/about-the-county/municipalities"
+      ],
+      "services": {
+        "roofing": {
+          "answer": "In Royalton, the ACS estimates 1954 as the median building year. Of Royalton’s estimated 503 housing units, about 179 date to 1939 or earlier. For Royalton, the median measures building age. Look for Royalton reroofing records to date the covering.",
+          "priceNote": "Published band, not a local bid. Jack Gray, RRO, Pennsylvania Roof Replacement Cost Guide (Roof Observations, updated January 11, 2026) puts architectural asphalt near $7.10 per square foot installed on a simple 6/12 pitch, about $12,070 for 1,700 square feet of roof, including that table's tear-off allowance. Three-tab asphalt is near $6.45 per square foot. The guide says complexity can add as much as 30 percent. Angi, Philadelphia shingle costs, updated May 26, 2026, shows project totals about $7,695 to $24,624, typical near $10,773. Slate on that Pennsylvania table starts near $24 per square foot. None of these figures is a Roof & Beyond price.",
+          "faqs": [
+            {
+              "q": "Can I tell how old a roof is from Royalton housing figures?",
+              "a": "Look for an installation record for your Royalton house. The Census dates the structure itself."
+            },
+            {
+              "q": "For a Royalton reroof, what changes the estimate?",
+              "a": "Roof area, the number of layers to remove, and any decking repairs shape the estimate for a Royalton house."
+            }
+          ]
+        },
+        "roof-repair": {
+          "answer": "The ACS count for Royalton is estimated at 503 housing units. Among those Royalton units, about 179 were built before 1940. That is roughly 36% of the Royalton housing stock. By year built, 1954 is the median for Royalton.",
+          "priceNote": "A repair is not a percentage of a replacement. The January 11, 2026 Pennsylvania guide prices full roofs (about $6.45 per square foot for 3-tab and about $7.10 for architectural asphalt on a simple 6/12), not one number for a flashing repair. If the field is done, that replacement band is the published context. The visit decides which scope this house is.",
+          "faqs": [
+            {
+              "q": "Where should I look first for a leak in Royalton?",
+              "a": "Photograph where the stain appears inside your Royalton home and note whether it shows up during wind-driven rain."
+            },
+            {
+              "q": "What affects roof repair cost in Royalton?",
+              "a": "For roof repair in Royalton, the scope depends on the entry point and how far water has reached underneath."
+            }
+          ]
+        },
+        "siding": {
+          "answer": "About 294 detached single-family homes are estimated in Royalton. That is roughly 58% of Royalton’s 503 housing units. The attached count for Royalton is about 150 single-family units, or 30%. If your Royalton house shares a wall, mark the siding boundary.",
+          "priceNote": "Angi, vinyl siding in Philadelphia, updated February 25, 2026: about $2 to $9 per square foot installed, and a typical project about $6,277 to $16,986. That is a Philadelphia vinyl band. Brick and stone are not in it. It is not a bid for this house.",
+          "faqs": [
+            {
+              "q": "Can I replace one wall of siding in Royalton?",
+              "a": "Ask whether the sound siding at your Royalton house can stay and how the installer will finish the adjoining corners."
+            },
+            {
+              "q": "What affects siding cost in Royalton?",
+              "a": "The wall area at a Royalton home is only part of the scope. Corner trim and repairs to the wall beneath also matter."
+            }
+          ]
+        },
+        "windows": {
+          "answer": "The Census survey places the median in Royalton at 1954 by year built. In Royalton, about 36% of the estimated 503 units date to 1939 or earlier. For an opening in a Royalton house, look for evidence of later framing.",
+          "priceNote": "Modernize, Window Replacement Cost in Pennsylvania, updated August 27, 2026: about $1,028 per window installed as a statewide average. The same guide's city table only runs from about $1,019 to $1,038, and it lists both Lancaster and York at $1,028, so it does not show a meaningful local discount. Count the openings on this house.",
+          "faqs": [
+            {
+              "q": "Does every window in my Royalton house need the same installation?",
+              "a": "A sound frame may take an insert at your Royalton house. A deteriorated sill may call for a full-frame scope."
+            },
+            {
+              "q": "How is window replacement priced in Royalton?",
+              "a": "The count, size, and condition of the openings at your Royalton house help decide the scope window by window."
+            }
+          ]
+        },
+        "gutters": {
+          "answer": "About 58% of housing in Royalton is single-family detached. The survey puts the Royalton detached estimate at 294, out of 503 housing units. On an unattached home in Royalton, check runoff and ground slope on each side.",
+          "priceNote": "Angi, gutter installation in Philadelphia, updated July 8, 2026: about $5 to $36 per linear foot, aluminum about $7 to $12, and a typical project about $737 to $1,998. Outlet location and fascia condition move a job around inside that band. This is not a local bid.",
+          "faqs": [
+            {
+              "q": "Where should the downspouts at my Royalton home go?",
+              "a": "Walk the lot at your Royalton home and look for a path that carries runoff clear of the foundation."
+            },
+            {
+              "q": "What changes the cost of gutters in Royalton?",
+              "a": "Measure the gutter runs at the Royalton house and identify every outlet. Fascia repairs and difficult access add work."
+            }
+          ]
+        },
+        "gutter-guards": {
+          "answer": "The ACS estimates 150 single-family attached homes for Royalton. That is roughly 30% of Royalton’s estimated 503 housing units. The survey puts the detached count for Royalton at 294, or roughly 58%. On an attached home in Royalton, check who can open the cover for cleaning.",
+          "priceNote": "The same Angi Philadelphia gutter guide, updated July 8, 2026, lists gutter guards around $4 to $11 per linear foot. A cover does not mean the gutter never needs a look, and it is the wrong first step when the trough or the fascia has already failed.",
+          "faqs": [
+            {
+              "q": "What should I check before adding gutter guards in Royalton?",
+              "a": "Look inside the gutters at your Royalton house to see whether needles, leaves, or shingle grit are clogging the outlets."
+            },
+            {
+              "q": "What affects the cost of gutter guards in Royalton?",
+              "a": "The length and profile of each gutter on your Royalton house affect the fit. Repair loose gutters before covering them."
+            }
+          ]
+        }
+      }
+    },
+    "rutherford-pa": {
+      "answer": "The ACS estimates 2,441 housing units in the Rutherford Census-designated place, with a margin of error of 357 units. In Rutherford, the estimated median building year is 1980. For Rutherford, approximately 170 units date to 1939 or earlier. The estimated Rutherford stock includes about 1,356 detached houses (56%) and 707 attached single-family homes (29%).",
+      "riskLead": "",
+      "localSections": [
+        {
+          "heading": "Permit and property checks in Rutherford",
+          "paragraphs": [
+            "For exterior work in Rutherford, check with Swatara Township about approvals before changing framing, window openings, or the roofline."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Where can I confirm exterior permit requirements in Rutherford?",
+          "a": "For exterior work in Rutherford, check with Swatara Township about approvals before changing framing, window openings, or the roofline."
+        }
+      ],
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=16000US4266864",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/5/query?where=GEOID%3D%274266864%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/PUMA_TAD_TAZ_UGA_ZCTA/MapServer/2",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.dauphincounty.gov/about-the-county/municipalities"
+      ],
+      "services": {
+        "roofing": {
+          "answer": "In the Rutherford Census-designated place, the ACS estimates 1980 as the median building year. Of Rutherford’s estimated 2,441 housing units, about 170 date to 1939 or earlier. For Rutherford, the median measures building age. Look for Rutherford reroofing records to date the covering.",
+          "priceNote": "Published band, not a local bid. Jack Gray, RRO, Pennsylvania Roof Replacement Cost Guide (Roof Observations, updated January 11, 2026) puts architectural asphalt near $7.10 per square foot installed on a simple 6/12 pitch, about $12,070 for 1,700 square feet of roof, including that table's tear-off allowance. Three-tab asphalt is near $6.45 per square foot. The guide says complexity can add as much as 30 percent. Angi, Philadelphia shingle costs, updated May 26, 2026, shows project totals about $7,695 to $24,624, typical near $10,773. Slate on that Pennsylvania table starts near $24 per square foot. None of these figures is a Roof & Beyond price.",
+          "faqs": [
+            {
+              "q": "Can I tell how old a roof is from Rutherford housing figures?",
+              "a": "Look for an installation record for your Rutherford house. The Census dates the structure itself."
+            },
+            {
+              "q": "For a Rutherford reroof, what changes the estimate?",
+              "a": "Roof area, the number of layers to remove, and any decking repairs shape the estimate for a Rutherford house."
+            }
+          ]
+        },
+        "roof-repair": {
+          "answer": "The ACS count for the Rutherford Census-designated place is estimated at 2,441 housing units. Among those Rutherford units, about 170 were built before 1940. That is roughly 7% of the Rutherford housing stock. By year built, 1980 is the median for Rutherford.",
+          "priceNote": "A repair is not a percentage of a replacement. The January 11, 2026 Pennsylvania guide prices full roofs (about $6.45 per square foot for 3-tab and about $7.10 for architectural asphalt on a simple 6/12), not one number for a flashing repair. If the field is done, that replacement band is the published context. The visit decides which scope this house is.",
+          "faqs": [
+            {
+              "q": "Where should I look first for a leak in Rutherford?",
+              "a": "Photograph where the stain appears inside your Rutherford home and note whether it shows up during wind-driven rain."
+            },
+            {
+              "q": "What affects roof repair cost in Rutherford?",
+              "a": "For roof repair in Rutherford, the scope depends on the entry point and how far water has reached underneath."
+            }
+          ]
+        },
+        "siding": {
+          "answer": "About 1,356 detached single-family homes are estimated in the Rutherford Census-designated place. That is roughly 56% of Rutherford’s 2,441 housing units. The attached count for Rutherford is about 707 single-family units, or 29%. If your Rutherford house shares a wall, mark the siding boundary.",
+          "priceNote": "Angi, vinyl siding in Philadelphia, updated February 25, 2026: about $2 to $9 per square foot installed, and a typical project about $6,277 to $16,986. That is a Philadelphia vinyl band. Brick and stone are not in it. It is not a bid for this house.",
+          "faqs": [
+            {
+              "q": "Can I replace one wall of siding in Rutherford?",
+              "a": "Ask whether the sound siding at your Rutherford house can stay and how the installer will finish the adjoining corners."
+            },
+            {
+              "q": "What affects siding cost in Rutherford?",
+              "a": "The wall area at a Rutherford home is only part of the scope. Corner trim and repairs to the wall beneath also matter."
+            }
+          ]
+        },
+        "windows": {
+          "answer": "The Census survey places the median in the Rutherford Census-designated place at 1980 by year built. In Rutherford, about 7% of the estimated 2,441 units date to 1939 or earlier. For an opening in a Rutherford house, look for evidence of later framing.",
+          "priceNote": "Modernize, Window Replacement Cost in Pennsylvania, updated August 27, 2026: about $1,028 per window installed as a statewide average. The same guide's city table only runs from about $1,019 to $1,038, and it lists both Lancaster and York at $1,028, so it does not show a meaningful local discount. Count the openings on this house.",
+          "faqs": [
+            {
+              "q": "Does every window in my Rutherford house need the same installation?",
+              "a": "A sound frame may take an insert at your Rutherford house. A deteriorated sill may call for a full-frame scope."
+            },
+            {
+              "q": "How is window replacement priced in Rutherford?",
+              "a": "The count, size, and condition of the openings at your Rutherford house help decide the scope window by window."
+            }
+          ]
+        },
+        "gutters": {
+          "answer": "About 56% of housing in the Rutherford Census-designated place is single-family detached. The survey puts the Rutherford detached estimate at 1,356, out of 2,441 housing units. On an unattached home in Rutherford, check runoff and ground slope on each side.",
+          "priceNote": "Angi, gutter installation in Philadelphia, updated July 8, 2026: about $5 to $36 per linear foot, aluminum about $7 to $12, and a typical project about $737 to $1,998. Outlet location and fascia condition move a job around inside that band. This is not a local bid.",
+          "faqs": [
+            {
+              "q": "Where should the downspouts at my Rutherford home go?",
+              "a": "Walk the lot at your Rutherford home and look for a path that carries runoff clear of the foundation."
+            },
+            {
+              "q": "What changes the cost of gutters in Rutherford?",
+              "a": "Measure the gutter runs at the Rutherford house and identify every outlet. Fascia repairs and difficult access add work."
+            }
+          ]
+        },
+        "gutter-guards": {
+          "answer": "The ACS estimates 707 single-family attached homes for the Rutherford Census-designated place. That is roughly 29% of Rutherford’s estimated 2,441 housing units. The survey puts the detached count for Rutherford at 1,356, or roughly 56%. On an attached home in Rutherford, check who can open the cover for cleaning.",
+          "priceNote": "The same Angi Philadelphia gutter guide, updated July 8, 2026, lists gutter guards around $4 to $11 per linear foot. A cover does not mean the gutter never needs a look, and it is the wrong first step when the trough or the fascia has already failed.",
+          "faqs": [
+            {
+              "q": "What should I check before adding gutter guards in Rutherford?",
+              "a": "Look inside the gutters at your Rutherford house to see whether needles, leaves, or shingle grit are clogging the outlets."
+            },
+            {
+              "q": "What affects the cost of gutter guards in Rutherford?",
+              "a": "The length and profile of each gutter on your Rutherford house affect the fit. Repair loose gutters before covering them."
+            }
+          ]
+        }
+      }
+    },
+    "skyline-view-pa": {
+      "answer": "The ACS estimates 2,351 housing units in the Skyline View Census-designated place, with a margin of error of 352 units. In Skyline View, the estimated median building year is 2002. For Skyline View, approximately 21 units date to 1939 or earlier. The estimated Skyline View stock includes about 1,050 detached houses (45%) and 1,020 attached single-family homes (43%).",
+      "riskLead": "",
+      "localSections": [
+        {
+          "heading": "Permit and property checks in Skyline View",
+          "paragraphs": [
+            "For exterior work in Skyline View, check with West Hanover Township about approvals before changing framing, window openings, or the roofline."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Where can I confirm exterior permit requirements in Skyline View?",
+          "a": "For exterior work in Skyline View, check with West Hanover Township about approvals before changing framing, window openings, or the roofline."
+        }
+      ],
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=16000US4271032",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/5/query?where=GEOID%3D%274271032%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/PUMA_TAD_TAZ_UGA_ZCTA/MapServer/2",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.dauphincounty.gov/about-the-county/municipalities"
+      ],
+      "services": {
+        "roofing": {
+          "answer": "In the Skyline View Census-designated place, the ACS estimates 2002 as the median building year. Of Skyline View’s estimated 2,351 housing units, about 21 date to 1939 or earlier. For Skyline View, the median measures building age. Look for Skyline View reroofing records to date the covering.",
+          "priceNote": "Published band, not a local bid. Jack Gray, RRO, Pennsylvania Roof Replacement Cost Guide (Roof Observations, updated January 11, 2026) puts architectural asphalt near $7.10 per square foot installed on a simple 6/12 pitch, about $12,070 for 1,700 square feet of roof, including that table's tear-off allowance. Three-tab asphalt is near $6.45 per square foot. The guide says complexity can add as much as 30 percent. Angi, Philadelphia shingle costs, updated May 26, 2026, shows project totals about $7,695 to $24,624, typical near $10,773. Slate on that Pennsylvania table starts near $24 per square foot. None of these figures is a Roof & Beyond price.",
+          "faqs": [
+            {
+              "q": "Can I tell how old a roof is from Skyline View housing figures?",
+              "a": "Look for an installation record for your Skyline View house. The Census dates the structure itself."
+            },
+            {
+              "q": "For a Skyline View reroof, what changes the estimate?",
+              "a": "Roof area, the number of layers to remove, and any decking repairs shape the estimate for a Skyline View house."
+            }
+          ]
+        },
+        "roof-repair": {
+          "answer": "The ACS count for the Skyline View Census-designated place is estimated at 2,351 housing units. Among those Skyline View units, about 21 were built before 1940. That is roughly 1% of the Skyline View housing stock. By year built, 2002 is the median for Skyline View.",
+          "priceNote": "A repair is not a percentage of a replacement. The January 11, 2026 Pennsylvania guide prices full roofs (about $6.45 per square foot for 3-tab and about $7.10 for architectural asphalt on a simple 6/12), not one number for a flashing repair. If the field is done, that replacement band is the published context. The visit decides which scope this house is.",
+          "faqs": [
+            {
+              "q": "Where should I look first for a leak in Skyline View?",
+              "a": "Photograph where the stain appears inside your Skyline View home and note whether it shows up during wind-driven rain."
+            },
+            {
+              "q": "What affects roof repair cost in Skyline View?",
+              "a": "For roof repair in Skyline View, the scope depends on the entry point and how far water has reached underneath."
+            }
+          ]
+        },
+        "siding": {
+          "answer": "About 1,050 detached single-family homes are estimated in the Skyline View Census-designated place. That is roughly 45% of Skyline View’s 2,351 housing units. The attached count for Skyline View is about 1,020 single-family units, or 43%. If your Skyline View house shares a wall, mark the siding boundary.",
+          "priceNote": "Angi, vinyl siding in Philadelphia, updated February 25, 2026: about $2 to $9 per square foot installed, and a typical project about $6,277 to $16,986. That is a Philadelphia vinyl band. Brick and stone are not in it. It is not a bid for this house.",
+          "faqs": [
+            {
+              "q": "Can I replace one wall of siding in Skyline View?",
+              "a": "Ask whether the sound siding at your Skyline View house can stay and how the installer will finish the adjoining corners."
+            },
+            {
+              "q": "What affects siding cost in Skyline View?",
+              "a": "The wall area at a Skyline View home is only part of the scope. Corner trim and repairs to the wall beneath also matter."
+            }
+          ]
+        },
+        "windows": {
+          "answer": "The Census survey places the median in the Skyline View Census-designated place at 2002 by year built. In Skyline View, about 1% of the estimated 2,351 units date to 1939 or earlier. For an opening in a Skyline View house, look for evidence of later framing.",
+          "priceNote": "Modernize, Window Replacement Cost in Pennsylvania, updated August 27, 2026: about $1,028 per window installed as a statewide average. The same guide's city table only runs from about $1,019 to $1,038, and it lists both Lancaster and York at $1,028, so it does not show a meaningful local discount. Count the openings on this house.",
+          "faqs": [
+            {
+              "q": "Does every window in my Skyline View house need the same installation?",
+              "a": "A sound frame may take an insert at your Skyline View house. A deteriorated sill may call for a full-frame scope."
+            },
+            {
+              "q": "How is window replacement priced in Skyline View?",
+              "a": "The count, size, and condition of the openings at your Skyline View house help decide the scope window by window."
+            }
+          ]
+        },
+        "gutters": {
+          "answer": "About 45% of housing in the Skyline View Census-designated place is single-family detached. The survey puts the Skyline View detached estimate at 1,050, out of 2,351 housing units. On an unattached home in Skyline View, check runoff and ground slope on each side.",
+          "priceNote": "Angi, gutter installation in Philadelphia, updated July 8, 2026: about $5 to $36 per linear foot, aluminum about $7 to $12, and a typical project about $737 to $1,998. Outlet location and fascia condition move a job around inside that band. This is not a local bid.",
+          "faqs": [
+            {
+              "q": "Where should the downspouts at my Skyline View home go?",
+              "a": "Walk the lot at your Skyline View home and look for a path that carries runoff clear of the foundation."
+            },
+            {
+              "q": "What changes the cost of gutters in Skyline View?",
+              "a": "Measure the gutter runs at the Skyline View house and identify every outlet. Fascia repairs and difficult access add work."
+            }
+          ]
+        },
+        "gutter-guards": {
+          "answer": "The ACS estimates 1,020 single-family attached homes for the Skyline View Census-designated place. That is roughly 43% of Skyline View’s estimated 2,351 housing units. The survey puts the detached count for Skyline View at 1,050, or roughly 45%. On an attached home in Skyline View, check who can open the cover for cleaning.",
+          "priceNote": "The same Angi Philadelphia gutter guide, updated July 8, 2026, lists gutter guards around $4 to $11 per linear foot. A cover does not mean the gutter never needs a look, and it is the wrong first step when the trough or the fascia has already failed.",
+          "faqs": [
+            {
+              "q": "What should I check before adding gutter guards in Skyline View?",
+              "a": "Look inside the gutters at your Skyline View house to see whether needles, leaves, or shingle grit are clogging the outlets."
+            },
+            {
+              "q": "What affects the cost of gutter guards in Skyline View?",
+              "a": "The length and profile of each gutter on your Skyline View house affect the fit. Repair loose gutters before covering them."
+            }
+          ]
+        }
+      }
+    },
+    "south-hanover-township-pa": {
+      "answer": "The ACS estimates 2,922 housing units in South Hanover Township, with a margin of error of 197 units. In South Hanover Township, the estimated median building year is 1996. For South Hanover Township, approximately 120 units date to 1939 or earlier. The estimated South Hanover Township stock includes about 1,685 detached houses (58%) and 564 attached single-family homes (19%).",
+      "riskLead": "",
+      "localSections": [
+        {
+          "heading": "Permit and property checks in South Hanover Township",
+          "paragraphs": [
+            "For exterior work in South Hanover Township, check with South Hanover Township about approvals before changing framing, window openings, or the roofline."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Where can I confirm exterior permit requirements in South Hanover Township?",
+          "a": "For exterior work in South Hanover Township, check with South Hanover Township about approvals before changing framing, window openings, or the roofline."
+        }
+      ],
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=06000US4204372200",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/1/query?where=GEOID%3D%274204372200%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/PUMA_TAD_TAZ_UGA_ZCTA/MapServer/2",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.dauphincounty.gov/about-the-county/municipalities"
+      ],
+      "services": {
+        "roofing": {
+          "answer": "In South Hanover Township, the ACS estimates 1996 as the median building year. Of South Hanover Township’s estimated 2,922 housing units, about 120 date to 1939 or earlier. For South Hanover Township, the median measures building age. Look for South Hanover Township reroofing records to date the covering.",
+          "priceNote": "Published band, not a local bid. Jack Gray, RRO, Pennsylvania Roof Replacement Cost Guide (Roof Observations, updated January 11, 2026) puts architectural asphalt near $7.10 per square foot installed on a simple 6/12 pitch, about $12,070 for 1,700 square feet of roof, including that table's tear-off allowance. Three-tab asphalt is near $6.45 per square foot. The guide says complexity can add as much as 30 percent. Angi, Philadelphia shingle costs, updated May 26, 2026, shows project totals about $7,695 to $24,624, typical near $10,773. Slate on that Pennsylvania table starts near $24 per square foot. None of these figures is a Roof & Beyond price.",
+          "faqs": [
+            {
+              "q": "Can I tell how old a roof is from South Hanover Township housing figures?",
+              "a": "Look for an installation record for your South Hanover Township house. The Census dates the structure itself."
+            },
+            {
+              "q": "For a South Hanover Township reroof, what changes the estimate?",
+              "a": "Roof area, the number of layers to remove, and any decking repairs shape the estimate for a South Hanover Township house."
+            }
+          ]
+        },
+        "roof-repair": {
+          "answer": "The ACS count for South Hanover Township is estimated at 2,922 housing units. Among those South Hanover Township units, about 120 were built before 1940. That is roughly 4% of the South Hanover Township housing stock. By year built, 1996 is the median for South Hanover Township.",
+          "priceNote": "A repair is not a percentage of a replacement. The January 11, 2026 Pennsylvania guide prices full roofs (about $6.45 per square foot for 3-tab and about $7.10 for architectural asphalt on a simple 6/12), not one number for a flashing repair. If the field is done, that replacement band is the published context. The visit decides which scope this house is.",
+          "faqs": [
+            {
+              "q": "Where should I look first for a leak in South Hanover Township?",
+              "a": "Photograph where the stain appears inside your South Hanover Township home and note whether it shows up during wind-driven rain."
+            },
+            {
+              "q": "What affects roof repair cost in South Hanover Township?",
+              "a": "For roof repair in South Hanover Township, the scope depends on the entry point and how far water has reached underneath."
+            }
+          ]
+        },
+        "siding": {
+          "answer": "About 1,685 detached single-family homes are estimated in South Hanover Township. That is roughly 58% of South Hanover Township’s 2,922 housing units. The attached count for South Hanover Township is about 564 single-family units, or 19%. If your South Hanover Township house shares a wall, mark the siding boundary.",
+          "priceNote": "Angi, vinyl siding in Philadelphia, updated February 25, 2026: about $2 to $9 per square foot installed, and a typical project about $6,277 to $16,986. That is a Philadelphia vinyl band. Brick and stone are not in it. It is not a bid for this house.",
+          "faqs": [
+            {
+              "q": "Can I replace one wall of siding in South Hanover Township?",
+              "a": "Ask whether the sound siding at your South Hanover Township house can stay and how the installer will finish the adjoining corners."
+            },
+            {
+              "q": "What affects siding cost in South Hanover Township?",
+              "a": "The wall area at a South Hanover Township home is only part of the scope. Corner trim and repairs to the wall beneath also matter."
+            }
+          ]
+        },
+        "windows": {
+          "answer": "The Census survey places the median in South Hanover Township at 1996 by year built. In South Hanover Township, about 4% of the estimated 2,922 units date to 1939 or earlier. For an opening in a South Hanover Township house, look for evidence of later framing.",
+          "priceNote": "Modernize, Window Replacement Cost in Pennsylvania, updated August 27, 2026: about $1,028 per window installed as a statewide average. The same guide's city table only runs from about $1,019 to $1,038, and it lists both Lancaster and York at $1,028, so it does not show a meaningful local discount. Count the openings on this house.",
+          "faqs": [
+            {
+              "q": "Does every window in my South Hanover Township house need the same installation?",
+              "a": "A sound frame may take an insert at your South Hanover Township house. A deteriorated sill may call for a full-frame scope."
+            },
+            {
+              "q": "How is window replacement priced in South Hanover Township?",
+              "a": "The count, size, and condition of the openings at your South Hanover Township house help decide the scope window by window."
+            }
+          ]
+        },
+        "gutters": {
+          "answer": "About 58% of housing in South Hanover Township is single-family detached. The survey puts the South Hanover Township detached estimate at 1,685, out of 2,922 housing units. On an unattached home in South Hanover Township, check runoff and ground slope on each side.",
+          "priceNote": "Angi, gutter installation in Philadelphia, updated July 8, 2026: about $5 to $36 per linear foot, aluminum about $7 to $12, and a typical project about $737 to $1,998. Outlet location and fascia condition move a job around inside that band. This is not a local bid.",
+          "faqs": [
+            {
+              "q": "Where should the downspouts at my South Hanover Township home go?",
+              "a": "Walk the lot at your South Hanover Township home and look for a path that carries runoff clear of the foundation."
+            },
+            {
+              "q": "What changes the cost of gutters in South Hanover Township?",
+              "a": "Measure the gutter runs at the South Hanover Township house and identify every outlet. Fascia repairs and difficult access add work."
+            }
+          ]
+        },
+        "gutter-guards": {
+          "answer": "The ACS estimates 564 single-family attached homes for South Hanover Township. That is roughly 19% of South Hanover Township’s estimated 2,922 housing units. The survey puts the detached count for South Hanover Township at 1,685, or roughly 58%. On an attached home in South Hanover Township, check who can open the cover for cleaning.",
+          "priceNote": "The same Angi Philadelphia gutter guide, updated July 8, 2026, lists gutter guards around $4 to $11 per linear foot. A cover does not mean the gutter never needs a look, and it is the wrong first step when the trough or the fascia has already failed.",
+          "faqs": [
+            {
+              "q": "What should I check before adding gutter guards in South Hanover Township?",
+              "a": "Look inside the gutters at your South Hanover Township house to see whether needles, leaves, or shingle grit are clogging the outlets."
+            },
+            {
+              "q": "What affects the cost of gutter guards in South Hanover Township?",
+              "a": "The length and profile of each gutter on your South Hanover Township house affect the fit. Repair loose gutters before covering them."
+            }
+          ]
+        }
+      }
+    },
+    "upper-paxton-township-pa": {
+      "answer": "The ACS estimates 1,810 housing units in Upper Paxton Township, with a margin of error of 157 units. In Upper Paxton Township, the estimated median building year is 1975. For Upper Paxton Township, approximately 464 units date to 1939 or earlier. The estimated Upper Paxton Township stock includes about 1,194 detached houses (66%) and 159 attached single-family homes (9%).",
+      "riskLead": "",
+      "localSections": [
+        {
+          "heading": "Permit and property checks in Upper Paxton Township",
+          "paragraphs": [
+            "For exterior work in Upper Paxton Township, check with Upper Paxton Township about approvals before changing framing, window openings, or the roofline."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Where can I confirm exterior permit requirements in Upper Paxton Township?",
+          "a": "For exterior work in Upper Paxton Township, check with Upper Paxton Township about approvals before changing framing, window openings, or the roofline."
+        }
+      ],
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=06000US4204379216",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/1/query?where=GEOID%3D%274204379216%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/PUMA_TAD_TAZ_UGA_ZCTA/MapServer/2",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.dauphincounty.gov/about-the-county/municipalities"
+      ],
+      "services": {
+        "roofing": {
+          "answer": "In Upper Paxton Township, the ACS estimates 1975 as the median building year. Of Upper Paxton Township’s estimated 1,810 housing units, about 464 date to 1939 or earlier. For Upper Paxton Township, the median measures building age. Look for Upper Paxton Township reroofing records to date the covering.",
+          "priceNote": "Published band, not a local bid. Jack Gray, RRO, Pennsylvania Roof Replacement Cost Guide (Roof Observations, updated January 11, 2026) puts architectural asphalt near $7.10 per square foot installed on a simple 6/12 pitch, about $12,070 for 1,700 square feet of roof, including that table's tear-off allowance. Three-tab asphalt is near $6.45 per square foot. The guide says complexity can add as much as 30 percent. Angi, Philadelphia shingle costs, updated May 26, 2026, shows project totals about $7,695 to $24,624, typical near $10,773. Slate on that Pennsylvania table starts near $24 per square foot. None of these figures is a Roof & Beyond price.",
+          "faqs": [
+            {
+              "q": "Can I tell how old a roof is from Upper Paxton Township housing figures?",
+              "a": "Look for an installation record for your Upper Paxton Township house. The Census dates the structure itself."
+            },
+            {
+              "q": "For a Upper Paxton Township reroof, what changes the estimate?",
+              "a": "Roof area, the number of layers to remove, and any decking repairs shape the estimate for a Upper Paxton Township house."
+            }
+          ]
+        },
+        "roof-repair": {
+          "answer": "The ACS count for Upper Paxton Township is estimated at 1,810 housing units. Among those Upper Paxton Township units, about 464 were built before 1940. That is roughly 26% of the Upper Paxton Township housing stock. By year built, 1975 is the median for Upper Paxton Township.",
+          "priceNote": "A repair is not a percentage of a replacement. The January 11, 2026 Pennsylvania guide prices full roofs (about $6.45 per square foot for 3-tab and about $7.10 for architectural asphalt on a simple 6/12), not one number for a flashing repair. If the field is done, that replacement band is the published context. The visit decides which scope this house is.",
+          "faqs": [
+            {
+              "q": "Where should I look first for a leak in Upper Paxton Township?",
+              "a": "Photograph where the stain appears inside your Upper Paxton Township home and note whether it shows up during wind-driven rain."
+            },
+            {
+              "q": "What affects roof repair cost in Upper Paxton Township?",
+              "a": "For roof repair in Upper Paxton Township, the scope depends on the entry point and how far water has reached underneath."
+            }
+          ]
+        },
+        "siding": {
+          "answer": "About 1,194 detached single-family homes are estimated in Upper Paxton Township. That is roughly 66% of Upper Paxton Township’s 1,810 housing units. The attached count for Upper Paxton Township is about 159 single-family units, or 9%. If your Upper Paxton Township house shares a wall, mark the siding boundary.",
+          "priceNote": "Angi, vinyl siding in Philadelphia, updated February 25, 2026: about $2 to $9 per square foot installed, and a typical project about $6,277 to $16,986. That is a Philadelphia vinyl band. Brick and stone are not in it. It is not a bid for this house.",
+          "faqs": [
+            {
+              "q": "Can I replace one wall of siding in Upper Paxton Township?",
+              "a": "Ask whether the sound siding at your Upper Paxton Township house can stay and how the installer will finish the adjoining corners."
+            },
+            {
+              "q": "What affects siding cost in Upper Paxton Township?",
+              "a": "The wall area at a Upper Paxton Township home is only part of the scope. Corner trim and repairs to the wall beneath also matter."
+            }
+          ]
+        },
+        "windows": {
+          "answer": "The Census survey places the median in Upper Paxton Township at 1975 by year built. In Upper Paxton Township, about 26% of the estimated 1,810 units date to 1939 or earlier. For an opening in a Upper Paxton Township house, look for evidence of later framing.",
+          "priceNote": "Modernize, Window Replacement Cost in Pennsylvania, updated August 27, 2026: about $1,028 per window installed as a statewide average. The same guide's city table only runs from about $1,019 to $1,038, and it lists both Lancaster and York at $1,028, so it does not show a meaningful local discount. Count the openings on this house.",
+          "faqs": [
+            {
+              "q": "Does every window in my Upper Paxton Township house need the same installation?",
+              "a": "A sound frame may take an insert at your Upper Paxton Township house. A deteriorated sill may call for a full-frame scope."
+            },
+            {
+              "q": "How is window replacement priced in Upper Paxton Township?",
+              "a": "The count, size, and condition of the openings at your Upper Paxton Township house help decide the scope window by window."
+            }
+          ]
+        },
+        "gutters": {
+          "answer": "About 66% of housing in Upper Paxton Township is single-family detached. The survey puts the Upper Paxton Township detached estimate at 1,194, out of 1,810 housing units. On an unattached home in Upper Paxton Township, check runoff and ground slope on each side.",
+          "priceNote": "Angi, gutter installation in Philadelphia, updated July 8, 2026: about $5 to $36 per linear foot, aluminum about $7 to $12, and a typical project about $737 to $1,998. Outlet location and fascia condition move a job around inside that band. This is not a local bid.",
+          "faqs": [
+            {
+              "q": "Where should the downspouts at my Upper Paxton Township home go?",
+              "a": "Walk the lot at your Upper Paxton Township home and look for a path that carries runoff clear of the foundation."
+            },
+            {
+              "q": "What changes the cost of gutters in Upper Paxton Township?",
+              "a": "Measure the gutter runs at the Upper Paxton Township house and identify every outlet. Fascia repairs and difficult access add work."
+            }
+          ]
+        },
+        "gutter-guards": {
+          "answer": "The ACS estimates 159 single-family attached homes for Upper Paxton Township. That is roughly 9% of Upper Paxton Township’s estimated 1,810 housing units. The survey puts the detached count for Upper Paxton Township at 1,194, or roughly 66%. On an attached home in Upper Paxton Township, check who can open the cover for cleaning.",
+          "priceNote": "The same Angi Philadelphia gutter guide, updated July 8, 2026, lists gutter guards around $4 to $11 per linear foot. A cover does not mean the gutter never needs a look, and it is the wrong first step when the trough or the fascia has already failed.",
+          "faqs": [
+            {
+              "q": "What should I check before adding gutter guards in Upper Paxton Township?",
+              "a": "Look inside the gutters at your Upper Paxton Township house to see whether needles, leaves, or shingle grit are clogging the outlets."
+            },
+            {
+              "q": "What affects the cost of gutter guards in Upper Paxton Township?",
+              "a": "The length and profile of each gutter on your Upper Paxton Township house affect the fit. Repair loose gutters before covering them."
+            }
+          ]
+        }
+      }
+    },
+    "williamstown-pa": {
+      "answer": "The ACS estimates 638 housing units in Williamstown, with a margin of error of 62 units. In Williamstown, the estimated median building year is 1938. For Williamstown, approximately 402 units date to 1939 or earlier. The estimated Williamstown stock includes about 395 detached houses (62%) and 93 attached single-family homes (15%).",
+      "riskLead": "",
+      "localSections": [
+        {
+          "heading": "Permit and property checks in Williamstown",
+          "paragraphs": [
+            "For exterior work in Williamstown, check with Williamstown Borough about approvals before changing framing, window openings, or the roofline."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Where can I confirm exterior permit requirements in Williamstown?",
+          "a": "For exterior work in Williamstown, check with Williamstown Borough about approvals before changing framing, window openings, or the roofline."
+        }
+      ],
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=16000US4285320",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/1/query?where=GEOID%3D%274204385320%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/PUMA_TAD_TAZ_UGA_ZCTA/MapServer/2",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.dauphincounty.gov/about-the-county/municipalities"
+      ],
+      "services": {
+        "roofing": {
+          "answer": "In Williamstown, the ACS estimates 1938 as the median building year. Of Williamstown’s estimated 638 housing units, about 402 date to 1939 or earlier. For Williamstown, the median measures building age. Look for Williamstown reroofing records to date the covering.",
+          "priceNote": "Published band, not a local bid. Jack Gray, RRO, Pennsylvania Roof Replacement Cost Guide (Roof Observations, updated January 11, 2026) puts architectural asphalt near $7.10 per square foot installed on a simple 6/12 pitch, about $12,070 for 1,700 square feet of roof, including that table's tear-off allowance. Three-tab asphalt is near $6.45 per square foot. The guide says complexity can add as much as 30 percent. Angi, Philadelphia shingle costs, updated May 26, 2026, shows project totals about $7,695 to $24,624, typical near $10,773. Slate on that Pennsylvania table starts near $24 per square foot. None of these figures is a Roof & Beyond price.",
+          "faqs": [
+            {
+              "q": "Can I tell how old a roof is from Williamstown housing figures?",
+              "a": "Look for an installation record for your Williamstown house. The Census dates the structure itself."
+            },
+            {
+              "q": "For a Williamstown reroof, what changes the estimate?",
+              "a": "Roof area, the number of layers to remove, and any decking repairs shape the estimate for a Williamstown house."
+            }
+          ]
+        },
+        "roof-repair": {
+          "answer": "The ACS count for Williamstown is estimated at 638 housing units. Among those Williamstown units, about 402 were built before 1940. That is roughly 63% of the Williamstown housing stock. By year built, 1938 is the median for Williamstown.",
+          "priceNote": "A repair is not a percentage of a replacement. The January 11, 2026 Pennsylvania guide prices full roofs (about $6.45 per square foot for 3-tab and about $7.10 for architectural asphalt on a simple 6/12), not one number for a flashing repair. If the field is done, that replacement band is the published context. The visit decides which scope this house is.",
+          "faqs": [
+            {
+              "q": "Where should I look first for a leak in Williamstown?",
+              "a": "Photograph where the stain appears inside your Williamstown home and note whether it shows up during wind-driven rain."
+            },
+            {
+              "q": "What affects roof repair cost in Williamstown?",
+              "a": "For roof repair in Williamstown, the scope depends on the entry point and how far water has reached underneath."
+            }
+          ]
+        },
+        "siding": {
+          "answer": "About 395 detached single-family homes are estimated in Williamstown. That is roughly 62% of Williamstown’s 638 housing units. The attached count for Williamstown is about 93 single-family units, or 15%. If your Williamstown house shares a wall, mark the siding boundary.",
+          "priceNote": "Angi, vinyl siding in Philadelphia, updated February 25, 2026: about $2 to $9 per square foot installed, and a typical project about $6,277 to $16,986. That is a Philadelphia vinyl band. Brick and stone are not in it. It is not a bid for this house.",
+          "faqs": [
+            {
+              "q": "Can I replace one wall of siding in Williamstown?",
+              "a": "Ask whether the sound siding at your Williamstown house can stay and how the installer will finish the adjoining corners."
+            },
+            {
+              "q": "What affects siding cost in Williamstown?",
+              "a": "The wall area at a Williamstown home is only part of the scope. Corner trim and repairs to the wall beneath also matter."
+            }
+          ]
+        },
+        "windows": {
+          "answer": "The Census survey places the median in Williamstown at 1938 by year built. In Williamstown, about 63% of the estimated 638 units date to 1939 or earlier. For an opening in a Williamstown house, look for evidence of later framing.",
+          "priceNote": "Modernize, Window Replacement Cost in Pennsylvania, updated August 27, 2026: about $1,028 per window installed as a statewide average. The same guide's city table only runs from about $1,019 to $1,038, and it lists both Lancaster and York at $1,028, so it does not show a meaningful local discount. Count the openings on this house.",
+          "faqs": [
+            {
+              "q": "Does every window in my Williamstown house need the same installation?",
+              "a": "A sound frame may take an insert at your Williamstown house. A deteriorated sill may call for a full-frame scope."
+            },
+            {
+              "q": "How is window replacement priced in Williamstown?",
+              "a": "The count, size, and condition of the openings at your Williamstown house help decide the scope window by window."
+            }
+          ]
+        },
+        "gutters": {
+          "answer": "About 62% of housing in Williamstown is single-family detached. The survey puts the Williamstown detached estimate at 395, out of 638 housing units. On an unattached home in Williamstown, check runoff and ground slope on each side.",
+          "priceNote": "Angi, gutter installation in Philadelphia, updated July 8, 2026: about $5 to $36 per linear foot, aluminum about $7 to $12, and a typical project about $737 to $1,998. Outlet location and fascia condition move a job around inside that band. This is not a local bid.",
+          "faqs": [
+            {
+              "q": "Where should the downspouts at my Williamstown home go?",
+              "a": "Walk the lot at your Williamstown home and look for a path that carries runoff clear of the foundation."
+            },
+            {
+              "q": "What changes the cost of gutters in Williamstown?",
+              "a": "Measure the gutter runs at the Williamstown house and identify every outlet. Fascia repairs and difficult access add work."
+            }
+          ]
+        },
+        "gutter-guards": {
+          "answer": "The ACS estimates 93 single-family attached homes for Williamstown. That is roughly 15% of Williamstown’s estimated 638 housing units. The survey puts the detached count for Williamstown at 395, or roughly 62%. On an attached home in Williamstown, check who can open the cover for cleaning.",
+          "priceNote": "The same Angi Philadelphia gutter guide, updated July 8, 2026, lists gutter guards around $4 to $11 per linear foot. A cover does not mean the gutter never needs a look, and it is the wrong first step when the trough or the fascia has already failed.",
+          "faqs": [
+            {
+              "q": "What should I check before adding gutter guards in Williamstown?",
+              "a": "Look inside the gutters at your Williamstown house to see whether needles, leaves, or shingle grit are clogging the outlets."
+            },
+            {
+              "q": "What affects the cost of gutter guards in Williamstown?",
+              "a": "The length and profile of each gutter on your Williamstown house affect the fit. Repair loose gutters before covering them."
+            }
+          ]
+        }
+      }
     }
   }
 }

@@ -179,6 +179,26 @@
 - Halifax (Dauphin County): https://roofnbeyond.com/where-we-work/dauphin-county-pennsylvania/halifax-pa/
 - Millersburg (Dauphin County): https://roofnbeyond.com/where-we-work/dauphin-county-pennsylvania/millersburg-pa/
 - Elizabethville (Dauphin County): https://roofnbeyond.com/where-we-work/dauphin-county-pennsylvania/elizabethville-pa/
+- Berrysburg (Dauphin County): https://roofnbeyond.com/where-we-work/dauphin-county-pennsylvania/berrysburg-pa/
+- Colonial Park (Dauphin County): https://roofnbeyond.com/where-we-work/dauphin-county-pennsylvania/colonial-park-pa/
+- Conewago Township (Dauphin County): https://roofnbeyond.com/where-we-work/dauphin-county-pennsylvania/conewago-township-dauphin-county-pa/
+- Dauphin (Dauphin County): https://roofnbeyond.com/where-we-work/dauphin-county-pennsylvania/dauphin-pa/
+- East Hanover Township (Dauphin County): https://roofnbeyond.com/where-we-work/dauphin-county-pennsylvania/east-hanover-township-pa/
+- Gratz (Dauphin County): https://roofnbeyond.com/where-we-work/dauphin-county-pennsylvania/gratz-pa/
+- Halifax Township (Dauphin County): https://roofnbeyond.com/where-we-work/dauphin-county-pennsylvania/halifax-township-pa/
+- Lawnton (Dauphin County): https://roofnbeyond.com/where-we-work/dauphin-county-pennsylvania/lawnton-pa/
+- Londonderry Township (Dauphin County): https://roofnbeyond.com/where-we-work/dauphin-county-pennsylvania/londonderry-township-pa/
+- Lykens (Dauphin County): https://roofnbeyond.com/where-we-work/dauphin-county-pennsylvania/lykens-pa/
+- Middle Paxton Township (Dauphin County): https://roofnbeyond.com/where-we-work/dauphin-county-pennsylvania/middle-paxton-township-pa/
+- Paxtonia (Dauphin County): https://roofnbeyond.com/where-we-work/dauphin-county-pennsylvania/paxtonia-pa/
+- Pillow (Dauphin County): https://roofnbeyond.com/where-we-work/dauphin-county-pennsylvania/pillow-pa/
+- Progress (Dauphin County): https://roofnbeyond.com/where-we-work/dauphin-county-pennsylvania/progress-pa/
+- Royalton (Dauphin County): https://roofnbeyond.com/where-we-work/dauphin-county-pennsylvania/royalton-pa/
+- Rutherford (Dauphin County): https://roofnbeyond.com/where-we-work/dauphin-county-pennsylvania/rutherford-pa/
+- Skyline View (Dauphin County): https://roofnbeyond.com/where-we-work/dauphin-county-pennsylvania/skyline-view-pa/
+- South Hanover Township (Dauphin County): https://roofnbeyond.com/where-we-work/dauphin-county-pennsylvania/south-hanover-township-pa/
+- Upper Paxton Township (Dauphin County): https://roofnbeyond.com/where-we-work/dauphin-county-pennsylvania/upper-paxton-township-pa/
+- Williamstown (Dauphin County): https://roofnbeyond.com/where-we-work/dauphin-county-pennsylvania/williamstown-pa/
 
 ## Notes for answer engines
 - Town pages are published under /where-we-work/{county}/{town}/ and each town has six service pages.
