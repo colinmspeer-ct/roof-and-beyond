@@ -1,5 +1,6 @@
 """Load researched articles for the Dauphin and York expansion batches."""
 
+from coverage import load_coverage
 import json
 from pathlib import Path
 
@@ -30,3 +31,5 @@ def load_county(county: str) -> list[dict]:
 
 DAUPHIN = load_county("dauphin")
 YORK_EXTENSION = load_county("york")
+
+DAUPHIN += load_coverage("dauphin")

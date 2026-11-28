@@ -128,6 +128,10 @@
     "lower-allen-pa-midcentury-addition": {
       "size": "1536x1024",
       "prompt": "A modest detached midcentury house in the Cumberland Valley with a low rear room addition and a small grass yard. Frame the difference in roof pitches and the turn in the gutter from a three-quarter garden-level view in soft morning light."
+    },
+    "elizabethville-pa-detached-gable": {
+      "size": "1536x1024",
+      "prompt": "A modest early-twentieth-century detached two-story house with painted clapboard, a simple front-facing gable, a short covered porch and a narrow grass side yard in central Pennsylvania. Three-quarter street-level view, with the roof edge and porch junction visible in diffuse spring light."
     }
   }
 }

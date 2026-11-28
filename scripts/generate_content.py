@@ -199,7 +199,7 @@ def main() -> None:
         for n in t["neighbors"]:
             if n not in known:
                 raise SystemExit(f"{t['slug']} missing neighbor {n}")
-    expected = {"lancaster": 29, "chester": 24, "delaware": 9, "cumberland": 36, "dauphin": 17, "york": 35}
+    expected = {"lancaster": 29, "chester": 24, "delaware": 9, "cumberland": 36, "dauphin": 18, "york": 35}
     for key, count in expected.items():
         if len(by_county[key]) != count:
             raise SystemExit(f"{key} has {len(by_county[key])}, expected {count}")

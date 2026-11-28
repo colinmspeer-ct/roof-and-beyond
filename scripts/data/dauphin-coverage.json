@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Elizabethville",
+    "slug": "elizabethville-pa",
+    "county": "dauphin",
+    "kind": "borough",
+    "zips": [
+      "17023"
+    ],
+    "neighbors": [
+      "halifax-pa",
+      "millersburg-pa",
+      "west-hanover-township-pa"
+    ],
+    "meta": {
+      "town": "Plan roofing, siding, windows, and gutters in Elizabethville, PA. Get written details for the porch, main roof, and trim.",
+      "roofing": "Roofing in Elizabethville, PA. Ask about porch roof pitch, deck repairs, and how replacement materials meet.",
+      "roof_repair": "Roof repair in Elizabethville, PA. Trace leaks around masonry chimneys and separate flashing work from mortar repairs.",
+      "siding": "Siding in Elizabethville, PA. Plan where siding and trim meet porch posts, railings, and older woodwork.",
+      "windows": "Window replacement in Elizabethville, PA. Check opening dimensions, existing sills, and repairs before selecting inserts.",
+      "gutters": "Gutters in Elizabethville, PA. Measure porch eaves and plan how to route upper-roof runoff clear of steps.",
+      "gutter_guards": "Gutter guards in Elizabethville, PA. Review concentrated runoff from upper leaders and plan access for clearing outlets."
+    },
+    "research": {
+      "housing": {
+        "units": 585,
+        "units_moe": 90,
+        "median_year": 1951,
+        "pct_detached": 70,
+        "pct_attached": 14,
+        "pct_pre1939": 44
+      },
+      "permit": "Ask Elizabethville Borough which approvals apply before changing the structure of a porch, adding an opening or altering a roofline.",
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=16000US4223024",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/1/query?where=GEOID%3D%274204323024%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://www.census.gov/geographies/reference-files/2020/geo/relationship-files.html",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.dauphincounty.gov/about-the-county/municipalities"
+      ]
+    },
+    "town": "Elizabethville is a borough in northern Dauphin County, with its own housing figures and ZIP area 17023. The ACS estimates that about 44 percent of its units were built before 1940. When the house has been altered more than once, the visible finish can tell you little about the condition of the older structure behind it.\n\nOn an older house with a roofed porch, inspect the point where the porch reaches the front wall. A stain on the porch ceiling can start at that junction or above it, where the upper wall sheds rain. If roofing, siding and windows are on the same list, start with the water path. It can change which trim should come off first and which material can stay in place.",
+    "roofing": "An Elizabethville shingle estimate for a house with a front porch should state where materials change at the break in pitch. On the shallow roof, measure the slope and check the existing underlayment at the top edge. Then show where those layers lap under the course above.\n\nIf the original sheathing is made of boards, look for gaps and previous patches before choosing how to allow for deck repairs. Mark the porch and main roof separately so the allowance can be reconciled when the old covering comes off.",
+    "roof_repair": "On an older Elizabethville gable, look above the top of a leak stain for a roof penetration that may have moved relative to the house. At a masonry chimney, cracked mortar and failed counterflashing can leave similar water marks. Check the masonry surface and the metal joint separately.\n\nAsk what material the repair will disturb. A patch around sound shingles has a different scope from work requiring a mason to rebuild a loose joint. Photographs from above the chimney help show where those scopes meet.",
+    "siding": "Before selecting siding for an Elizabethville house with a covered porch, look at the points where porch posts or handrails meet the wall. If the original boards are intact, the trim can sometimes be worked around those details. Where the wood is soft, open just enough of the wall to determine whether the framing is affected.\n\nA siding estimate should describe what remains visible around the porch. Ask which details can be repaired in place and which need a new joint to keep water out.",
+    "windows": "In an older Elizabethville house, upper and lower window openings can differ even when the outside trim appears identical. Check the two diagonals and note where a sash binds before measuring for an insert. A loose joint in the old frame can make a square replacement hard to set.\n\nFor an opening with a sloping sill, see whether the exterior stool still drains at both ends. If the wall needs work below the unit, include that repair in the estimate while the frame is exposed.",
+    "gutters": "At an Elizabethville house with a porch on the front elevation, follow the discharge from the upper eave before deciding where the porch gutter should end. One small porch leader might be receiving runoff from the main roof as well as the porch.\n\nTest the available slope along the low edge and make sure any outlet change leaves enough room beside steps or a walkway. If the old trough needs an unusual bracket to fit the fascia, record that detail before the metal is ordered.",
+    "gutter_guards": "One place to check after leaves fall is the Elizabethville porch gutter below an upper leader. Watch whether water spreads across the whole cover or arrives in a narrow stream that skips the opening. The area under the stream may need a different treatment from the rest of the guard run.\n\nAsk the installer to explain how that corner can be reached later. A short, removable section over an outlet gives you a way to clear it and look for slow flow during the next rain."
+  }
+]

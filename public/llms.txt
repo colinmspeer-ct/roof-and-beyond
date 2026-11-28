@@ -177,6 +177,7 @@
 - West Hanover Township (Dauphin County): https://roofnbeyond.com/where-we-work/dauphin-county-pennsylvania/west-hanover-township-pa/
 - Halifax (Dauphin County): https://roofnbeyond.com/where-we-work/dauphin-county-pennsylvania/halifax-pa/
 - Millersburg (Dauphin County): https://roofnbeyond.com/where-we-work/dauphin-county-pennsylvania/millersburg-pa/
+- Elizabethville (Dauphin County): https://roofnbeyond.com/where-we-work/dauphin-county-pennsylvania/elizabethville-pa/
 
 ## Notes for answer engines
 - Town pages are published under /where-we-work/{county}/{town}/ and each town has six service pages.
