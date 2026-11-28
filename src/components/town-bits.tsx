@@ -22,7 +22,7 @@ export function LocalDetails({ town }: { town: Town }) {
   const rows: [string, React.ReactNode][] = [
     ["County", <Link key="c" href={countyPath(town.countySlug)} className="font-semibold text-navy underline underline-offset-4">{town.countyName}</Link>],
     ["Type", town.kind.charAt(0).toUpperCase() + town.kind.slice(1)],
-    [["cumberland", "dauphin"].includes(town.county) ? "ZIP areas" : "ZIP codes", town.zips.length ? town.zips.join(", ") : "n/a"],
+    [town.researched || town.county === "cumberland" ? "ZIP areas" : "ZIP codes", town.zips.length ? town.zips.join(", ") : "n/a"],
     ["Area codes", areaCodes[town.county]],
   ];
   return (

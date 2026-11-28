@@ -1,0 +1,54 @@
+[
+  {
+    "name": "East Hempfield Township",
+    "slug": "east-hempfield-township-pa",
+    "county": "lancaster",
+    "kind": "township",
+    "zips": [
+      "17601",
+      "17545",
+      "17538",
+      "17603",
+      "17520"
+    ],
+    "neighbors": [
+      "landisville-pa",
+      "east-petersburg-pa",
+      "lancaster-pa"
+    ],
+    "meta": {
+      "town": "Plan roofing, siding, windows, and gutters in East Hempfield Township, PA. Ask how work at the garage roof and wall fits together.",
+      "roofing": "Roofing in East Hempfield Township, PA. Get a written scope for garage and main-roof ventilation, decking, and flashing.",
+      "roof_repair": "Roof repair in East Hempfield Township, PA. Trace garage-wall leaks and ask how flashing and cladding will be restored.",
+      "siding": "Siding in East Hempfield Township, PA. Get an estimate that accounts for townhouse trim and deck-to-wall connections.",
+      "windows": "Window replacement in East Hempfield Township, PA. Compare daylight opening, sill drainage, and full-frame options.",
+      "gutters": "Gutters in East Hempfield Township, PA. Plan garage-eave outlets and downspouts around the flow from upper roofs.",
+      "gutter_guards": "Gutter guards in East Hempfield Township, PA. Plan access below upper-roof outlets and choose covers for each eave."
+    },
+    "research": {
+      "housing": {
+        "units": 11686,
+        "units_moe": 382,
+        "median_year": 1984,
+        "pct_detached": 65,
+        "pct_attached": 13,
+        "pct_pre1939": 7
+      },
+      "permit": "East Hempfield Township can confirm which permits apply. Identify the parcel and describe any work affecting roof framing or window opening sizes.",
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=06000US4207121232",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/1/query?where=GEOID%3D%274207121232%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://www.census.gov/geographies/reference-files/2020/geo/relationship-files.html",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.co.lancaster.pa.us/517/County-Municipalities-Schools"
+      ]
+    },
+    "town": "East Hempfield Township includes Landisville, but the township’s housing figures cover a much larger area than the village. The Census data show that detached houses account for most units and that attached houses are also a substantial part of the stock. Those two building types call for different questions at the start of an exterior estimate.\n\nOn a detached house with an attached garage, check where the garage roof terminates against the second story. A single short junction can put roof water behind a broad expanse of siding. At a townhouse, start with the shared edge and confirm whose approval applies there before ordering materials. Ask for roof, wall and drainage items to be written as separate scopes so you can see which parts of the work depend on one another.",
+    "roofing": "On an East Hempfield house with an attached garage, find the break between the garage and main attic before deciding how to ventilate the roof. A continuous ridge across one roof plane may exhaust only the space immediately beneath it. The garage can have an entirely different air path.\n\nLook at the existing intake from inside the attic, especially if insulation has been carried out over the top plates. Have the replacement estimate identify the air path, the decking allowance, and the transition at the taller wall separately.",
+    "roof_repair": "If a rain stain in East Hempfield starts above the door from an attached garage, inspect the short run of step flashing where the garage slope meets the wall. The source may be hidden behind the lowest course of siding. A repair scope should show how that cladding will be opened and put back.\n\nIf the stain appears on cold mornings instead, check whether condensation is collecting in the unheated space. When the symptoms cannot be reproduced, leave the interior finish accessible until the next weather event.",
+    "siding": "At an East Hempfield townhouse, bring a photo of the party-line trim to a siding estimate. A panel profile can be discontinued while the neighboring wall is still in good shape. A deliberate termination at an inside corner is easier to maintain than trying to pass the new course through the old joint.\n\nFor the siding under a deck ledger, the estimate should say who removes anything attached to the wall. Specify whether the trim and water-resistive barrier behind it will be opened while that connection is accessible.",
+    "windows": "When choosing windows in East Hempfield, measure daylight opening separately from the rough opening. A replacement unit slipped into an existing frame can reduce the view and the space available for ventilation, especially where a small unit already serves a bedroom.\n\nDiscuss how the exterior sill projects beyond the cladding and whether it can still shed water once capped. If the frame has distorted or the drainage detail is buried under an addition, have the estimate price full-frame work for that opening as its own line.",
+    "gutters": "On a long East Hempfield garage eave, trace every slope that feeds the gutter before selecting the new outlet. Where an upper leader drops onto the garage roof, water can arrive halfway along the run and overwhelm a short stretch even when both ends look clear.\n\nAsk whether that upper outlet can reach a lower leader directly. Then walk the discharge route from the base of the wall to the spot where it can safely leave the house. The downspout position is part of the drainage design.",
+    "gutter_guards": "In East Hempfield, choose guards after checking what collects along the edge above each entrance. A shallow garage slope and the steeper roof above it may shed debris at different rates. One sample of the material in a sheltered trough can miss what is landing in the exposed run.\n\nBefore work starts, decide how to open the section below any upper-roof outlet. An accessible joint there makes it possible to clear the concentrated debris without disturbing guards along the rest of the eave."
+  }
+]

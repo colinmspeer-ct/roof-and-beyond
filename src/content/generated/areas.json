@@ -32,7 +32,8 @@
         "reamstown-pa",
         "strasburg-pa",
         "terre-hill-pa",
-        "willow-street-pa"
+        "willow-street-pa",
+        "east-hempfield-township-pa"
       ]
     },
     {
@@ -5963,6 +5964,199 @@
         "Lancaster 2 NE Filter Plant: about 44.1 inches of precipitation over 30 reporting years and about 20.7 inches of snow over 30 reporting years, 1991-2020. County context for Willow Street, not a gauge on a Willow Street roof."
       ],
       "photoIndex": 2
+    },
+    {
+      "researched": true,
+      "slug": "east-hempfield-township-pa",
+      "name": "East Hempfield Township",
+      "county": "lancaster",
+      "countySlug": "lancaster-county-pennsylvania",
+      "countyName": "Lancaster County",
+      "kind": "township",
+      "zips": [
+        "17601",
+        "17545",
+        "17538",
+        "17603",
+        "17520"
+      ],
+      "neighbors": [
+        "landisville-pa",
+        "east-petersburg-pa",
+        "lancaster-pa"
+      ],
+      "hook": "East Hempfield Township",
+      "h1": "Roofs, walls, and water on houses in East Hempfield Township",
+      "metaTitle": "Exterior work in East Hempfield Township, Lancaster County",
+      "metaDescription": "Plan roofing, siding, windows, and gutters in East Hempfield Township, PA. Ask how work at the garage roof and wall fits together.",
+      "paragraphs": [
+        "East Hempfield Township includes Landisville, but the township’s housing figures cover a much larger area than the village. The Census data show that detached houses account for most units and that attached houses are also a substantial part of the stock. Those two building types call for different questions at the start of an exterior estimate.",
+        "On a detached house with an attached garage, check where the garage roof terminates against the second story. A single short junction can put roof water behind a broad expanse of siding. At a townhouse, start with the shared edge and confirm whose approval applies there before ordering materials. Ask for roof, wall and drainage items to be written as separate scopes so you can see which parts of the work depend on one another."
+      ],
+      "services": {
+        "roofing": {
+          "label": "Roofing",
+          "slug": "roofing",
+          "h1": "Roofing on houses in East Hempfield Township",
+          "metaTitle": "Roofing in East Hempfield Township, PA",
+          "metaDescription": "Roofing in East Hempfield Township, PA. Get a written scope for garage and main-roof ventilation, decking, and flashing.",
+          "paragraphs": [
+            "On an East Hempfield house with an attached garage, find the break between the garage and main attic before deciding how to ventilate the roof. A continuous ridge across one roof plane may exhaust only the space immediately beneath it. The garage can have an entirely different air path.",
+            "Look at the existing intake from inside the attic, especially if insulation has been carried out over the top plates. Have the replacement estimate identify the air path, the decking allowance, and the transition at the taller wall separately."
+          ],
+          "faqs": [
+            {
+              "q": "Can I tell how old a roof is from East Hempfield Township housing figures?",
+              "a": "Look for an installation record for your East Hempfield Township house. The Census dates the structure itself."
+            },
+            {
+              "q": "For a East Hempfield Township reroof, what changes the estimate?",
+              "a": "Roof area, the number of layers to remove, and any decking repairs shape the estimate for a East Hempfield Township house."
+            }
+          ],
+          "answer": "The ACS median year built in East Hempfield Township is 1984. That survey counts about 11,686 housing units across East Hempfield Township.",
+          "priceNote": "Published band, not a local bid. Jack Gray, RRO, Pennsylvania Roof Replacement Cost Guide (Roof Observations, updated January 11, 2026) puts architectural asphalt near $7.10 per square foot installed on a simple 6/12 pitch, about $12,070 for 1,700 square feet of roof, including that table's tear-off allowance. Three-tab asphalt is near $6.45 per square foot. The guide says complexity can add as much as 30 percent. Angi, Philadelphia shingle costs, updated May 26, 2026, shows project totals about $7,695 to $24,624, typical near $10,773. Slate on that Pennsylvania table starts near $24 per square foot. None of these figures is a Roof & Beyond price."
+        },
+        "roof-repair": {
+          "label": "Roof repair",
+          "slug": "roof-repair",
+          "h1": "Roof repair on houses in East Hempfield Township",
+          "metaTitle": "Roof repair in East Hempfield Township, PA",
+          "metaDescription": "Roof repair in East Hempfield Township, PA. Trace garage-wall leaks and ask how flashing and cladding will be restored.",
+          "paragraphs": [
+            "If a rain stain in East Hempfield starts above the door from an attached garage, inspect the short run of step flashing where the garage slope meets the wall. The source may be hidden behind the lowest course of siding. A repair scope should show how that cladding will be opened and put back.",
+            "If the stain appears on cold mornings instead, check whether condensation is collecting in the unheated space. When the symptoms cannot be reproduced, leave the interior finish accessible until the next weather event."
+          ],
+          "faqs": [
+            {
+              "q": "Where should I look first for a leak in East Hempfield Township?",
+              "a": "Photograph where the stain appears inside your East Hempfield Township home and note whether it shows up during wind-driven rain."
+            },
+            {
+              "q": "What affects roof repair cost in East Hempfield Township?",
+              "a": "For roof repair in East Hempfield Township, the scope depends on the entry point and how far water has reached underneath."
+            }
+          ],
+          "answer": "About 7% of East Hempfield Township housing dates to 1939 or earlier. The East Hempfield Township median is 1984 for building age.",
+          "priceNote": "A repair is not a percentage of a replacement. The January 11, 2026 Pennsylvania guide prices full roofs (about $6.45 per square foot for 3-tab and about $7.10 for architectural asphalt on a simple 6/12), not one number for a flashing repair. If the field is done, that replacement band is the published context. The visit decides which scope this house is."
+        },
+        "siding": {
+          "label": "Siding",
+          "slug": "siding",
+          "h1": "Siding on houses in East Hempfield Township",
+          "metaTitle": "Siding in East Hempfield Township, PA",
+          "metaDescription": "Siding in East Hempfield Township, PA. Get an estimate that accounts for townhouse trim and deck-to-wall connections.",
+          "paragraphs": [
+            "At an East Hempfield townhouse, bring a photo of the party-line trim to a siding estimate. A panel profile can be discontinued while the neighboring wall is still in good shape. A deliberate termination at an inside corner is easier to maintain than trying to pass the new course through the old joint.",
+            "For the siding under a deck ledger, the estimate should say who removes anything attached to the wall. Specify whether the trim and water-resistive barrier behind it will be opened while that connection is accessible."
+          ],
+          "faqs": [
+            {
+              "q": "Can I replace one wall of siding in East Hempfield Township?",
+              "a": "Ask whether the sound siding at your East Hempfield Township house can stay and how the installer will finish the adjoining corners."
+            },
+            {
+              "q": "What affects siding cost in East Hempfield Township?",
+              "a": "The wall area at a East Hempfield Township home is only part of the scope. Corner trim and repairs to the wall beneath also matter."
+            }
+          ],
+          "answer": "Of about 11,686 homes in East Hempfield Township, about 13% are single-family attached. The ACS puts East Hempfield Township’s detached share at 65%.",
+          "priceNote": "Angi, vinyl siding in Philadelphia, updated February 25, 2026: about $2 to $9 per square foot installed, and a typical project about $6,277 to $16,986. That is a Philadelphia vinyl band. Brick and stone are not in it. It is not a bid for this house."
+        },
+        "windows": {
+          "label": "Windows",
+          "slug": "windows",
+          "h1": "Windows on houses in East Hempfield Township",
+          "metaTitle": "Windows in East Hempfield Township, PA",
+          "metaDescription": "Window replacement in East Hempfield Township, PA. Compare daylight opening, sill drainage, and full-frame options.",
+          "paragraphs": [
+            "When choosing windows in East Hempfield, measure daylight opening separately from the rough opening. A replacement unit slipped into an existing frame can reduce the view and the space available for ventilation, especially where a small unit already serves a bedroom.",
+            "Discuss how the exterior sill projects beyond the cladding and whether it can still shed water once capped. If the frame has distorted or the drainage detail is buried under an addition, have the estimate price full-frame work for that opening as its own line."
+          ],
+          "faqs": [
+            {
+              "q": "Does every window in my East Hempfield Township house need the same installation?",
+              "a": "A sound frame may take an insert at your East Hempfield Township house. A deteriorated sill may call for a full-frame scope."
+            },
+            {
+              "q": "How is window replacement priced in East Hempfield Township?",
+              "a": "The count, size, and condition of the openings at your East Hempfield Township house help decide the scope window by window."
+            }
+          ],
+          "answer": "For East Hempfield Township housing, the ACS gives 1984 as the median construction year. About 7% of East Hempfield Township homes predate 1940.",
+          "priceNote": "Modernize, Window Replacement Cost in Pennsylvania, updated August 27, 2026: about $1,028 per window installed as a statewide average. The same guide's city table only runs from about $1,019 to $1,038, and it lists both Lancaster and York at $1,028, so it does not show a meaningful local discount. Count the openings on this house."
+        },
+        "gutters": {
+          "label": "Gutters",
+          "slug": "gutters",
+          "h1": "Gutters on houses in East Hempfield Township",
+          "metaTitle": "Gutters in East Hempfield Township, PA",
+          "metaDescription": "Gutters in East Hempfield Township, PA. Plan garage-eave outlets and downspouts around the flow from upper roofs.",
+          "paragraphs": [
+            "On a long East Hempfield garage eave, trace every slope that feeds the gutter before selecting the new outlet. Where an upper leader drops onto the garage roof, water can arrive halfway along the run and overwhelm a short stretch even when both ends look clear.",
+            "Ask whether that upper outlet can reach a lower leader directly. Then walk the discharge route from the base of the wall to the spot where it can safely leave the house. The downspout position is part of the drainage design."
+          ],
+          "faqs": [
+            {
+              "q": "Where should the downspouts at my East Hempfield Township home go?",
+              "a": "Walk the lot at your East Hempfield Township home and look for a path that carries runoff clear of the foundation."
+            },
+            {
+              "q": "What changes the cost of gutters in East Hempfield Township?",
+              "a": "Measure the gutter runs at the East Hempfield Township house and identify every outlet. Fascia repairs and difficult access add work."
+            }
+          ],
+          "answer": "About 65% of East Hempfield Township housing units are single-family detached. For East Hempfield Township, the ACS counts about 11,686 units overall.",
+          "priceNote": "Angi, gutter installation in Philadelphia, updated July 8, 2026: about $5 to $36 per linear foot, aluminum about $7 to $12, and a typical project about $737 to $1,998. Outlet location and fascia condition move a job around inside that band. This is not a local bid."
+        },
+        "gutter-guards": {
+          "label": "Gutter guards",
+          "slug": "gutter-guards",
+          "h1": "Gutter guards on houses in East Hempfield Township",
+          "metaTitle": "Gutter guards in East Hempfield Township, PA",
+          "metaDescription": "Gutter guards in East Hempfield Township, PA. Plan access below upper-roof outlets and choose covers for each eave.",
+          "paragraphs": [
+            "In East Hempfield, choose guards after checking what collects along the edge above each entrance. A shallow garage slope and the steeper roof above it may shed debris at different rates. One sample of the material in a sheltered trough can miss what is landing in the exposed run.",
+            "Before work starts, decide how to open the section below any upper-roof outlet. An accessible joint there makes it possible to clear the concentrated debris without disturbing guards along the rest of the eave."
+          ],
+          "faqs": [
+            {
+              "q": "What should I check before adding gutter guards in East Hempfield Township?",
+              "a": "Look inside the gutters at your East Hempfield Township house to see whether needles, leaves, or shingle grit are clogging the outlets."
+            },
+            {
+              "q": "What affects the cost of gutter guards in East Hempfield Township?",
+              "a": "The length and profile of each gutter on your East Hempfield Township house affect the fit. Repair loose gutters before covering them."
+            }
+          ],
+          "answer": "The ACS counts roughly 11,686 units in East Hempfield Township. About 13% share the single-family attached classification there.",
+          "priceNote": "The same Angi Philadelphia gutter guide, updated July 8, 2026, lists gutter guards around $4 to $11 per linear foot. A cover does not mean the gutter never needs a look, and it is the wrong first step when the trough or the fascia has already failed."
+        }
+      },
+      "riskLead": "",
+      "answer": "The ACS estimates 11,686 housing units in East Hempfield Township. The median construction year in East Hempfield Township is 1984. About 65% are detached houses. The attached single-family share in East Hempfield Township is 13%. The total for East Hempfield Township carries a margin of error of 382 units.",
+      "localSections": [
+        {
+          "heading": "Permit and property checks in East Hempfield Township",
+          "paragraphs": [
+            "East Hempfield Township can confirm which permits apply. Identify the parcel and describe any work affecting roof framing or window opening sizes."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Where can I confirm exterior permit requirements in East Hempfield Township?",
+          "a": "East Hempfield Township can confirm which permits apply. Identify the parcel and describe any work affecting roof framing or window opening sizes."
+        }
+      ],
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=06000US4207121232",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/1/query?where=GEOID%3D%274207121232%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://www.census.gov/geographies/reference-files/2020/geo/relationship-files.html",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.co.lancaster.pa.us/517/County-Municipalities-Schools"
+      ],
+      "photoIndex": 4
     },
     {
       "slug": "atglen-pa",

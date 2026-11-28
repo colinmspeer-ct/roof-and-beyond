@@ -366,7 +366,7 @@ def build_researched_copy(town: dict) -> dict:
         "answer": f"The ACS estimates {total} housing units in {name}. The median construction year in {name} is {year}. About {detached}% are detached houses. The attached single-family share in {name} is {attached}%. The total for {name} carries a margin of error of {h['units_moe']:,} units.",
         "riskLead": "",
         "localSections": [
-            {"heading": f"Weather records near {name}", "paragraphs": [fact["storm"]]},
+            *([{"heading": f"Weather records near {name}", "paragraphs": [fact["storm"]]}] if fact.get("storm") else []),
             {"heading": f"Permit and property checks in {name}", "paragraphs": [fact["permit"]]},
         ],
         "faqs": [{"q": f"Where can I confirm exterior permit requirements in {name}?", "a": fact["permit"]}],

@@ -110,6 +110,7 @@ def build_town(raw: dict, copy: dict) -> dict:
     if wc(" ".join(town_article)) < 120:
         raise SystemExit(f"{raw['slug']} town copy is under 120 words")
     hook = raw.get("hook", raw["name"])
+    metadata = raw.get("meta") or {}
     services = {}
     for key, label, slug in SERVICES:
         body = paragraphs(raw[key])
@@ -124,7 +125,7 @@ def build_town(raw: dict, copy: dict) -> dict:
             "slug": slug,
             "h1": f"{label} on houses in {raw['name']}",
             "metaTitle": f"{label} in {raw['name']}, PA",
-            "metaDescription": meta_description(meta_place, slug),
+            "metaDescription": metadata.get(key) or meta_description(meta_place, slug),
             "paragraphs": body,
             "faqs": extra["faqs"],
             "answer": extra["answer"],
@@ -143,7 +144,7 @@ def build_town(raw: dict, copy: dict) -> dict:
         "hook": hook,
         "h1": raw.get("h1") or f"Roofs, walls, and water on houses in {raw['name']}",
         "metaTitle": f"Exterior work in {raw['name']}, {county['name']}",
-        "metaDescription": meta_description(meta_place),
+        "metaDescription": metadata.get("town") or meta_description(meta_place),
         "paragraphs": paras,
         "services": services,
         "riskLead": copy["riskLead"],
@@ -198,11 +199,21 @@ def main() -> None:
         for n in t["neighbors"]:
             if n not in known:
                 raise SystemExit(f"{t['slug']} missing neighbor {n}")
-    expected = {"lancaster": 28, "chester": 24, "delaware": 9, "cumberland": 35, "dauphin": 17, "york": 35}
+    expected = {"lancaster": 29, "chester": 24, "delaware": 9, "cumberland": 35, "dauphin": 17, "york": 35}
     for key, count in expected.items():
         if len(by_county[key]) != count:
             raise SystemExit(f"{key} has {len(by_county[key])}, expected {count}")
-    assign_photo_indices(towns)
+    coverage_slugs = {raw["slug"] for raw in raws if raw.get("meta")}
+    legacy_towns = [town for town in towns if town["slug"] not in coverage_slugs]
+    assign_photo_indices(legacy_towns)
+    photo_indices = {town["slug"]: town["photoIndex"] for town in legacy_towns}
+    for town in towns:
+        if town["slug"] not in coverage_slugs:
+            continue
+        used = {photo_indices[neighbor] for neighbor in town["neighbors"] if neighbor in photo_indices}
+        rotation = sum(town["slug"].encode("ascii")) % 5
+        town["photoIndex"] = next((index for offset in range(5) if (index := (rotation + offset) % 5) not in used), rotation)
+        photo_indices[town["slug"]] = town["photoIndex"]
     out_dir = ROOT / "src" / "content" / "generated"
     out_dir.mkdir(parents=True, exist_ok=True)
     payload = {

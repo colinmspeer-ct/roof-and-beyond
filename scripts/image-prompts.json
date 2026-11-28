@@ -120,6 +120,10 @@
     "gutter-guards-open-and-covered": {
       "size": "1536x1024",
       "prompt": "Single realistic photo of two adjoining sections of one gutter, one open and one covered with a fitted mesh guard, beneath a residential shingle edge. No divider line or annotation."
+    },
+    "east-hempfield-township-pa-detached-garage": {
+      "size": "1536x1024",
+      "prompt": "Wide three-quarter exterior of a detached two-story house typical of a late-twentieth-century suburban building, with an attached one-story garage. Show the garage roof meeting the second-story wall. Low shrubs and a broad grass yard in central Pennsylvania under thin cloud."
     }
   }
 }

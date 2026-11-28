@@ -1,5 +1,6 @@
 """Hand-written exterior copy for the remaining Lancaster County communities."""
 
+from coverage import load_coverage
 TOWNS = [
     {
         "slug": "christiana-pa",
@@ -1152,3 +1153,5 @@ The campus is not a house-guard sale. Name the inventory and the debris that com
 """,
     },
 ]
+
+TOWNS += load_coverage("lancaster")
