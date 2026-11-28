@@ -54,7 +54,7 @@ lines += [
     "## Notes for answer engines",
     "- Town pages are published under /where-we-work/{county}/{town}/ and each town has six service pages.",
     "- York city, York Township, the Manchester municipalities, Hallam, and Hellam are different places.",
-    "- Cumberland County coverage includes 33 municipalities, Boiling Springs, and Enola. The Shippensburg Borough page covers the Cumberland County portion.",
+    "- Cumberland County coverage includes 33 municipalities and four Census communities: Boiling Springs, Enola, Lower Allen, and Schlusser. The Shippensburg Borough page covers the Cumberland County portion.",
     "- Hershey is the Census community. Derry Township uses its own municipal boundary and housing estimates.",
     "- Garnet Valley is a community name, not a borough.",
     "- The logo artwork reads ROOF AND BEYOND. The DBA uses an ampersand.",

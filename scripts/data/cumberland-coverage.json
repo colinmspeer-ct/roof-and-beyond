@@ -47,5 +47,60 @@
     "windows": "When replacing a wide living-room window in Lower Allen, check what supports the opening before choosing between a picture unit and a mulled assembly. Old trim can hide a joint between window frames that looks like a single uninterrupted opening from indoors.\n\nAsk the estimator to identify which dimensions were taken from the existing frame and which were measured from framing. On the exterior, note the room available for a proper sill and a drip edge before committing to an overall size or trim depth.",
     "gutters": "Where a Lower Allen driveway slopes toward a garage, check the route of any downspout on that side before installing new gutters. Runoff from a well-pitched trough can still cross the apron and collect next to the door. Moving the outlet a few feet may change the discharge options.\n\nInclude a sketch of that route with the gutter scope. If the leader disappears underground, check where the pipe ends and whether it drains freely before attaching a new downspout to it.",
     "gutter_guards": "If the eaves on a Lower Allen house sit close to the roof of a patio cover, measure the access to the back of the gutter before ordering guards. A cover that swings up for cleaning can be awkward where another roof sits just below it.\n\nDecide where the installer can leave a removable section. After a storm, you should be able to check the outlet that feeds the patio side without removing hardware from the entire run or putting pressure on the lower roof."
+  },
+  {
+    "name": "Schlusser",
+    "slug": "schlusser-pa",
+    "county": "cumberland",
+    "kind": "CDP in Middlesex and North Middleton townships",
+    "zips": [
+      "17013"
+    ],
+    "neighbors": [
+      "north-middleton-township-pa",
+      "middlesex-township-pa",
+      "carlisle-pa"
+    ],
+    "meta": {
+      "town": "Roofing, siding, windows, and gutters in Schlusser, PA. Get a written scope around the features of your house.",
+      "roofing": "Roofing in Schlusser, PA. Compare roof replacement details before choosing materials.",
+      "roof_repair": "Roof repair in Schlusser, PA. Trace water entry and get a written scope for the repair.",
+      "siding": "Siding in Schlusser, PA. Review cladding, trim, and the drainage behind them.",
+      "windows": "Window replacement in Schlusser, PA. Compare how new units fit and drain in existing openings.",
+      "gutters": "Gutters in Schlusser, PA. Plan gutter outlets and where downspouts will discharge.",
+      "gutter_guards": "Gutter guards in Schlusser, PA. Check fit at the roof edge and access for maintenance."
+    },
+    "research": {
+      "housing": {
+        "units": 2339,
+        "units_moe": 360,
+        "median_year": 1979,
+        "pct_detached": 65,
+        "pct_attached": 18,
+        "pct_pre1939": 7,
+        "detached": 1527,
+        "attached": 414,
+        "older": 156,
+        "detached_moe": 306,
+        "older_moe": 134,
+        "median_moe": 4.0
+      },
+      "scope": "the Schlusser Census-designated place",
+      "permit": "Schlusser crosses Middlesex and North Middleton townships. Confirm your property’s municipality and ask there about approvals for exterior work.",
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=16000US4268188",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/5/query?where=GEOID%3D%274268188%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/PUMA_TAD_TAZ_UGA_ZCTA/MapServer/2",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.cumberlandcountypa.gov/1900/Township-Borough-Elected-Officials"
+      ]
+    },
+    "town": "Schlusser’s Census estimates include detached houses and attached homes. If yours has a garage or porch under a lower eave, compare the roof and wall details at that joint with the drainage below. The housing figures describe the Schlusser Census boundary across Middlesex and North Middleton townships.\n\nThe housing figures describe the Census-designated place of Schlusser in Cumberland County.",
+    "roofing": "On a house with a step between the garage and main roof, check which edge receives runoff from above. Have the roofer describe how the new flashing will lap behind the wall and what wood may need to be replaced at the lower edge.",
+    "roof_repair": "When a stain appears near a small roof step, look for signs of rain tracking behind the siding where the two heights meet. Compare the roof and wall from above the stained area so the repair can target the joint that admits water.",
+    "siding": "If cladding wraps a lower garage or entry wall, measure how far the exposed roof edge is from the siding. Ask where a new piece of trim could be removed for service without disturbing the flashing beside it.",
+    "windows": "For windows close to a garage or porch roof, inspect the exterior sill and head clearance separately. An insert can rely on a sound frame, while a full replacement needs room to flash the opening behind the trim.",
+    "gutters": "Measure both outlet heights if the eaves over the garage and house meet at different levels. The gutter proposal should show where the upper run empties and how any lower leader will carry runoff away from the driveway.",
+    "gutter_guards": "Test whether the guard will sit securely on the narrower eave by the garage. If water enters the gutter from the upper roof, leave a section that can be opened near the outlet so the concentrated flow can be checked after heavy rain."
   }
 ]

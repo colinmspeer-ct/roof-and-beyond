@@ -25778,6 +25778,117 @@
         }
       }
     },
+    "schlusser-pa": {
+      "answer": "The ACS estimates 2,339 housing units in the Schlusser Census-designated place, with a margin of error of 360 units. In Schlusser, the estimated median building year is 1979. For Schlusser, approximately 156 units date to 1939 or earlier. The estimated Schlusser stock includes about 1,527 detached houses (65%) and 414 attached single-family homes (18%).",
+      "riskLead": "",
+      "localSections": [
+        {
+          "heading": "Permit and property checks in Schlusser",
+          "paragraphs": [
+            "Schlusser crosses Middlesex and North Middleton townships. Confirm your property’s municipality and ask there about approvals for exterior work."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Where can I confirm exterior permit requirements in Schlusser?",
+          "a": "Schlusser crosses Middlesex and North Middleton townships. Confirm your property’s municipality and ask there about approvals for exterior work."
+        }
+      ],
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=16000US4268188",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/5/query?where=GEOID%3D%274268188%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/PUMA_TAD_TAZ_UGA_ZCTA/MapServer/2",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.cumberlandcountypa.gov/1900/Township-Borough-Elected-Officials"
+      ],
+      "services": {
+        "roofing": {
+          "answer": "The ACS estimates about 2,339 housing units in the Schlusser Census-designated place. The median year built in Schlusser is estimated at 1979. In Schlusser, about 156 units date to 1939 or earlier (7%). For Schlusser, the 2,339-unit estimate has a 360-unit margin of error. The Schlusser margin of error for the 1979 median is 4 years.",
+          "priceNote": "Published band, not a local bid. Jack Gray, RRO, Pennsylvania Roof Replacement Cost Guide (Roof Observations, updated January 11, 2026) puts architectural asphalt near $7.10 per square foot installed on a simple 6/12 pitch, about $12,070 for 1,700 square feet of roof, including that table's tear-off allowance. Three-tab asphalt is near $6.45 per square foot. The guide says complexity can add as much as 30 percent. Angi, Philadelphia shingle costs, updated May 26, 2026, shows project totals about $7,695 to $24,624, typical near $10,773. Slate on that Pennsylvania table starts near $24 per square foot. None of these figures is a Roof & Beyond price.",
+          "faqs": [
+            {
+              "q": "Can I tell how old a roof is from Schlusser housing figures?",
+              "a": "Look for an installation record for your Schlusser house. The Census dates the structure itself."
+            },
+            {
+              "q": "For a Schlusser reroof, what changes the estimate?",
+              "a": "Roof area, the number of layers to remove, and any decking repairs shape the estimate for a Schlusser house."
+            }
+          ]
+        },
+        "roof-repair": {
+          "answer": "For the Schlusser Census-designated place, the ACS estimates 2,339 housing units. Among those Schlusser units, about 156 were built before 1940. That is roughly 7% of the Schlusser housing stock. The median building year for Schlusser is 1979 in the survey. The Schlusser estimate for older units has an error margin of 134.",
+          "priceNote": "A repair is not a percentage of a replacement. The January 11, 2026 Pennsylvania guide prices full roofs (about $6.45 per square foot for 3-tab and about $7.10 for architectural asphalt on a simple 6/12), not one number for a flashing repair. If the field is done, that replacement band is the published context. The visit decides which scope this house is.",
+          "faqs": [
+            {
+              "q": "Where should I look first for a leak in Schlusser?",
+              "a": "Photograph where the stain appears inside your Schlusser home and note whether it shows up during wind-driven rain."
+            },
+            {
+              "q": "What affects roof repair cost in Schlusser?",
+              "a": "For roof repair in Schlusser, the scope depends on the entry point and how far water has reached underneath."
+            }
+          ]
+        },
+        "siding": {
+          "answer": "About 1,527 detached single-family homes are estimated in the Schlusser Census-designated place. That is roughly 65% of Schlusser’s 2,339 housing units. The ACS estimates 414 single-family attached homes in Schlusser, or about 18% of the 2,339 units. If your Schlusser home shares siding, confirm ownership. The Schlusser detached estimate carries an error margin of 306 units.",
+          "priceNote": "Angi, vinyl siding in Philadelphia, updated February 25, 2026: about $2 to $9 per square foot installed, and a typical project about $6,277 to $16,986. That is a Philadelphia vinyl band. Brick and stone are not in it. It is not a bid for this house.",
+          "faqs": [
+            {
+              "q": "Can I replace one wall of siding in Schlusser?",
+              "a": "Ask whether the sound siding at your Schlusser house can stay and how the installer will finish the adjoining corners."
+            },
+            {
+              "q": "What affects siding cost in Schlusser?",
+              "a": "The wall area at a Schlusser home is only part of the scope. Corner trim and repairs to the wall beneath also matter."
+            }
+          ]
+        },
+        "windows": {
+          "answer": "The survey’s 1979 median year built applies to the Schlusser Census-designated place and its estimated 2,339 units. In Schlusser, approximately 156 units were built by 1939, roughly 7%. Check your Schlusser window openings for framing from later work. For your Schlusser home, decide which frames can stay. For Schlusser, the 2,339 units come with a margin of error of 360.",
+          "priceNote": "Modernize, Window Replacement Cost in Pennsylvania, updated August 27, 2026: about $1,028 per window installed as a statewide average. The same guide's city table only runs from about $1,019 to $1,038, and it lists both Lancaster and York at $1,028, so it does not show a meaningful local discount. Count the openings on this house.",
+          "faqs": [
+            {
+              "q": "Does every window in my Schlusser house need the same installation?",
+              "a": "A sound frame may take an insert at your Schlusser house. A deteriorated sill may call for a full-frame scope."
+            },
+            {
+              "q": "How is window replacement priced in Schlusser?",
+              "a": "The count, size, and condition of the openings at your Schlusser house help decide the scope window by window."
+            }
+          ]
+        },
+        "gutters": {
+          "answer": "The ACS estimates 1,527 single-family detached units for the Schlusser Census-designated place. That accounts for about 65% of Schlusser’s estimated 2,339 units. Map roof runoff on your Schlusser property. Follow that drainage to its exit from the Schlusser lot. In Schlusser, the detached count has an error margin of 306 units.",
+          "priceNote": "Angi, gutter installation in Philadelphia, updated July 8, 2026: about $5 to $36 per linear foot, aluminum about $7 to $12, and a typical project about $737 to $1,998. Outlet location and fascia condition move a job around inside that band. This is not a local bid.",
+          "faqs": [
+            {
+              "q": "Where should the downspouts at my Schlusser home go?",
+              "a": "Walk the lot at your Schlusser home and look for a path that carries runoff clear of the foundation."
+            },
+            {
+              "q": "What changes the cost of gutters in Schlusser?",
+              "a": "Measure the gutter runs at the Schlusser house and identify every outlet. Fascia repairs and difficult access add work."
+            }
+          ]
+        },
+        "gutter-guards": {
+          "answer": "The ACS estimates 414 single-family attached homes for the Schlusser Census-designated place. That is about 18% of Schlusser’s estimated 2,339 units. The detached count for Schlusser is estimated at 1,527, or roughly 65%. Check which outlets on a Schlusser house are yours. Arrange access for cleaning those Schlusser gutters before covering them.",
+          "priceNote": "The same Angi Philadelphia gutter guide, updated July 8, 2026, lists gutter guards around $4 to $11 per linear foot. A cover does not mean the gutter never needs a look, and it is the wrong first step when the trough or the fascia has already failed.",
+          "faqs": [
+            {
+              "q": "What should I check before adding gutter guards in Schlusser?",
+              "a": "Look inside the gutters at your Schlusser house to see whether needles, leaves, or shingle grit are clogging the outlets."
+            },
+            {
+              "q": "What affects the cost of gutter guards in Schlusser?",
+              "a": "The length and profile of each gutter on your Schlusser house affect the fit. Repair loose gutters before covering them."
+            }
+          ]
+        }
+      }
+    },
     "harrisburg-pa": {
       "answer": "The ACS estimates 24,130 housing units in Harrisburg. The median construction year in Harrisburg is 1947. About 14% are detached houses. The attached single-family share in Harrisburg is 43%. The total for Harrisburg carries a margin of error of 759 units.",
       "riskLead": "",
