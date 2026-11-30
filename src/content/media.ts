@@ -40,7 +40,7 @@ export const photos = {
   ),
   flashing: file(
     "roof-repair-chimney-flashing", 1152, 864,
-    "Brick chimney where metal flashing seals the joint with a dark asphalt shingle roof.",
+    "Brick colonial with a red brick chimney rising through a dark shingle roof with neat metal flashing at its base.",
   ),
   iceDam: file(
     "roof-repair-ice-dam", 1280, 720,
@@ -64,7 +64,7 @@ export const photos = {
   ),
   brickRanch: file(
     "window-replacement-brick-ranch-pair", 1152, 864,
-    "Pair of white double-hung windows in the brick wall of a ranch house above trimmed shrubs.",
+    "Pair of white double-hung windows with grilles in a red brick wall above trimmed shrubs.",
   ),
   stoneOpening: file(
     "window-replacement-stone-opening", 1152, 864,
@@ -79,13 +79,13 @@ export const photos = {
     "Mesh gutter guard along a shingle roof edge with maple leaves resting on top.",
   ),
   street: file("borough-street-mixed-homes", 1120, 630, "Tree-lined borough street of brick and stone homes with varied rooflines in autumn."),
-  ladder: file("gutter-installation-worker-ladder", 1280, 720, "Installer on a ladder fastening a white gutter along the roof edge of a two-story house."),
+  ladder: file("gutter-installation-worker-ladder", 1280, 720, "Installer on the ground fastening a downspout below a new white seamless gutter on a sided house."),
   overflow: file("gutter-overflow-heavy-rain", 1280, 720, "Rainwater spilling over a clogged gutter on a stone house during a downpour."),
   aerial: file("neighborhood-aerial-new-roof", 1120, 630, "Aerial view of a stone and white-sided colonial with a charcoal shingle roof among autumn trees."),
   inspection: file("roof-inspection-harnessed-roofer", 1280, 720, "Roofer in a harness tied off to a roof anchor checks a shingle roof with a tablet."),
   metal: file("roof-metal-cumberland-limestone-farmhouse", 1280, 720, "Limestone farmhouse with a dark standing-seam metal roof and a red barn in the fields behind."),
   cape: file("roof-replacement-brick-cape-cod", 1120, 630, "Brick Cape Cod with two dormers and a dark shingle roof behind a green lawn."),
-  rows: file("roof-replacement-harrisburg-brick-rowhomes", 1280, 720, "Row of attached brick rowhomes with bracketed cornices along a city street."),
+  rows: file("roof-replacement-harrisburg-brick-rowhomes", 1280, 720, "Row of attached brick rowhomes with bracketed cornices and front stoops along a tree-lined street."),
   suburban: file("roof-replacement-suburban-colonial", 1280, 720, "Two-story suburban colonial with a brick front, attached garage and shingle roof."),
   ranch: file("roof-replacement-york-brick-ranch", 1280, 720, "Long brick ranch house with a low shingle roof and a covered front porch."),
   winter: file("roof-winter-farmhouse-snow", 1280, 720, "Stone farmhouse with a snow-covered roof edge, white gutter and covered porch in winter."),
