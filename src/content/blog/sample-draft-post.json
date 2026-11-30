@@ -1,0 +1,16 @@
+{
+  "title": "Sample draft post",
+  "description": "This placeholder demonstrates the blog post template and keeps the static preview buildable while the blog waits for its first post.",
+  "slug": "sample-draft-post",
+  "date": "2026-11-28",
+  "excerpt": "This is a placeholder for the blog post template.",
+  "keyword": "blog post template",
+  "relatedServices": ["/exterior/roofing/"],
+  "draft": true,
+  "noindex": true,
+  "body": [
+    {
+      "paragraphs": ["This is a placeholder for the blog post template."]
+    }
+  ]
+}
