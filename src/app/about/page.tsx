@@ -7,15 +7,16 @@ import { SectionHeading } from "@/components/section-heading";
 import { CountyCards, ServiceCards } from "@/components/sections";
 import { TrustSignals } from "@/components/trust-signals";
 import { brand, socialImage } from "@/content/brand";
+import { serviceAreaListLower, servicesOffered } from "@/content/service-area";
 import { photos } from "@/content/media";
 import { breadcrumbNode, companyGraph } from "@/lib/schema";
 
 export const metadata: Metadata = {
   title: { absolute: "About Roof & Beyond Home Solutions | Roofing Contractor in Media, PA" },
-  description: `${brand.dba} estimates roofing, roof repair, siding, windows, gutters, and gutter guards in six Pennsylvania counties.`,
+  description: `${brand.dba} estimates ${servicesOffered} in seven Pennsylvania counties.`,
   openGraph: {
     title: "About the company",
-    description: `${brand.dba} estimates roofing, roof repair, siding, windows, gutters, and gutter guards in six Pennsylvania counties.`,
+    description: `${brand.dba} estimates ${servicesOffered} in seven Pennsylvania counties.`,
     siteName: brand.dba,
     images: [socialImage],
   },
@@ -51,7 +52,7 @@ export default function AboutPage() {
             About <span className="text-orange">{brand.dba}</span>
           </>
         }
-        sub="A residential roofing and exterior contractor for houses in Lancaster, Chester, Delaware, York, Cumberland, and Dauphin counties."
+        sub={`A residential roofing and exterior contractor for houses in ${serviceAreaListLower}.`}
         actions={<HeroActions estimateHref="/contact/#estimate" phoneDisplay={brand.phoneDisplay} phoneTel={brand.phoneTel} />}
       />
       <TrustSignals />
@@ -64,9 +65,8 @@ export default function AboutPage() {
             The words on this website use the ampersand.
           </p>
           <p>
-            The work is exterior only: roofing, roof repair, siding, windows,
-            gutters, and gutter guards. Service covers the communities listed
-            for Lancaster, Chester, Delaware, York, Cumberland, and Dauphin counties. The public
+            The work is exterior only: {servicesOffered}. Service covers
+            {serviceAreaListLower}. The public
             location is {brand.locality}. Hours are {brand.hours}.
           </p>
           <p>
@@ -101,14 +101,14 @@ export default function AboutPage() {
       <ReviewsPlaceholder context="about" />
       <section className="bg-paper">
         <div className="mx-auto max-w-7xl px-4 py-16">
-          <SectionHeading eyebrow="What we do" title="Six exterior services for houses" />
+          <SectionHeading eyebrow="What we do" title="Five exterior services for houses" />
           <div className="mt-10">
             <ServiceCards />
           </div>
         </div>
       </section>
       <section className="mx-auto max-w-7xl px-4 py-16">
-        <SectionHeading eyebrow="Where we work" title="Six Pennsylvania counties" />
+        <SectionHeading eyebrow="Where we work" title="Seven Pennsylvania counties" />
         <div className="mt-8">
           <CountyCards />
         </div>

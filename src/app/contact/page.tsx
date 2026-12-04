@@ -7,10 +7,11 @@ import { SectionHeading } from "@/components/section-heading";
 import { FaqList } from "@/components/faq-list";
 import { JsonLd } from "@/components/json-ld";
 import { PageCta } from "@/components/page-cta";
+import { servicesOfferedCaps } from "@/content/service-area";
 import { brand, socialImage } from "@/content/brand";
 import { breadcrumbNode, faqNode } from "@/lib/schema";
 
-const description = `Contact ${brand.dba} for a written estimate on roofing, roof repair, siding, windows, gutters, or gutter guards. Call ${brand.phoneDisplay}.`;
+const description = `Contact ${brand.dba} for a written estimate on roofing, siding, windows and doors, gutters, or gutter protection. Call ${brand.phoneDisplay}.`;
 
 export const metadata: Metadata = {
   title: "Contact & Free Roofing Estimate",
@@ -50,7 +51,7 @@ export default function ContactPage() {
         crumbs={crumbs}
         eyebrow="Free written estimates"
         title={`Contact ${brand.dba}`}
-        sub={`Call ${brand.phoneDisplay} or send the form. Roofing, roof repair, siding, windows, gutters, and gutter guards for houses.`}
+        sub={`Call ${brand.phoneDisplay} or send the form. ${servicesOfferedCaps} for houses.`}
       />
       <div className="mx-auto grid max-w-7xl gap-10 px-4 py-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)] lg:py-16">
         <div className="min-w-0">

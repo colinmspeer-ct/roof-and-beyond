@@ -44,6 +44,6 @@ The estimate form is the HighLevel Roofing Services Registration embed in `src/c
 
 ## Scope
 
-Six services: roofing, roof repair, siding, windows, gutters, and gutter guards.
+Five services: roofing, siding, windows and doors, gutters, and gutter protection. The advertised service area is Adams, Cumberland, Franklin, York, Dauphin, Lancaster, and Lebanon Counties. Existing Chester and Delaware community pages remain published. `/exterior/roof-repair/` redirects to `/exterior/roofing/`.
 
 Communities: the Lancaster, Chester, and Delaware lists (61 places) plus 33 York County municipalities. URLs live under `/where-we-work/`, not under a `/service-areas/` pattern.

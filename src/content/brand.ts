@@ -7,7 +7,7 @@ export const brand = {
   domain: "roofnbeyond.com",
   url: "https://roofnbeyond.com",
   description:
-    "Request roofing, siding, window, and gutter estimates in six Pennsylvania counties, from Delaware County to the Susquehanna Valley.",
+    "Request roofing, siding, window and door, and gutter estimates in Adams, Cumberland, Franklin, York, Dauphin, Lancaster, and Lebanon Counties, PA.",
   phoneDisplay: "(717) 804-0990",
   phoneTel: "+17178040990",
   email: "colin@roofnbeyond.com",
@@ -26,7 +26,6 @@ export const socialImage = {
 
 export const serviceOrder = [
   "roofing",
-  "roof-repair",
   "siding",
   "windows",
   "gutters",

@@ -11,12 +11,13 @@ import { SectionHeading } from "@/components/section-heading";
 import { AnswerBlock, CountyCards, ServiceCards, Steps } from "@/components/sections";
 import { TrustSignals } from "@/components/trust-signals";
 import { brand, socialImage } from "@/content/brand";
+import { serviceAreaList, serviceAreaListLower, serviceAreaTitleList, serviceAreaMetaList, servicesOffered, servicesOfferedCaps } from "@/content/service-area";
 import { photos } from "@/content/media";
 import { companyGraph, faqNode } from "@/lib/schema";
 
-const title = `Roofing Contractor & Roofers in Lancaster, Chester, Delaware, York, Cumberland & Dauphin Counties, PA | ${brand.dba}`;
+const title = `Roofing Contractor & Roofers in ${serviceAreaTitleList} | ${brand.dba}`;
 const description =
-  "Get a free roofing, siding, window, or gutter estimate in Lancaster, Chester, Delaware, York, Cumberland, or Dauphin County, PA.";
+  `Get a free roofing, siding, window and door, or gutter estimate in ${serviceAreaMetaList}.`;
 
 export const metadata: Metadata = {
   title: { absolute: title },
@@ -34,11 +35,11 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: "What work does Roof & Beyond Home Solutions do?",
-    a: "Six exterior services: roofing, roof repair, siding, windows, gutters, and gutter guards. The estimate says which of those the house actually needs.",
+    a: `Five exterior services: ${servicesOffered}. The estimate says which of those the house actually needs.`,
   },
   {
     q: "Where do you work?",
-    a: "Lancaster, Chester, Delaware, York, Cumberland, and Dauphin counties. Each county page lists the communities by name.",
+    a: `${serviceAreaList}. County pages list the communities by name where town pages are published.`,
   },
   {
     q: "How does a free estimate work?",
@@ -69,14 +70,14 @@ export default function HomePage() {
       <JsonLd data={faqNode(faqs)} />
       <PageHero
         photo={photos.home}
-        eyebrow="Roofing & exterior contractor · Six PA counties"
+        eyebrow="Roofing & exterior contractor · Seven PA counties"
         title={
           <>
             Roofing, siding &amp; gutters for houses in{" "}
-            <span className="text-orange">Lancaster, Chester, Delaware, York, Cumberland &amp; Dauphin counties</span>
+            <span className="text-orange">{serviceAreaListLower}</span>
           </>
         }
-        sub="Roof replacement, roof repair, siding, windows, gutters, and gutter guards. A free written estimate comes first, so you know the scope and the price before anything is scheduled."
+        sub="Roof replacement, siding, windows and doors, gutters, and gutter protection. A free written estimate comes first, so you know the scope and the price before anything is scheduled."
         actions={<HeroActions phoneDisplay={brand.phoneDisplay} phoneTel={brand.phoneTel} />}
         checks={["Free written estimate", `PA HIC #${brand.hic}`, "Open 9 AM–8 PM, 7 days"]}
         aside={
@@ -98,9 +99,9 @@ export default function HomePage() {
               <AnswerBlock>
                 <strong>{brand.dba}</strong> is a residential <strong>roofing</strong> and exterior
                 contractor based in {brand.locality} (PA HIC #{brand.hic}). We estimate{" "}
-                <strong>roof replacement</strong>, <strong>roof repair</strong>, <strong>siding</strong>,{" "}
-                <strong>windows</strong>, <strong>gutters</strong>, and <strong>gutter guards</strong> for
-                houses in Lancaster, Chester, Delaware, York, Cumberland, and Dauphin counties. Call{" "}
+                <strong>roof replacement</strong>, <strong>siding</strong>,{" "}
+                <strong>windows and doors</strong>, <strong>gutters</strong>, and <strong>gutter protection</strong> for
+                houses in {serviceAreaListLower}. Call{" "}
                 <a className="font-bold text-navy underline" href={`tel:${brand.phoneTel}`}>
                   {brand.phoneDisplay}
                 </a>
@@ -108,11 +109,9 @@ export default function HomePage() {
               </AnswerBlock>
             </div>
             <p className="mt-6 text-lg leading-8 text-muted">
-              A full roof, a leak repair, a wall, a window, a gutter, and a gutter
-              cover are different scopes. A roofer who prices a lifted shingle as a
-              new roof wastes your money; one who calls a rotted deck a patch wastes
-              your roof. The written estimate names which of the six the house needs
-              and which it does not.
+              A full roof, a wall, a window or door, a gutter, and gutter
+              protection are different scopes. The written estimate names which
+              of those the house needs and which it does not.
             </p>
             <div className="mt-7 flex flex-col gap-3 sm:flex-row">
               <Link
@@ -184,8 +183,8 @@ export default function HomePage() {
         <div className="mx-auto max-w-7xl px-4 py-16 lg:py-20">
           <SectionHeading
             eyebrow="Where we work"
-            title="Roofers serving six Pennsylvania counties"
-            intro="Open a county to see every community by name. Each town page links roofing, roof repair, siding, windows, gutters, and gutter guards for houses there."
+            title="Roofers serving seven Pennsylvania counties"
+            intro={`Open a county to see every community by name. Each town page links ${servicesOffered} for houses there.`}
           />
           <div className="mt-10">
             <CountyCards />

@@ -29,8 +29,8 @@ export default function TermsPage() {
           These terms govern use of the {brand.dba} website at {brand.domain}.
         </p>
         <p>
-          Pages describe roofing, roof repair, siding, windows, gutters, and
-          gutter guards in the listed Pennsylvania communities. They are
+          Pages describe roofing, siding, windows and doors, gutters, and
+          gutter protection in the listed Pennsylvania communities. They are
           information, not an offer to do a specific job. An estimate becomes
           a scope only when it is in writing and you approve it. Browsing the
           site does not schedule work.

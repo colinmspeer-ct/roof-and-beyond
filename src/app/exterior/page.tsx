@@ -6,13 +6,14 @@ import { SectionHeading } from "@/components/section-heading";
 import { CountyCards, ServiceCards, Steps } from "@/components/sections";
 import { TrustSignals } from "@/components/trust-signals";
 import { brand } from "@/content/brand";
+import { servicesOffered, servicesOfferedCaps } from "@/content/service-area";
 import { photos } from "@/content/media";
 import { breadcrumbNode } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Roofing, Roof Repair, Siding, Windows, Gutters & Gutter Guards | Exterior Services",
+  title: "Roofing, Siding, Windows and Doors, Gutters & Gutter Protection | Exterior Services",
   description:
-    "Six exterior services from Roof & Beyond Home Solutions: full roofing, roof repair, siding, windows, gutters, and gutter guards.",
+    "Five exterior services from Roof & Beyond Home Solutions: full roofing, siding, windows and doors, gutters, and gutter protection.",
   alternates: { canonical: "/exterior/" },
 };
 
@@ -29,29 +30,28 @@ export default function ExteriorIndexPage() {
         photo={photos.farmhouse}
         crumbs={crumbs}
         compact
-        eyebrow="Six exterior services"
+        eyebrow="Five exterior services"
         title={
           <>
             Roofing &amp; exterior services <span className="text-orange">for houses</span>
           </>
         }
-        sub="Roofing, roof repair, siding, windows, gutters, and gutter guards, each priced as its own scope."
+        sub={`${servicesOfferedCaps}, each priced as its own scope.`}
         actions={<HeroActions estimateHref="/contact/#estimate" phoneDisplay={brand.phoneDisplay} phoneTel={brand.phoneTel} />}
       />
       <TrustSignals />
       <section className="mx-auto max-w-7xl px-4 py-14 lg:py-20">
         <article data-unique="true" className="prose-rb max-w-3xl">
-          <h2>The six exterior trades</h2>
+          <h2>The five exterior trades</h2>
           <p>
-            Roof & Beyond Home Solutions keeps roofing, roof repair, siding,
-            windows, gutters, and gutter guards on separate pages so a leak
-            repair is not described as a new roof, and a gutter cover is not
-            slipped into a trough replacement.
+            Roof & Beyond Home Solutions keeps {servicesOffered} on separate
+            pages so a gutter cover is not slipped into a trough replacement,
+            and a window or door opening is priced as its own line.
           </p>
           <p>
             Each service page explains the scope in general. Community pages then
             apply that trade to the houses in that place: a Lancaster row, a
-            Chester farmhouse, a Radnor slate slope, a York split-level.
+            Cumberland Valley farmhouse, or a York split-level.
           </p>
           <p>
             County pages name each community in text. Townships and boroughs

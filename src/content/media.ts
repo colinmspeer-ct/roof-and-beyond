@@ -40,15 +40,15 @@ export const photos = {
   ),
   flashing: file(
     "roof-repair-chimney-flashing", 1152, 864,
-    "Metal flashing meets a masonry chimney on an asphalt shingle roof. Chimney flashing is a roof repair detail where the roof meets the brickwork.",
+    "Metal flashing meets a masonry chimney on an asphalt shingle roof. Chimney flashing is the metal that seals where the roof meets the brickwork.",
   ),
   iceDam: file(
     "roof-repair-ice-dam", 1280, 720,
-    "Snow and ice collect along the lower edge of a sloped roof. The frozen edge illustrates where backed-up meltwater can lead to roof repair.",
+    "Snow and ice collect along the lower edge of a sloped roof. The frozen edge illustrates where backed-up meltwater can damage the roof edge.",
   ),
   storm: file(
     "storm-damage-missing-shingles", 1024, 1024,
-    "Several asphalt shingles are missing from a roof slope. The bare patches illustrate a reason to request storm damage roof repair.",
+    "Several asphalt shingles are missing from a roof slope. The bare patches illustrate storm damage that belongs in a roofing estimate.",
   ),
   twins: file(
     "siding-lancaster-twins", 1280, 720,
@@ -76,7 +76,7 @@ export const photos = {
   ),
   guards: file(
     "gutter-guards-fall-maple", 1280, 720,
-    "Maple leaves rest on a guard along the roof edge. The gutter guard screen covers the trough beneath the leaves.",
+    "Maple leaves rest on a cover along the roof edge. The gutter protection screen covers the trough beneath the leaves.",
   ),
   street: file("borough-street-mixed-homes", 1120, 630, "A line of houses with different roof heights faces a borough street."),
   ladder: file("gutter-installation-worker-ladder", 1280, 720, "An installer on a ladder works along a gutter at the eave."),
@@ -97,7 +97,6 @@ export const photos = {
 
 export const servicePhoto: Record<ServiceSlug, Photo> = {
   roofing: photos.brickColonial,
-  "roof-repair": photos.flashing,
   siding: photos.twins,
   windows: photos.stoneOpening,
   gutters: photos.seamless,
@@ -106,7 +105,6 @@ export const servicePhoto: Record<ServiceSlug, Photo> = {
 
 export const serviceGallery: Record<ServiceSlug, Photo[]> = {
   roofing: [photos.tearOff, photos.crew, photos.storm],
-  "roof-repair": [photos.storm, photos.iceDam],
   siding: [photos.vinyl, photos.splitLevel],
   windows: [photos.brickRanch, photos.home],
   gutters: [photos.guards, photos.iceDam],
@@ -127,7 +125,6 @@ const townshipPhotos = [photos.metal, photos.ranch, photos.winter, photos.suburb
 
 const localServicePhotos: Record<ServiceSlug, Photo[]> = {
   roofing: [photos.brickColonial, photos.inspection, photos.crew, photos.tearOff, photos.aerial],
-  "roof-repair": [photos.flashing, photos.tree, photos.tarp, photos.storm, photos.iceDam],
   siding: [photos.twins, photos.vinyl, photos.victorian, photos.splitLevel, photos.twinWindows],
   windows: [photos.stoneOpening, photos.brickRanch, photos.twinWindows, photos.cape, photos.ranch],
   gutters: [photos.seamless, photos.overflow, photos.ladder, photos.winter, photos.iceDam],
@@ -148,19 +145,17 @@ export function townPhotos(town: Town, service?: ServiceSlug): Photo[] {
 /** Short card copy for service tiles (outside the unique-content article). */
 export const serviceBlurb: Record<ServiceSlug, string> = {
   roofing: "Full tear-off and new roof: decking, flashing, edge metal, and attic ventilation in one written scope.",
-  "roof-repair": "Leaks, lifted shingles, failed boots, and wind damage fixed without selling a whole new roof.",
   siding: "Vinyl and other lap siding replaced wall by wall, with trim and wrap called out in writing.",
-  windows: "Replacement windows for wood sash, older vinyl, and full-frame openings, counted one by one.",
+  windows: "Replacement windows and doors for wood sash, older vinyl, full-frame openings, and entry units, counted one by one.",
   gutters: "Gutters, hangers, and downspouts sized so roof water leaves the house instead of the wall.",
-  "gutter-guards": "Gutter guards matched to the trees over your roof, not a one-size cover.",
+  "gutter-guards": "Gutter protection matched to the trees over your roof, not a one-size cover.",
 };
 
 /** Keyword variations people use, for titles and H1 support lines. */
 export const serviceKeyword: Record<ServiceSlug, { h1: string; variation: string }> = {
   roofing: { h1: "Roofing", variation: "Roof Replacement & Roofers" },
-  "roof-repair": { h1: "Roof Repair", variation: "Roof Leak Repair" },
   siding: { h1: "Siding", variation: "Vinyl Siding Replacement" },
-  windows: { h1: "Window Replacement", variation: "Replacement Windows" },
+  windows: { h1: "Windows and Doors", variation: "Window and Door Replacement" },
   gutters: { h1: "Gutters", variation: "Gutter Installation & Replacement" },
-  "gutter-guards": { h1: "Gutter Guards", variation: "Gutter Covers" },
+  "gutter-guards": { h1: "Gutter Protection", variation: "Gutter Covers" },
 };

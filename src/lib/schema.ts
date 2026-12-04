@@ -1,21 +1,21 @@
 import { brand } from "@/content/brand";
-import { counties } from "@/lib/areas";
+import { serviceAreaCounties } from "@/content/service-area";
 
 /**
  * Niche entities for knowsAbout. Wikipedia + Wikidata IDs were resolved from
  * the Wikipedia API on 2026-11-26. "Roofing" on Wikipedia is a disambiguation
- * page, so the roofer (trade) article stands in for it. Gutter guards have no
+ * page, so the roofer (trade) article stands in for it. Gutter protection has no
  * standalone article; the Rain gutter section is the canonical reference.
  */
 export const knowsAbout = [
   { name: "Roofing", sameAs: ["https://en.wikipedia.org/wiki/Roofer", "https://www.wikidata.org/wiki/Q552378"] },
-  { name: "Roof repair", sameAs: ["https://en.wikipedia.org/wiki/Domestic_roof_construction", "https://www.wikidata.org/wiki/Q1156728"] },
   { name: "Asphalt shingle", sameAs: ["https://en.wikipedia.org/wiki/Asphalt_shingle", "https://www.wikidata.org/wiki/Q2108753"] },
   { name: "Siding", sameAs: ["https://en.wikipedia.org/wiki/Siding", "https://www.wikidata.org/wiki/Q15874788"] },
   { name: "Vinyl siding", sameAs: ["https://en.wikipedia.org/wiki/Vinyl_siding", "https://www.wikidata.org/wiki/Q7932947"] },
   { name: "Windows", sameAs: ["https://en.wikipedia.org/wiki/Window", "https://www.wikidata.org/wiki/Q35473"] },
+  { name: "Door", sameAs: ["https://en.wikipedia.org/wiki/Door", "https://www.wikidata.org/wiki/Q531"] },
   { name: "Rain gutter", sameAs: ["https://en.wikipedia.org/wiki/Rain_gutter", "https://www.wikidata.org/wiki/Q152833"] },
-  { name: "Gutter guard", sameAs: ["https://en.wikipedia.org/wiki/Rain_gutter#Gutter_guards"] },
+  { name: "Gutter Protection", sameAs: ["https://en.wikipedia.org/wiki/Rain_gutter#Gutter_guards"] },
   { name: "Flashing", sameAs: ["https://en.wikipedia.org/wiki/Flashing_(weatherproofing)", "https://www.wikidata.org/wiki/Q647584"] },
   { name: "Soffit", sameAs: ["https://en.wikipedia.org/wiki/Soffit", "https://www.wikidata.org/wiki/Q3488818"] },
 ] as const;
@@ -45,7 +45,7 @@ export function companyNode() {
       name: "Pennsylvania Home Improvement Contractor registration",
       value: brand.hic,
     },
-    areaServed: counties.map((county) => ({
+    areaServed: serviceAreaCounties.map((county) => ({
       "@type": "AdministrativeArea",
       name: `${county.name}, Pennsylvania`,
     })),

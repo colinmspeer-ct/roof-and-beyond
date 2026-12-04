@@ -12,6 +12,7 @@ import { SectionHeading } from "@/components/section-heading";
 import { PillLinks, ServiceCards } from "@/components/sections";
 import { CallCard, LocalDetails, Sources, shortKind } from "@/components/town-bits";
 import { TrustSignals } from "@/components/trust-signals";
+import { servicesOfferedCaps } from "@/content/service-area";
 import { brand, socialImage } from "@/content/brand";
 import { townPhotos } from "@/content/media";
 import {
@@ -111,7 +112,7 @@ export default async function TownPage({
             Roofing, siding &amp; gutters in <span className="text-orange">{town.name}, PA</span>
           </>
         }
-        sub={town.researched ? town.paragraphs[0].split(". ")[0] + "." : `Roofing, roof repair, siding, windows, gutters, and gutter guards for houses in ${town.name}, ${town.countyName}. You get the scope in writing before any work is scheduled.`}
+        sub={town.researched ? town.paragraphs[0].split(". ")[0] + "." : `${servicesOfferedCaps} for houses in ${town.name}, ${town.countyName}. You get the scope in writing before any work is scheduled.`}
         actions={<HeroActions phoneDisplay={brand.phoneDisplay} phoneTel={brand.phoneTel} />}
         checks={["Free written estimate", `PA HIC #${brand.hic}`, "Houses only"]}
         aside={<QuickEstimate title={`Free estimate in ${town.name}`} />}

@@ -8,7 +8,7 @@ export const countyCopy: Record<
     h1: "Lancaster County houses, from brick rows to farm ridges",
     metaTitle: "Exterior work in Lancaster County, Pennsylvania",
     metaDescription:
-      "Get a written estimate for roofing, roof repair, siding, windows, gutters, or gutter guards in Lancaster County, PA.",
+      "Get a written estimate for roofing, siding, windows and doors, gutters, or gutter protection in Lancaster County, PA.",
     paragraphs: [
       "Lancaster County in this service area runs from the Susquehanna boroughs of Columbia and Marietta, through the brick city, out to Lititz and Ephrata, and south toward Quarryville. The housing changes that fast. Row houses share gutters and party walls. Moravian and market towns keep short, cut-up roofs. Farm valleys along routes 340, 23, and 30 carry long dwelling planes next to barns.",
       "Winter ice collects on shaded borough eaves. Open township lots take more wind at the rakes. Creek streets in places such as Ephrata and Christiana stay damp longer than hill streets in Akron or Terre Hill. Those are reasons to read the community page, not reasons to treat the county as one roof.",
@@ -62,7 +62,7 @@ export const countyCopy: Record<
     h1: "Cumberland Valley roofs, walls, and drainage",
     metaTitle: "Roofing and exterior work in Cumberland County, Pennsylvania",
     metaDescription:
-      "Get a written estimate for roofing, roof repair, siding, windows, gutters, or gutter guards in Cumberland County, PA.",
+      "Get a written estimate for roofing, siding, windows and doors, gutters, or gutter protection in Cumberland County, PA.",
     paragraphs: [
       "Cumberland County runs from the West Shore of the Susquehanna through Carlisle and west to Shippensburg. A porch roof on a compact West Shore lot can raise different access and drainage questions from a long eave facing open land. Look at where the water goes after it leaves the roof as well as what happens on the slope itself.",
       "On the South Mountain side, start your estimate with a view of the eaves and the grade around the house. In a borough, show where a wall, porch or downspout comes close to the next property. That gives the estimator a way to describe each transition or outlet in writing.",

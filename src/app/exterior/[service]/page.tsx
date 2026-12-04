@@ -13,6 +13,7 @@ import { SectionHeading } from "@/components/section-heading";
 import { CountyCards, ServiceCards } from "@/components/sections";
 import { TrustSignals } from "@/components/trust-signals";
 import { brand, serviceOrder, socialImage, type ServiceSlug } from "@/content/brand";
+import { serviceAreaListLower, serviceAreaTitleList } from "@/content/service-area";
 import { serviceGallery, serviceKeyword, servicePhoto } from "@/content/media";
 import { servicePages } from "@/content/service-pages";
 import { breadcrumbNode, faqNode, serviceNode } from "@/lib/schema";
@@ -23,7 +24,7 @@ export function generateStaticParams() {
 
 export const dynamicParams = false;
 
-const AREA = "Lancaster, Chester, Delaware, York, Cumberland & Dauphin Counties, PA";
+const AREA = serviceAreaTitleList;
 
 export async function generateMetadata({
   params,
@@ -75,7 +76,7 @@ export default async function ServicePage({
           serviceType: page.label,
           url: `${brand.url}/exterior/${page.slug}/`,
           description: page.metaDescription,
-          areaName: "Lancaster, Chester, Delaware, York, Cumberland, and Dauphin counties, Pennsylvania",
+          areaName: `${serviceAreaListLower}, Pennsylvania`,
         })}
       />
       <PageHero
@@ -108,17 +109,7 @@ export default async function ServicePage({
               <p>
                 Strong winds can leave a roof with exposed underlayment or loose shingles along several edges.
                 Photograph what you can see from the ground. The roof inspection should show which slopes are
-                affected and whether the remaining shingles and decking can support a repair.
-              </p>
-            </>
-          ) : null}
-          {page.slug === "roof-repair" ? (
-            <>
-              <h2>Leaks and missing shingles after a storm</h2>
-              <p>
-                Note where the first indoor stain appeared and when the rain began. A repair visit traces
-                moisture from that spot to possible entry points, including loose flashing, a torn shingle,
-                or damage around a vent.
+                affected and whether those slopes should be included in the replacement.
               </p>
             </>
           ) : null}
@@ -179,7 +170,7 @@ export default async function ServicePage({
         <div className="mx-auto max-w-7xl px-4 py-16">
           <SectionHeading
             eyebrow="Where we work"
-            title={`${page.label} across six Pennsylvania counties`}
+            title={`${page.label} across seven Pennsylvania counties`}
             intro="Each county page lists the towns we serve. Town pages show local housing figures and explain the scope of each service."
           />
           <div className="mt-10">

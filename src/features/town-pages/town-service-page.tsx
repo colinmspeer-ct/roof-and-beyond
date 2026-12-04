@@ -87,11 +87,10 @@ export default async function TownServicePage({
   const nearby = neighborTowns(town).slice(0, 4);
   const queryHeading = {
     roofing: `Roof replacement cost in ${town.name}, PA`,
-    "roof-repair": `Roof repair cost in ${town.name}, PA`,
     siding: `Siding cost in ${town.name}, PA`,
-    windows: `Window replacement cost in ${town.name}, PA`,
+    windows: `Window and door replacement cost in ${town.name}, PA`,
     gutters: `Gutter cost in ${town.name}, PA`,
-    "gutter-guards": `Gutter guard cost in ${town.name}, PA`,
+    "gutter-guards": `Gutter protection cost in ${town.name}, PA`,
   }[block.slug];
 
   const planning = (

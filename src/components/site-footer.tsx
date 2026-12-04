@@ -2,7 +2,8 @@ import Link from "next/link";
 import { Clock, Mail, MapPin, Phone, ShieldCheck } from "lucide-react";
 import { brand, serviceOrder } from "@/content/brand";
 import { servicePages } from "@/content/service-pages";
-import { counties, countyPath } from "@/lib/areas";
+import { countyPath } from "@/lib/areas";
+import { serviceAreaCounties, servicesOfferedCaps, serviceAreaListLower } from "@/content/service-area";
 import {
   GbpMapPlaceholder,
   InsuranceStatusPlaceholder,
@@ -26,8 +27,7 @@ export function SiteFooter() {
             className="h-auto w-64 max-w-full"
           />
           <p className="mt-5 max-w-sm text-[15px] leading-7 text-white/75">
-            Roofing, roof repair, siding, windows, gutters, and gutter guards
-            for houses in Lancaster, Chester, Delaware, York, Cumberland, and Dauphin counties.
+            {servicesOfferedCaps} for houses in {serviceAreaListLower}.
           </p>
           <ul className="mt-5 space-y-2 text-[15px] text-white/85">
             <li>
@@ -78,11 +78,17 @@ export function SiteFooter() {
         <nav aria-label="Service area">
           <h2 className={heading}>Where we work</h2>
           <ul className="mt-4 space-y-1">
-            {counties.map((county) => (
-              <li key={county.slug}>
-                <Link href={countyPath(county.slug)} className={link}>
-                  {county.name}
-                </Link>
+            {serviceAreaCounties.map((county) => (
+              <li key={county.name}>
+                {county.slug ? (
+                  <Link href={countyPath(county.slug)} className={link}>
+                    {county.name}
+                  </Link>
+                ) : (
+                  <span className="inline-flex min-h-9 items-center text-[15px] text-white/80">
+                    {county.name}
+                  </span>
+                )}
               </li>
             ))}
             <li>
