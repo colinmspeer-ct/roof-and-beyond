@@ -48,11 +48,13 @@ export default function WhereWeWorkPage() {
         <article data-unique="true" className="prose-rb max-w-3xl">
           <h2>Communities, not a vague service area</h2>
           <p>
-            The advertised service area is {serviceAreaListLower}. Town pages
-            are published for Lancaster, York, Dauphin, and Cumberland Counties,
-            including all 33 Cumberland municipalities plus Boiling Springs and
-            Enola. Adams, Franklin, and Lebanon Counties are part of the service
-            area; town pages for those counties are not published yet.
+            The advertised service area is {serviceAreaListLower}. County hubs
+            and town pages are published for all seven of those counties.
+            Adams, Franklin, and Lebanon pages cover the principal towns named
+            on each county hub; they are not a page for every municipality.
+            Cumberland still includes all 33 municipalities plus Boiling Springs
+            and Enola. Lancaster, York, and Dauphin keep their existing community
+            directories.
           </p>
           <p>
             Open a county, then a town. Each town page links {servicesOffered} for
@@ -63,14 +65,6 @@ export default function WhereWeWorkPage() {
         </article>
         <div className="mt-12 grid gap-6 lg:grid-cols-2">
           {serviceAreaCounties.map((area) => {
-            if (!area.slug) {
-              return (
-                <section key={area.name} className="rounded-2xl border border-line bg-white p-6 shadow-card">
-                  <h2 className="text-2xl text-navy">{area.name}</h2>
-                  <p className="mt-4 text-sm leading-6 text-muted">{area.tagline}</p>
-                </section>
-              );
-            }
             const record = counties.find((county) => county.slug === area.slug);
             if (!record) return null;
             const places = townsInCounty(record.slug);

@@ -1,0 +1,267 @@
+[
+  {
+    "slug": "chambersburg-pa",
+    "name": "Chambersburg",
+    "county": "franklin",
+    "kind": "borough",
+    "zips": [
+      "17201",
+      "17202"
+    ],
+    "neighbors": [
+      "fayetteville-pa",
+      "greencastle-pa",
+      "mercersburg-pa"
+    ],
+    "hook": "Chambersburg's square, creeks, and later wards",
+    "research": {
+      "housing": {
+        "units": 10329,
+        "units_moe": 453,
+        "median_year": 1963,
+        "pct_detached": 39,
+        "pct_attached": 28,
+        "pct_pre1939": 24,
+        "detached": 4038,
+        "attached": 2942,
+        "older": 2445
+      },
+      "scope": "Chambersburg, PA",
+      "permit": "The Borough of Chambersburg is the municipality for addresses inside the borough. Contact the borough's codes office before changing roof structure, exterior walls, or window and door openings, and ask whether the property falls in a historic district, where visible materials can require added review. A Chambersburg mailing ZIP can extend well outside the borough; use the Franklin County parcel record.",
+      "storm": "Falling Spring and the Conococheague Creek run through Chambersburg, and low streets along those corridors have a documented flood history that higher wards toward I-81 do not share. This page does not assign depths. After high water or a severe thunderstorm, photograph your own roof edge, siding splash line, and any new indoor stain from the ground.",
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=16000US4212536",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/4/query?where=GEOID%3D%274212536%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://www.census.gov/geographies/reference-files/2020/geo/relationship-files.html",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.franklincountypa.gov/",
+        "https://www.chambersburgpa.gov/"
+      ]
+    },
+    "meta": {
+      "town": "Roofing, siding, windows and doors, gutters, and gutter protection in Chambersburg, PA, from Memorial Square to later wards.",
+      "roofing": "Roofing in Chambersburg, PA. Scope downtown junctions, attached houses, and later planes toward I-81 separately.",
+      "siding": "Siding in Chambersburg, PA. Plan wall work on brick rows, later cladding, and splash lines near the creeks.",
+      "windows": "Windows and doors in Chambersburg, PA. Count street sash, shared-wall openings, and later vinyl units one by one.",
+      "gutters": "Gutters in Chambersburg, PA. Map outlets on compact downtown lots and on wider streets toward the interstate.",
+      "gutter_guards": "Gutter protection in Chambersburg, PA. Leave cleaning access on tight lots and creek-side trees before covering troughs."
+    },
+    "town": "Chambersburg is the Franklin County seat, organized around Memorial Square and the older streets that radiate from it. Much of the downtown building stock post-dates the 1864 burning of the town, so the brick commercial blocks and nearby houses are old, but they are not colonial in the way a first-period stone farmhouse west of town can be. Attached houses and close side lots are common near the core. Farther out toward I-81 and along US 30, the pattern shifts to later detached houses, wider lots, and simpler roofs. Falling Spring and the Conococheague cut through the borough; low streets along those streams are a different exterior problem from a higher ward.\n\nThis page is the borough. The 17201 and 17202 mailing names cover a much wider area, including surrounding townships. A house on the square, a house in a tight ward, and a house near the interstate interchange do not share a roof type. Confirm the municipality on the parcel, then read the actual wall, ridge, and grade, including whether the lot sits in a historic district that will have a say in visible materials.",
+    "roofing": "Downtown Chambersburg roofs are short, often shared or closely spaced, and broken by porches, ells, and parapets against older brick. Tear-off work has to treat those junctions and any party-line ridge as separate details. Later wards toward I-81 bring longer gables and occasional low-slope additions that should be written as their own planes. North and creek-side slopes stay wet longer; slopes that face open commercial corridors lose granules first. Staging on a tight ward lot is not the same as staging on a wider later street. Price the junctions and the access, not a single Franklin County square-foot figure for every 17201 roof.",
+    "roof_repair": "In the Chambersburg core, water typically enters where a rear ell or a porch meets older brick, or along a party-line ridge after only one house was reroofed. The field shingles may still flex. In later wards, split pipe boots, a starter course that has come loose, or a debris-filled garage valley are the more common complaints. Low streets along Falling Spring or the Conococheague can keep a deck damp after high water even when the leak looks small from the room below. Name the joint and the elevation. A historic-block flash and a later-ward boot are different jobs inside the same borough.",
+    "siding": "Street walls near Memorial Square are often brick, with later cladding on a side or rear wall and, on attached houses, a party line that has to be finished carefully. The masonry stays unless masonry is separately scoped. Vinyl fails where it was hung tight, or where a downspout stains the lower courses on a narrow lot. Later wards are more often clad all around, and the band board and wrap are the usual weak points. Creek-side splash is a grade and gutter issue as much as a wall issue. Identify each elevation and how it meets the next house, rather than pricing every Chambersburg wall as one material.",
+    "windows": "Openings in older Chambersburg wards are a mix of wood sash, later inserts, and, on attached houses, street pairs that no longer match the neighbor. Replacing only the front units changes the face of the block. Rear openings over kitchens and ells are a different size and should be counted separately. Later houses toward the interstate are mostly vinyl, and a failed insulating unit or operator is the usual complaint. Include entry doors when they are part of the work. Measure each opening; a square-block sash and a later vinyl unit do not belong on one typical price.",
+    "gutters": "Tight Chambersburg lots throw water into short troughs that turn at party lines and often discharge onto a walk, an alley, or already wet ground near Falling Spring or the Conococheague. Those corners fail first. Later streets have longer eaves and more room for an outlet, but a buried leader or a grade that falls toward the house can still send water back to the foundation. After a heavy rain, look at the splash line and where the discharge actually lands. Design the outlet for this lot, including any shared corner, before choosing a trough size.",
+    "gutter_guards": "Gutter protection in Chambersburg has to leave a cleaning path on tight ward lots and under street trees, especially near the creeks where debris load is higher. A closed cover on a shared-corner trough conceals the blockage until runoff is already on the wall. Later, longer eaves toward I-81 are easier to reach but still need outlets that can be opened. Confirm the trough is sound and correctly pitched before adding a cover. Describe the ladder path and the debris condition at this address, rather than installing the same system on a downtown attached house and a later detached eave."
+  },
+  {
+    "slug": "waynesboro-pa",
+    "name": "Waynesboro",
+    "county": "franklin",
+    "kind": "borough",
+    "zips": [
+      "17268"
+    ],
+    "neighbors": [
+      "greencastle-pa",
+      "fayetteville-pa"
+    ],
+    "hook": "Waynesboro's Antietam streets and South Mountain edge",
+    "research": {
+      "housing": {
+        "units": 4953,
+        "units_moe": 339,
+        "median_year": 1956,
+        "pct_detached": 47,
+        "pct_attached": 18,
+        "pct_pre1939": 36,
+        "detached": 2348,
+        "attached": 904,
+        "older": 1794
+      },
+      "scope": "Waynesboro, PA",
+      "permit": "The Borough of Waynesboro is the municipality for addresses inside the borough. Confirm permit requirements with the borough before changing roof structure, siding, or window and door openings. A 17268 mailing address can extend into Washington Township and other nearby land; use the parcel record, not the postal name.",
+      "storm": "East Branch Antietam Creek and related low ground cut through Waynesboro, while South Mountain rises just east of the borough. Low streets along the creek stay wet longer after heavy rain than higher blocks toward the mountain. This page does not assign flood depths. After a storm, photograph your own roof edge and overflow marks from the ground.",
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=16000US4281824",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/4/query?where=GEOID%3D%274281824%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://www.census.gov/geographies/reference-files/2020/geo/relationship-files.html",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.franklincountypa.gov/",
+        "https://www.waynesboropa.org/"
+      ]
+    },
+    "meta": {
+      "town": "Roofing, siding, windows and doors, gutters, and gutter protection in Waynesboro, PA, along the Antietam and toward South Mountain.",
+      "roofing": "Roofing in Waynesboro, PA. Scope older industrial-borough planes separately from later roofs at the mountain edge.",
+      "siding": "Siding in Waynesboro, PA. Plan wall work on close older streets and on later lots toward South Mountain.",
+      "windows": "Windows and doors in Waynesboro, PA. Count older sash and later vinyl openings as separate lines in the estimate.",
+      "gutters": "Gutters in Waynesboro, PA. Map outlets on compact creek streets and on later lots with more grade to work with.",
+      "gutter_guards": "Gutter protection in Waynesboro, PA. Plan cleaning access under street trees and on tight older lots."
+    },
+    "town": "Waynesboro sits at the eastern end of Franklin County, with South Mountain immediately east and the East Branch of Antietam Creek running through town. It grew as a manufacturing borough, and that history still shows: closer streets, older brick and frame houses, modest commercial blocks along PA 16, and a tighter lot pattern than a later suburban tract. Around the edges, especially toward the mountain and the township line, later streets add wider lots and simpler roofs. A low creek street and a higher street toward the mountain do not dry the same way after a storm.\n\nThis page is the borough, not every property that uses a 17268 mailing label, and not a Chambersburg neighborhood transplanted east. Washington Township begins quickly outside the line. Look up the parcel first, then read whether the house is an older close-in building, a later edge lot, or a property that sits lower along the Antietam corridor.",
+    "roofing": "Older Waynesboro roofs are short gables and hips, often with a porch and a rear addition, on lots that leave little room to stage. Some sit close enough that a ridge or a sidewall almost meets the next house. Later roofs toward the mountain run longer and simpler, with the usual wide eave and the occasional low-slope bump-out. North and creek-side planes stay wet; slopes that face open weather off the mountain take more wind. Tear-off scope should name those planes and the access path. A single price for every 17268 roof hides the difference between a close industrial-borough house and a later edge lot.",
+    "roof_repair": "Leaks in older Waynesboro blocks usually start at a porch or ell junction, or where flashing against brick has opened. On later houses, boots, starter courses, and garage valleys are the typical weak points. Creek-side decks can stay damp after high water or a long rain, so a small interior stain may sit over wetter wood than the same mark on a higher street toward the mountain. Identify the detail and the elevation. A close-in brick flash and a wind-lifted first course on an exposed edge lot are not interchangeable patches.",
+    "siding": "Close-in Waynesboro walls are often brick at the street with later cladding on the sides, or painted frame that has already been covered once. Vinyl on a tight side yard fails where splash from a short downspout meets poor clearance, or where the wall was hung without room to move. Later edge lots are more uniformly clad, and trim and wrap do most of the failing. Mountain-facing gables take more wind than a sheltered creek street. Name each elevation and the clearance at grade. Do not price a tight older wall as if it were a long, open side on a later lot.",
+    "windows": "Older Waynesboro openings may still be wood, later inserts, or a mixed set on one elevation. Swapping just the street units alters how the building reads on the block. Openings over a rear addition are usually a different size. On later houses the typical failure is cloudy insulating glass or a tired crank, not a historic sash. Openings on a damp creek street ask more of sills and exterior casing than openings on a higher, windier lot toward South Mountain, which tests weatherstripping and sash lock-up instead. Count windows and doors separately, and match the exposure to the unit, not to a generic borough average.",
+    "gutters": "On close Waynesboro streets, short troughs discharge onto walks, alleys, or already wet ground near the Antietam. Corners and the first downspout are the usual failure points. Later lots have more room, but a grade that falls toward the mountain drainage or back toward the foundation can still put water in the wrong place. After a storm, look at the splash stripe and standing water at the outlet. Choose the trough and the discharge for this lot, rather than copying a Chambersburg or Greencastle layout onto a 17268 house.",
+    "gutter_guards": "Waynesboro gutters under street trees, and those on lower lots along the creek, load more debris than a bare later street toward the mountain. A cover is only useful if outlets can still be reached on a tight older lot or behind a porch. Fine debris packed under a screen will overflow at a sagging corner. Check that the hanging edge is straight before adding a system. Spell out the cleaning path for this address; a close-in eave and a later open eave should not get the same sealed product by default."
+  },
+  {
+    "slug": "greencastle-pa",
+    "name": "Greencastle",
+    "county": "franklin",
+    "kind": "borough",
+    "zips": [
+      "17225"
+    ],
+    "neighbors": [
+      "chambersburg-pa",
+      "waynesboro-pa",
+      "mercersburg-pa"
+    ],
+    "hook": "Greencastle's town square and the I-81 edge of southern Franklin",
+    "research": {
+      "housing": {
+        "units": 1959,
+        "units_moe": 182,
+        "median_year": 1968,
+        "pct_detached": 60,
+        "pct_attached": 8,
+        "pct_pre1939": 28,
+        "detached": 1183,
+        "attached": 165,
+        "older": 546
+      },
+      "scope": "Greencastle, PA",
+      "permit": "The Borough of Greencastle is the municipality for houses inside the borough. Ask the borough about permits before changing roof structure, visible wall materials, or window and door openings. A Greencastle mailing address can fall in Antrim Township or elsewhere along US 11; use the parcel jurisdiction.",
+      "storm": "Greencastle sits near the Maryland line on US 11, with later growth toward the I-81 interchange. Low ground and tributaries toward the Conococheague stay wet longer after heavy rain than the higher streets around the square. This page does not assign flood depths. After a storm, photograph your own roof edge and discharge points from the ground.",
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=16000US4230896",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/4/query?where=GEOID%3D%274230896%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://www.census.gov/geographies/reference-files/2020/geo/relationship-files.html",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.franklincountypa.gov/"
+      ]
+    },
+    "meta": {
+      "town": "Roofing, siding, windows and doors, gutters, and gutter protection in Greencastle, PA, from the town square to the I-81 edge.",
+      "roofing": "Roofing in Greencastle, PA. Scope square-block roofs separately from later planes toward the I-81 interchange.",
+      "siding": "Siding in Greencastle, PA. Distinguish masonry around the square from later cladding on newer streets.",
+      "windows": "Windows and doors in Greencastle, PA. Count square-facing sash and later vinyl openings as separate estimate items.",
+      "gutters": "Gutters in Greencastle, PA. Plan outlets on compact square lots and on later streets toward the interchange.",
+      "gutter_guards": "Gutter protection in Greencastle, PA. Match debris load and cleaning access to the lot, not to a generic cover."
+    },
+    "town": "Greencastle is a southern Franklin County borough just north of the Maryland line, organized around a traditional town square on US 11. The core is older brick and frame, with short roofs, storefronts, and compact residential streets. Later growth pulls north and east toward the I-81 interchange, where lots widen and the houses look more like recent suburban stock than square-block buildings. That split is the point of this page: the square and the interchange are in the same borough and are not the same housing pattern.\n\nA 17225 mailing name covers a great deal of Antrim Township as well as the borough. This is not Chambersburg, and it is not Waynesboro. Look up the parcel first, then decide whether the house faces the square, sits on an older side street, or belongs to the later band near the interstate.",
+    "roofing": "Roofs around Greencastle's square are short and often cut up by porches, storefront walls, and rear additions against older brick. Tear-off work should treat those junctions as the job, not as extras. Later roofs toward I-81 are longer, simpler, and sometimes include a low-slope area over a garage or family room that needs its own specification. The front slope on US 11 takes a different wear pattern from a quieter rear plane. Staging next to the square is tighter than staging on a later street. Write those differences into the scope instead of giving every 17225 roof one shape.",
+    "roof_repair": "On the square, water usually enters at a porch or rear-roof flashing against brick, or at a cornice detail that was never a simple eave. Later houses show boot, starter, and valley problems. Field shingles can still be serviceable in both cases. A low lot toward a tributary can keep a deck damp longer than a house on higher ground near the square. Name the junction and the part of town. A storefront parapet flash and a later garage valley are different work orders, even though both sit inside Greencastle Borough.",
+    "siding": "Masonry and painted frame still dominate many Greencastle square elevations, with later siding on sides and rears. Vinyl on a sun-facing wall along US 11 chalks and can unlock if it was hung tight. Splash at grade on a compact lot usually traces to a short downspout. Later streets toward the interchange are more often vinyl all around, and the trim, wrap, and band board are the items that fail first. Specify each elevation. A square-block street face and a later suburban side wall should not share a single material line or a single price.",
+    "windows": "Square-facing openings in Greencastle may still be wood sash or a mixed set of later inserts. Changing just the front pair alters how the building sits on the square. Rear openings over additions are a different size. Later houses near I-81 are mostly vinyl already, and fogged glass or a failed operator is the usual issue. Include doors when the unit is part of the project. Measure each opening and note whether it faces the highway, a quiet side street, or a later tract, rather than using one borough window figure.",
+    "gutters": "Compact lots around the Greencastle square leave little room to dump a downspout without wetting a walk or a neighbor. Corners sag first, and the front run along US 11 also collects road grit. Later streets toward the interchange have longer eaves and more lawn, but a swale or a buried leader can still send water back toward the house. After a hard rain, look at where the water actually lands. Size the trough and pick the outlet for this property, not for a generic southern-Franklin eave.",
+    "gutter_guards": "A cover on a Greencastle gutter has to handle grit on the square and leaf drop on the quieter streets, and it has to be reachable on a tight lot. Later, longer eaves near I-81 are easier to work on but still overflow when a cover traps debris at the outlet. Check the pitch and the hanging edge first. Describe how this trough will be cleaned. A sealed system that cannot be opened is a poor match for a short square-block run that already turns and clogs."
+  },
+  {
+    "slug": "mercersburg-pa",
+    "name": "Mercersburg",
+    "county": "franklin",
+    "kind": "borough",
+    "zips": [
+      "17236"
+    ],
+    "neighbors": [
+      "chambersburg-pa",
+      "greencastle-pa"
+    ],
+    "hook": "Mercersburg's stone streets in the western Franklin cove",
+    "research": {
+      "housing": {
+        "units": 859,
+        "units_moe": 147,
+        "median_year": 1942,
+        "pct_detached": 59,
+        "pct_attached": 12,
+        "pct_pre1939": 49,
+        "detached": 508,
+        "attached": 105,
+        "older": 422
+      },
+      "scope": "Mercersburg, PA",
+      "permit": "The Borough of Mercersburg is the municipality for addresses inside the borough. Confirm permit and any historic-review requirements with the borough before changing roof form, visible wall materials, or window and door openings. A 17236 mailing address can extend into surrounding townships in the cove; use the parcel record.",
+      "storm": "Mercersburg sits in a western Franklin cove, with Cove and Licking Creek drainage and mountain weather off the Tuscarora and Cove ridges. Low streets toward the creeks stay wet longer than higher lots in the borough. This page does not assign flood depths. After a storm, photograph your own roof edge and outlets from the ground.",
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=16000US4248704",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/4/query?where=GEOID%3D%274248704%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://www.census.gov/geographies/reference-files/2020/geo/relationship-files.html",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.franklincountypa.gov/"
+      ]
+    },
+    "meta": {
+      "town": "Roofing, siding, windows and doors, gutters, and gutter protection in Mercersburg, PA, a western Franklin borough in the cove.",
+      "roofing": "Roofing in Mercersburg, PA. Scope older stone-and-brick planes and later roofs on this small cove borough.",
+      "siding": "Siding in Mercersburg, PA. Plan wall work around stone and brick street faces and later cladding on side elevations.",
+      "windows": "Windows and doors in Mercersburg, PA. Count older openings carefully, including any historic-street sash and entry units.",
+      "gutters": "Gutters in Mercersburg, PA. Map outlets on compact older lots and account for mountain and creek drainage.",
+      "gutter_guards": "Gutter protection in Mercersburg, PA. Plan cleaning access on tight older lots before covering the troughs."
+    },
+    "town": "Mercersburg sits in the western cove of Franklin County, a small borough with a campus (Mercersburg Academy) and a stock of stone and early brick houses that is older, on average, than the county seat. PA 16 and PA 75 meet here. The streets are compact. Many roofs and walls have already been altered once or twice, but the underlying buildings are early, and some street faces will matter to anyone reviewing visible change. Around the edge, a thinner band of later houses appears, yet the town never becomes a suburban grid.\n\nThis is not a Chambersburg ward and not an open township lot that happens to use a 17236 mailing label. Mountain weather off the Tuscarora and Cove ridges, and low ground toward Cove and Licking Creeks, change how a roof and a foundation drain from one street to the next. Confirm the borough line on the parcel, then read the actual masonry, roof, and grade.",
+    "roofing": "Mercersburg roofs on the older streets are short, steep or irregular, and often tied into stone or early brick walls, with porches and later ells that never matched the original ridge. Tear-off work has to respect those junctions and any requirement for a visible material conversation at the street. Later roofs at the edge are simpler, but they still sit in a small borough with limited staging room and mountain weather. Shaded cove slopes stay wet; exposed slopes take wind. Write the plane, the wall connection, and the access. A square-foot number imported from a larger Franklin town will miss how much of the work is at the edges of a small, early roof.",
+    "roof_repair": "Water in Mercersburg often enters where a later ell was flashed into stone or early brick, or at a standing-seam or small metal detail on an older roof that is not all asphalt. Field shingles or older metal may still be sound while a single joint has failed. On later edge houses, boots and starter courses are the ordinary problems. Low, creek-side decks stay damp longer than decks on a higher street. Name the material and the joint. A stone-wall flash and a later asphalt boot are not the same repair, and a patch has to be honest about which one is actually on the house.",
+    "siding": "Many Mercersburg street faces are stone or early brick. Those stay masonry unless the owner has a separate conversation about pointing, coating, or replacement. Later cladding appears on side and rear walls, and that is usually where vinyl or aluminum is failing: at corners, at a splash line, or where a later cover was butted into masonry without a proper back-pan or receiver. Edge houses may be clad more fully. An estimate should keep masonry and later siding on separate lines and should not treat a cove-borough wall as a long suburban elevation.",
+    "windows": "Openings on older Mercersburg houses may be wood sash in masonry walls, later inserts that sit awkwardly in a thick opening, or a mix. Street openings can be sensitive if the lot is in a reviewed area. Rear openings over ells are a different size and a different generation of frame. Later edge houses are mostly vinyl. Include doors, especially heavier entry units in older walls, when they are part of the project. Measure each opening and the depth of the wall; a masonry-opening replacement is not the same job as swapping a vinyl unit in a later frame.",
+    "gutters": "Compact Mercersburg lots, some with masonry walls that should not stay wet, make the downspout outlet as important as the trough itself. Short runs turn often. A discharge that soaks a stone foundation is a serious mistake. Lower streets toward the creeks have less margin after a heavy rain than a slightly higher lot. After a storm, look at staining on masonry and at standing water at the outlet. Size the gutters and aim the discharge for this house, including winter ice in a shaded cove street, rather than copying a layout from a larger borough.",
+    "gutter_guards": "Gutter protection in Mercersburg has to be compatible with older trough profiles, including half-rounds on some early buildings, and it has to leave a way to clean outlets on tight lots. Leaf load from mature trees is high. A cover that traps debris against a masonry wall will stain the stone or brick. Confirm the trough type and condition first; some older hangers will not carry a modern screen. Describe the cleaning path and the wall material at this address before choosing a system."
+  },
+  {
+    "slug": "fayetteville-pa",
+    "name": "Fayetteville",
+    "county": "franklin",
+    "kind": "community",
+    "zips": [
+      "17222"
+    ],
+    "neighbors": [
+      "chambersburg-pa",
+      "waynesboro-pa"
+    ],
+    "hook": "Fayetteville along US 30 toward South Mountain",
+    "research": {
+      "housing": {
+        "units": 1343,
+        "units_moe": 272,
+        "median_year": 1962,
+        "pct_detached": 91,
+        "pct_attached": 0,
+        "pct_pre1939": 13,
+        "detached": 1219,
+        "attached": 0,
+        "older": 175
+      },
+      "scope": "Fayetteville, PA",
+      "permit": "Fayetteville is a census community, not a borough. Greene Township is the municipality for most addresses in this Census place. Confirm permit requirements with the township before changing roof structure, siding, or window and door openings. A 17222 mailing address can also fall outside the Census community; use the parcel record for the township or borough that actually governs the lot.",
+      "storm": "Fayetteville stretches along US 30 east of Chambersburg, toward South Mountain. Mountain drainage and roadside ditches move water along the highway corridor after heavy rain, while some side streets sit slightly higher. This page does not assign flood depths. After a storm, photograph your own roof edge and where runoff leaves the lot.",
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=16000US4225464",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/5/query?where=GEOID%3D%274225464%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://www.census.gov/geographies/reference-files/2020/geo/relationship-files.html",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.franklincountypa.gov/"
+      ]
+    },
+    "meta": {
+      "town": "Roofing, siding, windows and doors, gutters, and gutter protection in Fayetteville, PA, along US 30 toward South Mountain.",
+      "roofing": "Roofing in Fayetteville, PA. Scope roadside and later-subdivision planes in this Greene Township community.",
+      "siding": "Siding in Fayetteville, PA. Plan wall work on mostly detached houses along the Lincoln Highway corridor.",
+      "windows": "Windows and doors in Fayetteville, PA. Count openings on roadside houses and later streets for a written estimate.",
+      "gutters": "Gutters in Fayetteville, PA. Map outlets along US 30 grade, driveway swales, and mountain drainage.",
+      "gutter_guards": "Gutter protection in Fayetteville, PA. Account for roadside trees and mountain debris before covering the troughs."
+    },
+    "town": "Fayetteville is a census-designated community along US 30 east of Chambersburg, running toward South Mountain. It is not a borough. There is no tight town square in the Greencastle or Mercersburg sense. The pattern is roadside houses, later subdivisions, and mostly detached dwellings with yards and driveways that already have to handle highway runoff and mountain drainage. Greene Township is the government that usually issues permits here. The 17222 mailing area is larger than the Census community, so a Fayetteville postal name is not, by itself, proof of the jurisdiction or of the housing figures on this page.\n\nThis is also not a Chambersburg ward. A house facing the Lincoln Highway takes grit and a different front-grade problem than a house on a quieter side street a few hundred yards off the road. Read the lot, the township, and the roof as they actually are, rather than borrowing a borough square pattern that this community does not have.",
+    "roofing": "Fayetteville roofs are mostly detached residential gables and hips, often with a garage tie-in or a later family-room roof that is lower than the main plane. There is more ridge length here than in a tight Franklin borough, and there is usually more room to stage, but the transitions still have to be written down. Highway-facing slopes take sun and grit; slopes toward the mountain can take more wind and, in winter, more drifting. Tear-off scope should name those planes and the low-slope additions. Do not import a downtown Chambersburg party-line roof plan onto a 17222 roadside house.",
+    "roof_repair": "Leaks in Fayetteville typically show at a garage or addition valley, at a boot, or at a lifted starter course on a longer eave. Field shingles may still be fine. A house closer to South Mountain can see wind-driven rain at a ridge or rake that a sheltered lot off US 30 may not. Roadside metal and sealant age in grit and sun. Identify the junction and the exposure. There is rarely a shared-ridge or parapet problem here; pretending the house is a borough row will send the work order to the wrong detail.",
+    "siding": "Because so much of Fayetteville is detached housing, siding estimates are usually about elevations, wrap, and clearance, not about a party wall. Vinyl and other lap products fail first on sun-facing highway walls and at the band board where a gutter overflows. Rear and side walls under trees stain differently. Masonry accents at a garage or entry should stay on their own line. Splash at grade often traces to a downspout aimed at a driveway that already sheds toward the house. Describe each wall and the highway or mountain exposure, rather than pricing a tight borough side yard that this community mostly does not have.",
+    "windows": "Openings in Fayetteville are largely later wood or vinyl, with a smaller share of early sash than a western-cove borough. Failures are usually fogged insulating glass, tired operators, and worn entry units, not historic masonry openings. A highway-facing picture window or a wide living-room unit is a different item from a small bedroom sash on the back wall. Count each window and door, and note the exposure. There is no reason to copy a Mercersburg masonry-opening schedule onto a roadside or subdivision house in 17222.",
+    "gutters": "Fayetteville drainage is about longer eaves, driveways, roadside ditches, and mountain runoff, not about a two-foot alley outlet. A downspout that dumps onto a paved drive can send water back to the foundation or out toward US 30 in a way the township will also care about. Buried leaders fail and are easy to miss until a splash stripe appears. After a storm, watch the swale and the driveway as well as the trough. Size the gutters and aim the discharge for this lot's grade, rather than using a compact-borough corner layout.",
+    "gutter_guards": "Tree belts along US 30 and wooded lots toward South Mountain load Fayetteville gutters with leaves and seed. A cover can help if the outlets can still be opened and if the trough is already pitched correctly on a long eave. Fine debris packed at a downspout will overflow onto a wall or a driveway. Ladder access is usually easier here than in a tight borough, but a steep back grade toward the mountain can still limit one side of the house. State how this system will be cleaned, and do not seal a long roadside eave without a plan for the outlets."
+  }
+]

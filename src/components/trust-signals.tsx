@@ -4,7 +4,7 @@ import { brand } from "@/content/brand";
 const signals = [
   { icon: ShieldCheck, title: `PA HIC #${brand.hic}`, body: "Registered home improvement contractor" },
   { icon: FileText, title: "Written estimate", body: "Scope on paper before work is scheduled" },
-  { icon: Clock, title: "9 AM–8 PM daily", body: "Seven days a week, Media, PA" },
+  { icon: Clock, title: "9 AM–8 PM daily", body: "Seven days a week, Mechanicsburg, PA" },
   { icon: House, title: "Houses only", body: "Residential exterior work" },
 ];
 

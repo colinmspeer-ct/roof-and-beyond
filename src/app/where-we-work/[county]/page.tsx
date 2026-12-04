@@ -87,7 +87,7 @@ const countyFaqs = {
     },
     {
       q: "How do I request work in York County?",
-      a: "Call (717) 804-0990 or send the address through the contact form. The office is listed as Media, PA, and hours are 9 AM to 8 PM, seven days a week.",
+      a: "Call (717) 804-0990 or send the address through the contact form. The office is listed as Mechanicsburg, PA, and hours are 9 AM to 8 PM, seven days a week.",
     },
   ],
   dauphin: [
@@ -103,11 +103,41 @@ const countyFaqs = {
   cumberland: [
     {
       q: "Does the Shippensburg page cover both counties?",
-      a: "The Shippensburg Borough page covers the Cumberland County portion. Shippensburg Township has its own page and housing figures.",
+      a: "The existing Shippensburg Borough page is listed under Cumberland County and describes the borough, which also crosses into Franklin County. Shippensburg Township (Cumberland) has its own page and housing figures. Franklin County's hub links that same borough page rather than duplicating it.",
     },
     {
       q: "Where do I check which Cumberland County municipality serves my house?",
       a: "Look up the parcel with Cumberland County and confirm the borough or township before asking about permits. Postal names such as Mechanicsburg may apply to properties beyond the borough.",
+    },
+  ],
+  adams: [
+    {
+      q: "Is Hanover one of the Adams County town pages?",
+      a: "No. Hanover is in York County and is listed on that county page. McSherrystown, New Oxford, Littlestown, and Abbottstown are the Adams County communities on the Hanover side of the line.",
+    },
+    {
+      q: "Does every Adams County municipality have a page?",
+      a: "No. This hub covers the principal towns named below: Gettysburg, McSherrystown, New Oxford, Littlestown, Abbottstown, and Bendersville. A mailing address in another Adams municipality is still in the service area; use the contact form with the parcel address.",
+    },
+  ],
+  franklin: [
+    {
+      q: "Where is the Shippensburg page?",
+      a: "Shippensburg Borough crosses the Cumberland–Franklin line. The existing community page is listed under Cumberland County at /where-we-work/cumberland-county-pennsylvania/shippensburg-pa/. This Franklin hub does not duplicate that page. Confirm the county and municipality on the parcel before asking about permits.",
+    },
+    {
+      q: "Is Fayetteville a borough?",
+      a: "No. Fayetteville is a census community in Greene Township. The township is the municipality for permit questions. The Fayetteville page uses the Census community boundary for its housing figures.",
+    },
+  ],
+  lebanon: [
+    {
+      q: "Is Cleona the same as the city of Lebanon?",
+      a: "No. Cleona is its own borough. It shares the 17042 mailing ZIP with the city, so the postal label is not the municipality. Use the parcel record to choose the city page or the Cleona page, and to ask the correct office about permits.",
+    },
+    {
+      q: "Is Annville or Schaefferstown a borough?",
+      a: "Annville is a census community in Annville Township, and Schaefferstown is a village in Heidelberg Township. Neither is a borough. Permit questions go to the township named on each of those pages.",
     },
   ],
 } as const;

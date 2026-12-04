@@ -1,0 +1,372 @@
+[
+  {
+    "slug": "lebanon-pa",
+    "name": "Lebanon",
+    "county": "lebanon",
+    "kind": "city",
+    "zips": [
+      "17042",
+      "17046"
+    ],
+    "neighbors": [
+      "cleona-pa",
+      "annville-pa",
+      "myerstown-pa",
+      "jonestown-pa"
+    ],
+    "hook": "Lebanon city's rows, wards, and the Quittapahilla",
+    "research": {
+      "housing": {
+        "units": 11685,
+        "units_moe": 523,
+        "median_year": 1947,
+        "pct_detached": 32,
+        "pct_attached": 34,
+        "pct_pre1939": 40,
+        "detached": 3740,
+        "attached": 3933,
+        "older": 4667
+      },
+      "scope": "Lebanon, PA",
+      "permit": "The City of Lebanon is the municipality for addresses inside the city line. Contact the city's building office before changing roof structure, exterior walls, or window and door openings, and ask whether any local historic review applies to the property. The 17042 mailing ZIP is also used in nearby boroughs such as Cleona; use the parcel record, not the postal name, to confirm the city versus a neighboring municipality.",
+      "storm": "The Quittapahilla Creek and remnants of the Union Canal corridor run through Lebanon. Low streets along that drainage stay wet longer after heavy rain than higher blocks in later wards. This page does not assign flood depths. After a storm, photograph your own roof edge, party-wall flashing, and any new indoor stain from the ground.",
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=16000US4242168",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/4/query?where=GEOID%3D%274242168%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://www.census.gov/geographies/reference-files/2020/geo/relationship-files.html",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.lebanoncountypa.gov/",
+        "https://www.lebanonpa.org/"
+      ]
+    },
+    "meta": {
+      "town": "Roofing, siding, windows and doors, gutters, and gutter protection in the city of Lebanon, PA, from downtown rows to later wards.",
+      "roofing": "Roofing in Lebanon, PA. Scope shared row ridges, rear ells, and later ward planes as separate written items.",
+      "siding": "Siding in Lebanon, PA. Plan wall work on brick rows, party lines, and later cladding in the outer wards.",
+      "windows": "Windows and doors in Lebanon, PA. Count mismatched sash on rows and later vinyl openings one by one.",
+      "gutters": "Gutters in Lebanon, PA. Map shared corners, alley outlets, and runoff toward the Quittapahilla corridor.",
+      "gutter_guards": "Gutter protection in Lebanon, PA. Leave cleaning access on tight row lots before covering shared or short troughs."
+    },
+    "town": "Lebanon is a small city, not a borough, with a street grid of brick rows, twins, and close detached houses around Eighth and Cumberland and the older wards, then later housing farther out toward US 422 and PA 72. Attached houses are a large part of the stock. Many roofs share a ridge or a party wall. The Quittapahilla Creek and the old canal corridor cut a lower, wetter line through town that a higher block does not share. Downtown and the inner wards are a different exterior problem from a later street near the city line.\n\nThis page is the city. The 17042 ZIP is also used in Cleona and in other nearby places, and 17046 covers other city and adjacent addresses, so a mailing label is not the municipality. It is not Palmyra, not Annville, and not a township lot that happens to say Lebanon. Confirm the city line on the parcel, then read the party wall, the rear ell, and the grade.",
+    "roofing": "A Lebanon city roof is often a short row or twin plane that does not stop at the lot line. Rear ells and porch roofs cut small valleys into older rafters. Tear-off on one house has to meet the neighbor so the party line is not left open. Alley access is frequently the only practical staging route. Later wards have more detached gables and the occasional low-slope addition, and those should be written as their own planes. Creek-side and north slopes stay wet; sun-facing slopes along wider streets wear first. Price the shared ridge and the ell, not a detached-suburban square.",
+    "roof_repair": "Leaks in the inner wards usually start at a party-line ridge after only one house was reroofed, or at the valley where a rear ell meets the main slope. The ceiling stain follows that seam while field shingles still flex. Rotted decking at that intersection is the point where a patch is no longer enough. Later wards show boot and starter-course problems. Low streets along the Quittapahilla can keep a deck damp after heavy rain. Name the joint and whether the work stops at a party line. A shared-ridge seam and a later-ward boot are different jobs on the same city map.",
+    "siding": "Many Lebanon street faces are brick. The brick stays. Later cladding on sides and rears, and on some later-ward houses, is where vinyl or aluminum is usually failing: at a party-line receiver, at a splash stripe from a close downspout, or where panels were hung too tight. Attached houses require a clear note about who owns the wall and how the joint will be finished. Later detached streets are a more ordinary elevation-by-elevation job. Keep masonry, later siding, and party-line work on separate lines, and do not price a city row as if it were a township ranch.",
+    "windows": "Openings on a Lebanon row or twin often no longer match the neighboring house, or even the other openings on the same facade. Swapping just the street units changes how the row reads from the sidewalk. Kitchen-addition openings are smaller and usually later. In the outer wards, cloudy vinyl units and tired operators are the usual issue. Include entry doors, especially on older masonry openings. Sills on a tight, shaded street stay wet longer than sills on a more open later street. Count each unit. A city sash in a brick opening is not the same item as a vinyl replacement in Palmyra or Cleona.",
+    "gutters": "Inner-ward Lebanon gutters are short, turn at party lines, and often share a downspout or discharge into an alley already carrying other houses' water. Those corners sag first, and a dispute about a shared outlet is common. Toward the Quittapahilla, the grade may already be wet, so the discharge point matters even more. Later wards have more room, though an underground leader can still collapse. After runoff, inspect the party-line corner and the splash on the lower brick. Design the outlet for this lot, including any shared run, before choosing a trough size.",
+    "gutter_guards": "Covering a Lebanon city gutter only helps if every outlet, including a shared corner and a rear alley run, can still be cleaned. A sealed cover on a party-line trough hides the clog until water is behind the brick. Tree-lined wards and the creek corridor load more debris than a bare later street. Confirm the trough is sound and that the neighbor's section has been considered where the ridge or gutter is shared. Describe the access from the alley or the narrow side yard at this address, rather than installing a one-piece cover that no one can open."
+  },
+  {
+    "slug": "palmyra-pa",
+    "name": "Palmyra",
+    "county": "lebanon",
+    "kind": "borough",
+    "zips": [
+      "17078"
+    ],
+    "neighbors": [
+      "annville-pa",
+      "cleona-pa"
+    ],
+    "hook": "Palmyra's Main Street and the western edge toward Hershey",
+    "research": {
+      "housing": {
+        "units": 3086,
+        "units_moe": 278,
+        "median_year": 1957,
+        "pct_detached": 49,
+        "pct_attached": 19,
+        "pct_pre1939": 27,
+        "detached": 1508,
+        "attached": 591,
+        "older": 828
+      },
+      "scope": "Palmyra, PA",
+      "permit": "Palmyra Borough is the municipality for houses inside the borough. Confirm permit requirements with the borough before changing roof structure, siding, or window and door openings. A 17078 mailing address can extend into North Londonderry or South Londonderry Township, and the community sits near the Dauphin County line; use the parcel record for the correct office.",
+      "storm": "Palmyra sits on US 422 at the western end of Lebanon County, toward Hershey. Some streets drain toward tributaries of the Spring Creek and Quittapahilla system and stay wet longer after heavy rain than higher blocks off Main Street. This page does not assign flood depths. After a storm, photograph your own roof edge and outlets from the ground.",
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=16000US4257720",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/4/query?where=GEOID%3D%274257720%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://www.census.gov/geographies/reference-files/2020/geo/relationship-files.html",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.lebanoncountypa.gov/"
+      ]
+    },
+    "meta": {
+      "town": "Roofing, siding, windows and doors, gutters, and gutter protection in Palmyra, PA, on the western edge of Lebanon County.",
+      "roofing": "Roofing in Palmyra, PA. Scope older Main Street planes separately from later roofs toward the Hershey side.",
+      "siding": "Siding in Palmyra, PA. Plan wall work on compact borough streets and on later subdivision elevations.",
+      "windows": "Windows and doors in Palmyra, PA. Count Main Street sash and later vinyl openings as separate estimate lines.",
+      "gutters": "Gutters in Palmyra, PA. Map outlets on compact borough lots and on later streets with longer eaves.",
+      "gutter_guards": "Gutter protection in Palmyra, PA. Match cleaning access and tree load to the lot before covering the troughs."
+    },
+    "town": "Palmyra is a western Lebanon County borough on US 422, close enough to Hershey that people sometimes talk about it as if it were a Dauphin County suburb. It is not. The borough has its own Main Street core of older brick and frame houses, modest commercial buildings, and compact lots, then later subdivisions that spread toward the township line and the county line. Those later streets are part of Palmyra only when they are actually inside the borough.\n\nThe 17078 mailing area covers adjoining townships as well. A Palmyra postal name can sit in North Londonderry or South Londonderry Township, which is a different permit office and a different housing context. This page is the borough. It is not Hershey, not Annville, and not the city of Lebanon. Confirm the parcel, then read whether the house is a Main Street building or a later house set back from 422.",
+    "roofing": "Main Street Palmyra roofs are short, often with a porch and a rear addition against older brick or frame, on lots that do not leave much staging room. Later subdivision roofs are longer, simpler, and more likely to include a garage valley or a low-slope bump-out. Tear-off scope should treat those as different shapes. The highway-facing slope takes a different wear pattern from a quieter rear plane. Write the junctions and the access. A price imported from a Hershey or Derry Township job, or from a Lebanon city row, will miss the actual plane on a 17078 borough house.",
+    "roof_repair": "On older Palmyra streets, water usually enters at a porch or ell flashing, or at a step in older brick. Later houses show boot, starter, and garage-valley problems. Field shingles may still be flexible. A lower lot near a tributary can hold moisture in the deck longer than a house on higher ground off Main Street. Name the junction and the part of the borough. A Main Street brick flash and a later subdivision valley are not the same patch. Look at the fascia from the ground if the stain is at the Palmyra eave.",
+    "siding": "Older Palmyra street faces may be brick or painted frame, with later cladding on sides and rears. Later subdivision houses are more often vinyl all around, and trim, wrap, and the band board are the usual failures. Splash at grade on a compact Main Street lot is usually a short downspout problem. On a later lot, splash often traces to a downspout aimed at a driveway. Specify each elevation and whether a party line or a tight side yard is involved. Do not price a borough wall as if it were a wide Hershey-area tract house, or as if it were a city row in Lebanon.",
+    "windows": "Main Street openings in Palmyra may still be wood sash or a mixed set of inserts. Replacing only the front pair changes the face of the block. Rear openings over additions are a different size. Later subdivision houses are mostly vinyl, and fogged glass or a worn operator is the typical complaint. If the entry unit is in the same project, list it separately. Number the openings and record which way each one faces. A highway-facing sash and a later vinyl bedroom window should not share a single typical price.",
+    "gutters": "Compact Palmyra lots along Main Street leave little room to discharge a downspout without wetting a walk or a neighbor. Corners fail first. Later streets have longer eaves and more lawn, but a driveway swale can still send water back to the foundation. After a storm, look at the splash line and the landing point. Size the trough and pick the outlet for this lot, rather than using a city-row shared-corner layout or a wide township ditch plan that this borough lot may not have.",
+    "gutter_guards": "Tree-lined Palmyra streets load gutters seasonally, and a cover can help only if the outlets remain reachable on a compact Main Street lot or behind a later house. Fine debris packed at a downspout will overflow onto the wall. Confirm the trough is straight and pitched before adding a system. Explain how this eave will be cleaned. A permanently closed cover is a poor fit for a short borough run that already turns at the corners. Note which Palmyra elevations sit under large trees."
+  },
+  {
+    "slug": "annville-pa",
+    "name": "Annville",
+    "county": "lebanon",
+    "kind": "community",
+    "zips": [
+      "17003"
+    ],
+    "neighbors": [
+      "palmyra-pa",
+      "cleona-pa",
+      "lebanon-pa"
+    ],
+    "hook": "Annville's campus streets and the Quittapahilla",
+    "research": {
+      "housing": {
+        "units": 1696,
+        "units_moe": 128,
+        "median_year": 1959,
+        "pct_detached": 43,
+        "pct_attached": 22,
+        "pct_pre1939": 26,
+        "detached": 730,
+        "attached": 379,
+        "older": 441
+      },
+      "scope": "Annville, PA",
+      "permit": "Annville is a census community inside Annville Township. The township, not a borough office, is the municipality to ask about permits before changing roof structure, siding, or window and door openings. A 17003 mailing address can also fall outside the Census community; use the parcel record to confirm the township jurisdiction.",
+      "storm": "The Quittapahilla Creek runs through Annville, and low streets along that corridor stay wet longer after heavy rain than higher blocks toward the campus and US 422. This page does not assign flood depths. After a storm, photograph your own roof edge, siding splash line, and any new indoor stain from the ground.",
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=16000US4202608",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/5/query?where=GEOID%3D%274202608%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://www.census.gov/geographies/reference-files/2020/geo/relationship-files.html",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.lebanoncountypa.gov/"
+      ]
+    },
+    "meta": {
+      "town": "Roofing, siding, windows and doors, gutters, and gutter protection in Annville, PA, along the campus streets and the Quittapahilla.",
+      "roofing": "Roofing in Annville, PA. Scope older campus-area planes and later roofs in this Annville Township community.",
+      "siding": "Siding in Annville, PA. Plan wall work on close older streets and on later lots away from the creek.",
+      "windows": "Windows and doors in Annville, PA. Count older sash and later vinyl openings, including entry units, one by one.",
+      "gutters": "Gutters in Annville, PA. Map outlets on compact lots and on streets that drain toward the Quittapahilla.",
+      "gutter_guards": "Gutter protection in Annville, PA. Plan cleaning access and creek-side debris load before covering the troughs."
+    },
+    "town": "Annville is a census community in Annville Township, organized along US 422 and around Lebanon Valley College. It is not a borough, and it is not a neighborhood of the city of Lebanon, even though the two sit close together on the same highway. The older streets mix frame and brick houses, some twins, and campus-adjacent buildings on compact lots. The Quittapahilla runs through town, so a low creek street and a higher street toward the campus do not drain the same way. Later houses appear off the core, but the place keeps a small-town and campus grain rather than a large subdivision pattern.\n\nA 17003 mailing label can fall outside the Census community used for the housing figures on this page. Permit questions go to the township. Confirm the parcel, then read the actual house: creek lot or higher lot, older street or later infill, attached or detached.",
+    "roofing": "Older Annville roofs are short gables, often with a porch and a rear addition, and some share a wall or sit very close to the next house. Tear-off work has to include those junctions and the tight staging around campus-area streets. Later roofs are simpler and longer, sometimes with a low-slope area that should be specified separately. North and creek-side slopes stay wet longer than slopes on higher ground toward 422. Write the planes and the access. A scope copied from the city of Lebanon's row grid, or from Palmyra's later subdivisions, will not match this township community.",
+    "roof_repair": "Leaks on older Annville streets typically start at a porch or ell flashing, or at a close sidewall. Later houses show boot and valley problems. Field shingles may still be sound. Decks along the Quittapahilla can remain damp after high water or a long rain, so a small stain may sit over wetter sheathing than the same mark on a higher street. Name the junction and the elevation. A campus-street brick flash and a later valley are different work orders inside the same community.",
+    "siding": "Close Annville streets often show brick or painted frame at the front, with later cladding on sides and rears, and some attached or nearly attached walls that need a clear finish at the joint. Vinyl fails at splash lines and at tight corners. Later lots are more uniformly clad, and wrap and band boards fail first. Creek-side walls stay wet longer at the base. Identify each elevation and the clearance at grade. Do not price a compact campus-area wall as if it were a wide, dry township side in another part of the county.",
+    "windows": "Openings in older Annville houses may be wood sash, later inserts, or a mix, including on twins that no longer match. Changing just the street units alters the face of the block. Openings over a rear addition are usually another size. On later houses the typical complaint is cloudy insulating glass or a worn operator, not a historic sash. Creek-side sills need to be dry before a new unit goes in. Include doors when they are part of the work. Count each opening rather than using a city-row or a Palmyra-subdivision window figure.",
+    "gutters": "Compact Annville lots, especially toward the Quittapahilla, leave limited good places to discharge a downspout. Corners sag first, and a poorly aimed outlet can soak a foundation or send water toward the creek street. Higher lots toward the campus or 422 have a little more room, though an underground leader can still collapse. After runoff, look at the splash stripe and any standing water at the outlet. Size the trough and choose the discharge for this property, not for a city alley or a wide later tract.",
+    "gutter_guards": "Tree cover and the creek corridor load Annville gutters with debris. A cover helps only if outlets can still be reached on a tight campus-area lot or behind a porch. Fine material packed under a screen will overflow onto a wall that may already be close to the next house. Check the trough condition first. Describe the cleaning path for this 17003 address. A permanently closed system is a poor match for a short, turning eave near the Quittapahilla."
+  },
+  {
+    "slug": "myerstown-pa",
+    "name": "Myerstown",
+    "county": "lebanon",
+    "kind": "borough",
+    "zips": [
+      "17067"
+    ],
+    "neighbors": [
+      "lebanon-pa",
+      "schaefferstown-pa",
+      "jonestown-pa"
+    ],
+    "hook": "Myerstown's older eastern-Lebanon borough streets",
+    "research": {
+      "housing": {
+        "units": 1405,
+        "units_moe": 147,
+        "median_year": 1942,
+        "pct_detached": 45,
+        "pct_attached": 31,
+        "pct_pre1939": 47,
+        "detached": 631,
+        "attached": 430,
+        "older": 662
+      },
+      "scope": "Myerstown, PA",
+      "permit": "Myerstown Borough is the municipality for houses inside the borough. Confirm permit requirements with the borough before changing roof structure, siding, or window and door openings. A 17067 mailing address can extend into Jackson Township and other nearby land; use the parcel record, not the postal name.",
+      "storm": "Myerstown sits in eastern Lebanon County along US 422, with drainage toward the Tulpehocken system. Low streets stay wet longer after heavy rain than slightly higher blocks in the borough. This page does not assign flood depths. After a storm, photograph your own roof edge and discharge points from the ground.",
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=16000US4252488",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/4/query?where=GEOID%3D%274252488%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://www.census.gov/geographies/reference-files/2020/geo/relationship-files.html",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.lebanoncountypa.gov/"
+      ]
+    },
+    "meta": {
+      "town": "Roofing, siding, windows and doors, gutters, and gutter protection in Myerstown, PA, an older borough in eastern Lebanon County.",
+      "roofing": "Roofing in Myerstown, PA. Scope short older planes, rear ells, and any later roofs at the borough edge.",
+      "siding": "Siding in Myerstown, PA. Plan wall work on brick and frame cores and on later cladding at the sides and rear.",
+      "windows": "Windows and doors in Myerstown, PA. Count older sash and later inserts, including entry units, for a written estimate.",
+      "gutters": "Gutters in Myerstown, PA. Map outlets on compact older lots and on streets that drain toward the Tulpehocken.",
+      "gutter_guards": "Gutter protection in Myerstown, PA. Plan cleaning access on tight older lots before covering the troughs."
+    },
+    "town": "Myerstown is an older borough in eastern Lebanon County on US 422, surrounded by agricultural land and by townships that use the same mailing name. The core is brick and frame, with short roofs, modest commercial buildings, and a housing stock that, on average, is earlier than many of the later streets in Palmyra or in the outer wards of the city. Lots are compact. A thinner band of later houses appears at the edge, but this is still a small borough, not a new tract community.\n\nA 17067 postal label can sit in Jackson Township or beyond. This record is the borough only. It is not the city of Lebanon, and it is not Schaefferstown, which is a village in Heidelberg Township, not a borough. Look up the parcel first, then decide whether the house is a core building or an edge lot.",
+    "roofing": "Myerstown roofs in the core are short, often steep or irregular, and broken by porches and rear ells against older brick or frame. Tear-off work is mostly about those junctions and about staging on a tight lot, not about a long shingle field. Later edge roofs are simpler and may include a garage tie-in that should be specified. Shaded slopes stay wet; highway-facing slopes take more sun. Write the transitions and the access. A square-foot figure borrowed from a later western-county subdivision, or from a city row, will not describe this borough plane.",
+    "roof_repair": "Water in Myerstown usually shows at an ell or porch flashing, at step flashing against brick, or at a boot on a small roof. Because many planes are short, a failed detail can soak much of the interior under that roof. Shingles out in the field may still bend. Low streets toward the Tulpehocken drainage can keep decks damp longer. Name the joint. A core brick flash and a later edge-lot valley are different patches inside the same borough. Ask for a dated invoice if past work on that Myerstown slope is in question.",
+    "siding": "Core Myerstown street faces are often brick or painted frame, with a later cover on a side or rear wall. Vinyl fails at splash lines, tight corners, and sun-facing highway elevations. There is less party-wall work than in the city, but lots are still close enough that a corner board may nearly meet a neighbor. Edge houses may be clad more fully, with wrap and band boards as the weak points. Keep masonry and later cladding on separate lines, and do not price a small eastern-borough wall as a long suburban elevation.",
+    "windows": "Openings on older Myerstown houses may be wood sash, later inserts in the same openings, or a mix on one facade. Replacing only the street pair changes a short block. Rear openings over ells are a different size. Later edge houses are mostly vinyl. Include entry doors, especially heavier units in older walls. Measure each opening. A masonry-opening replacement in the core is not the same job as swapping a vinyl unit on an edge lot, and neither should be priced from a Palmyra subdivision schedule.",
+    "gutters": "Compact Myerstown lots leave limited discharge options. Short troughs turn often, and a downspout that soaks a walk or a masonry foundation is the usual problem. Lower streets toward the Tulpehocken system have less margin after a heavy rain. After a storm, look at staining and at where the water lands. Size the gutters and aim the outlet for this property, rather than using a city shared-alley layout or a wide later-tract swale that this lot does not have. Photograph the outlet after the next hard rain at this Myerstown address.",
+    "gutter_guards": "Mature trees in Myerstown load short gutters with leaves and seed. A cover is useful only if the outlets can still be cleaned on a tight core lot. Debris packed under a screen will overflow at a sagging corner and stain brick or siding. Confirm the trough profile and pitch first; some older hangers will not carry a modern cover well. Describe the cleaning path for this 17067 house, and do not seal a short, turning eave without a way to reach the downspout."
+  },
+  {
+    "slug": "cleona-pa",
+    "name": "Cleona",
+    "county": "lebanon",
+    "kind": "borough",
+    "zips": [
+      "17042"
+    ],
+    "neighbors": [
+      "annville-pa",
+      "palmyra-pa",
+      "lebanon-pa"
+    ],
+    "hook": "Cleona's compact borough between Lebanon and Annville",
+    "research": {
+      "housing": {
+        "units": 882,
+        "units_moe": 111,
+        "median_year": 1957,
+        "pct_detached": 63,
+        "pct_attached": 28,
+        "pct_pre1939": 25,
+        "detached": 557,
+        "attached": 245,
+        "older": 217
+      },
+      "scope": "Cleona, PA",
+      "permit": "Cleona Borough is the municipality for houses inside the borough. Ask the borough about permits before changing roof structure, siding, or window and door openings. Cleona shares the 17042 mailing ZIP with the city of Lebanon, so a postal label is not proof of the municipality; use the parcel record before contacting a building office.",
+      "storm": "Cleona is a small borough on US 422 between the city of Lebanon and Annville. It does not have the city's long creek corridor, but compact lots and short side yards still hold splash and runoff after heavy rain. After a storm, photograph your own roof edge and outlets from the ground. This page does not assign flood depths.",
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=16000US4214160",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/4/query?where=GEOID%3D%274214160%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://www.census.gov/geographies/reference-files/2020/geo/relationship-files.html",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.lebanoncountypa.gov/"
+      ]
+    },
+    "meta": {
+      "town": "Roofing, siding, windows and doors, gutters, and gutter protection in Cleona, PA, a small borough that shares ZIP 17042 with the city.",
+      "roofing": "Roofing in Cleona, PA. Scope short borough planes and tight lots, and do not treat the house as a Lebanon city row.",
+      "siding": "Siding in Cleona, PA. Plan wall work on compact lots where a downspout and a close neighbor both matter.",
+      "windows": "Windows and doors in Cleona, PA. Count openings on this small 422 borough as their own estimate items.",
+      "gutters": "Gutters in Cleona, PA. Map outlets on short eaves and tight side yards between Lebanon and Annville.",
+      "gutter_guards": "Gutter protection in Cleona, PA. Plan cleaning access on narrow lots before covering the troughs."
+    },
+    "town": "Cleona is a small borough on US 422, physically between the city of Lebanon and Annville, and easy to miss as its own place because it shares the 17042 mailing ZIP with the city. That shared ZIP is the first fact to get right: a Cleona house is not in the city, and a city house is not in Cleona, even when the mail looks the same. The borough itself is compact: short streets, modest lots, a mix of detached houses and some attached or closely placed buildings, and no city-scale row grid.\n\nThis page is the borough. It is not Annville Township and not a later Palmyra subdivision. Confirm the municipality on the parcel first, then look at the actual lot width, the roof, and whether the house faces 422 or a quieter interior street.",
+    "roofing": "Cleona roofs are short residential planes on tight lots, sometimes with a porch or a small rear addition, and occasionally close enough to a neighbor that staging and a sidewall detail have to be planned. They are not typically the long shared ridges of a Lebanon city row, and they are not the later, wider subdivision roofs west toward Palmyra. Tear-off scope should name the junctions, the access, and the highway or side-street exposure. A square-foot price copied from the city, or from a township lot that happens to use 17042, will miss the actual borough house.",
+    "roof_repair": "Leaks in Cleona usually start at a porch or addition flashing, a boot, or a lifted starter course on a short eave. Because the roofs are small, a failed detail can wet a large share of the rooms underneath. Field shingles may still be sound. A house facing 422 sees more sun and grit on the front slope than a house on an interior street. Name the junction and the exposure. This is not a city party-line ridge problem in most cases, and treating it as one will send the work to the wrong seam.",
+    "siding": "Cleona walls are a mix of masonry accents, painted frame, and later vinyl or aluminum on compact elevations. Failures show at splash stripes from short downspouts, at tight corners, and on sun-facing highway walls. Some lots are close enough that a corner board nearly meets the next house, but this is still not a city row party wall as a rule. Specify each elevation and the clearance at grade. Do not price a Cleona side wall as a Lebanon row, and do not price it as a deep township side either.",
+    "windows": "Openings in Cleona are a house-by-house mix of later vinyl and some older sash, on facades that are shorter than a city block and tighter than a later Palmyra tract. Replacing only the street pair still changes how a small borough house sits on the street. Sashes over a kitchen or rear addition often have a different width. If a door is in the project, list it on its own line. Record each opening and whether it looks toward 422. There is no reason to reuse a city-row opening schedule, especially when the mailing ZIP already tempts people to confuse the two places.",
+    "gutters": "Short Cleona eaves turn quickly, and a downspout often has to discharge in a narrow side yard. That outlet, not a long run of trough, is the usual problem. A house on 422 also collects grit in the front gutter. After a storm, look at the splash line and at whether water is crossing toward a neighbor. Size the gutters and pick the discharge for this lot. A city shared-alley layout and a wide later-tract swale are both the wrong starting point for most Cleona properties.",
+    "gutter_guards": "Gutter protection in Cleona has to leave a way to reach outlets on a narrow lot, including a rear run behind a porch or fence. A sealed cover on a short, turning trough hides the clog until water is on the wall. Confirm the hanging edge is straight before adding a system. Describe the ladder path for this address. A one-piece cover that cannot be opened is a poor fit for a compact 422-borough eave, and it should not be chosen just because a nearby city house received one."
+  },
+  {
+    "slug": "jonestown-pa",
+    "name": "Jonestown",
+    "county": "lebanon",
+    "kind": "borough",
+    "zips": [
+      "17038"
+    ],
+    "neighbors": [
+      "lebanon-pa",
+      "myerstown-pa"
+    ],
+    "hook": "Jonestown's older core and the I-81 edge of northern Lebanon",
+    "research": {
+      "housing": {
+        "units": 715,
+        "units_moe": 103,
+        "median_year": 1993,
+        "pct_detached": 72,
+        "pct_attached": 19,
+        "pct_pre1939": 22,
+        "detached": 516,
+        "attached": 135,
+        "older": 157
+      },
+      "scope": "Jonestown, PA",
+      "permit": "Jonestown Borough is the municipality for houses inside the borough. Confirm permit requirements with the borough before changing roof structure, siding, or window and door openings. A 17038 mailing address can extend into Swatara Township or other nearby land in northern Lebanon County; use the parcel record, not the postal name.",
+      "storm": "Jonestown sits near Swatara Creek and the I-81 / US 22 corridor. Low streets toward the creek stay wet longer after heavy rain than later streets toward the interchange. This page does not assign flood depths. After a storm, photograph your own roof edge and discharge points from the ground.",
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=16000US4238400",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/4/query?where=GEOID%3D%274238400%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://www.census.gov/geographies/reference-files/2020/geo/relationship-files.html",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.lebanoncountypa.gov/"
+      ]
+    },
+    "meta": {
+      "town": "Roofing, siding, windows and doors, gutters, and gutter protection in Jonestown, PA, from the older core to streets near I-81.",
+      "roofing": "Roofing in Jonestown, PA. Scope the older core planes separately from later roofs toward the interstate interchange.",
+      "siding": "Siding in Jonestown, PA. Plan wall work on compact older streets and on later lots near I-81.",
+      "windows": "Windows and doors in Jonestown, PA. Count older sash and later vinyl openings as separate estimate items.",
+      "gutters": "Gutters in Jonestown, PA. Map outlets on older lots and on later streets, including drainage toward Swatara Creek.",
+      "gutter_guards": "Gutter protection in Jonestown, PA. Match debris load and cleaning access to the older core or the later streets."
+    },
+    "town": "Jonestown is a northern Lebanon County borough near Swatara Creek, PA 72, and the I-81 / US 22 interchange. The older core is a small, walkable town with compact lots and earlier houses. Around and toward the interchange, later streets add a much newer layer of housing. That split is unusually sharp here: the borough contains both an early town center and a later edge, and the two should not be described as one roof type. Low ground toward the creek is a third condition, different from both the older streets and the interchange lots.\n\nA 17038 mailing name can fall in Swatara Township or elsewhere outside the borough. This page covers the borough only. It is not the city of Lebanon and not a highway exit with no town attached. Confirm the parcel, then read whether the house is in the older core, on a later street, or on lower ground toward the Swatara.",
+    "roofing": "Older Jonestown roofs are short and often cut up by porches and rear additions, with tight staging. Roofs toward the interchange run longer and simpler, and they more often include a garage valley or a low-slope area that needs its own specification. Tear-off scope should keep those shapes separate. Creek-side planes stay wet; more open later lots can take wind off the highway corridor. Write the plane and the access. A single 17038 square-foot figure will hide the difference between a core house and a later interchange-side roof.",
+    "roof_repair": "In the Jonestown core, water typically enters at a porch or ell flashing or at step flashing on an older wall. On later streets, boots, starter courses, and garage valleys are the usual problems. Field shingles may still be serviceable. Low lots toward Swatara Creek can keep a deck damp after heavy rain or high water. Name the junction and the part of the borough. A core flashing detail and a later valley are different work orders, and mixing them up is easy in a town that contains both ages of housing.",
+    "siding": "Core Jonestown walls may be painted frame, brick, or a later cover on a compact elevation. Later interchange-side houses are more often vinyl all around, with wrap and band boards as the weak points. Splash at grade means different things in those two settings: a short downspout on a tight older lot, or a downspout aimed at a wide driveway on a later lot. Specify each elevation and the exposure. Do not price a core wall as a later tract elevation, and do not price a later lot as a tiny town-center side yard.",
+    "windows": "Openings in the Jonestown core may still be wood sash or a mixed set of inserts. On later streets the typical failure is cloudy insulating glass or a worn operator. Swapping just the street units on an older house changes a short block. Windows over a back addition often use a different width. When an entry unit is part of the work, give it a separate line. Note every opening and whether the house sits in the core or on a later street. The two halves of the borough should not share a typical window price.",
+    "gutters": "Older Jonestown lots leave little space to empty a downspout without wetting a walk or a neighbor, and low lots toward the Swatara have even less margin after a heavy rain. Later streets have longer eaves and more lawn, though a swale or an underground leader can still send water back to the house. After a storm, look at the outlet and the grade. Size the trough and pick the discharge for this property, rather than using one borough layout for both the core and the interchange-side streets.",
+    "gutter_guards": "Tree cover in the Jonestown core loads short gutters; later streets may be barer but still collect seed and shingle grit in long troughs. A cover helps only if the outlets can be reached and opened. Tight core lots limit the ladder path; later lots are easier to work on but can have steep back grades. Check the trough first. Describe the cleaning plan for this address, and do not put the same sealed system on a short core eave and a long later eave by default."
+  },
+  {
+    "slug": "schaefferstown-pa",
+    "name": "Schaefferstown",
+    "county": "lebanon",
+    "kind": "community",
+    "zips": [
+      "17088"
+    ],
+    "neighbors": [
+      "myerstown-pa"
+    ],
+    "hook": "Schaefferstown, a Heidelberg Township village off the 422 corridor",
+    "research": {
+      "housing": {
+        "units": 438,
+        "units_moe": 164,
+        "median_year": 1950,
+        "pct_detached": 84,
+        "pct_attached": 2,
+        "pct_pre1939": 40,
+        "detached": 367,
+        "attached": 8,
+        "older": 177
+      },
+      "scope": "Schaefferstown, PA",
+      "permit": "Schaefferstown is a census community and historic village in Heidelberg Township, not a borough. The township is the municipality to ask about permits before changing roof structure, siding, or window and door openings. A 17088 mailing address can also fall outside the Census community; use the parcel record for the township jurisdiction.",
+      "storm": "Schaefferstown sits at the PA 419 and PA 501 crossroads in southern Lebanon County, in a village and farm setting rather than on the US 422 commercial strip. Lot drainage and low spots in the village can stay wet after heavy rain. This page does not assign flood depths. After a storm, photograph your own roof edge and outlets from the ground.",
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=16000US4268144",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/5/query?where=GEOID%3D%274268144%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://www.census.gov/geographies/reference-files/2020/geo/relationship-files.html",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.lebanoncountypa.gov/"
+      ]
+    },
+    "meta": {
+      "town": "Roofing, siding, windows and doors, gutters, and gutter protection in Schaefferstown, PA, a Heidelberg Township village.",
+      "roofing": "Roofing in Schaefferstown, PA. Scope village and farm-edge planes in this Heidelberg Township community.",
+      "siding": "Siding in Schaefferstown, PA. Plan wall work around stone, brick, and later cladding on village lots.",
+      "windows": "Windows and doors in Schaefferstown, PA. Count older masonry and frame openings carefully for a written estimate.",
+      "gutters": "Gutters in Schaefferstown, PA. Map outlets on compact village lots and on slightly more open edge properties.",
+      "gutter_guards": "Gutter protection in Schaefferstown, PA. Account for mature trees and older trough profiles before covering runs."
+    },
+    "town": "Schaefferstown is a historic village at the PA 419 and PA 501 crossroads in Heidelberg Township, in southern Lebanon County. It is not a borough, and it is not a commercial strip town on US 422. The Census community used for the housing figures on this page is a compact cluster of mostly detached houses, many of them early, with stone and frame buildings on village lots and farm-edge properties just beyond. Mature trees, tight village setbacks, and agricultural ground around the place set the weather and debris conditions.\n\nA 17088 mailing label can fall outside the Census community. Permit questions go to Heidelberg Township. This is not Myerstown, even though the two are close, and it is not the city of Lebanon. Confirm the parcel and the township, then read whether the building is a village house on a short lot or a slightly more open property at the edge of the community.",
+    "roofing": "Schaefferstown roofs are mostly detached, often older, and sometimes tied into stone or early brick walls, with porches and later additions that never matched the original ridge. There is more farm-edge wind than in a sheltered 422 borough, and there is usually some room to stage, but the junctions and any masonry connection are still the job. Later roofs in the community are simpler gables. Write the plane, the wall meeting, and the exposure. A scope copied from Myerstown's borough core, or from a later Palmyra street, will not describe a village roof in 17088.",
+    "roof_repair": "Water in Schaefferstown often enters where a later addition was flashed into stone or early frame, or at a small metal or older shingle detail on a roof that is not a simple late-century plane. Field material may still be sound. On later houses in the community, boots and starter courses are the ordinary problems. Name the material and the joint. A masonry-wall flash and a later asphalt valley are different patches, and a village house should not be described as a 422-borough row just because both are in Lebanon County.",
+    "siding": "Many Schaefferstown street faces are stone, early brick, or painted frame. Masonry stays masonry unless that work is separately discussed. Later cladding appears on sides, rears, and some later houses, and that is where vinyl or aluminum usually fails: at receivers into masonry, at splash lines, and at corners. Village lots are compact enough that clearance at grade matters; edge lots have more wall to weather. Keep masonry and later siding on separate lines. Do not price a village wall as a long suburban elevation or as a city party wall.",
+    "windows": "Openings on older Schaefferstown houses may be wood sash in thick masonry or early frame walls, later inserts in those same openings, or a mix. Street openings on a village house change the face of a very small crossroads. Rear openings over additions are a different size. Later houses are mostly vinyl. Add doors, especially heavier entry units set in older walls. Measure each opening and the wall depth. A masonry-opening replacement is not the same job as a vinyl swap, and neither should be priced from a 422 commercial-borough schedule.",
+    "gutters": "Village lots in Schaefferstown leave limited places to send a downspout without wetting a masonry foundation or a neighbor. Short troughs turn often. Slightly more open edge lots have more grade to work with, but they also take more wind-driven rain off the surrounding farmland. After runoff, look at staining on stone or brick and at where the water lands. Choose trough size and aim the discharge for this property, including winter ice under mature trees, rather than using a highway-borough or city-alley layout.",
+    "gutter_guards": "Mature village trees load Schaefferstown gutters heavily. A cover can help if it fits older trough profiles, including half-round gutters on some early buildings, and if the outlets can still be cleaned on a tight lot. Debris packed against masonry will stain the wall. Confirm the trough type and the hangers first. Describe the cleaning path for this 17088 house, and do not force a modern sealed system onto an older profile that cannot carry it. Note which Schaefferstown eaves sit under the largest trees."
+  }
+]

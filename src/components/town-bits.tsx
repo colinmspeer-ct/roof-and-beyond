@@ -16,6 +16,9 @@ const areaCodes: Record<Town["county"], string> = {
   dauphin: "717 / 223",
   chester: "610 / 484",
   delaware: "610 / 484",
+  adams: "717 / 223",
+  franklin: "717 / 223",
+  lebanon: "717 / 223",
 };
 
 export function LocalDetails({ town }: { town: Town }) {

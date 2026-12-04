@@ -23,6 +23,9 @@ from towns_delaware import TOWNS as DELAWARE  # noqa: E402
 from towns_york import TOWNS as YORK  # noqa: E402
 from towns_cumberland import TOWNS as CUMBERLAND  # noqa: E402
 from towns_extension import DAUPHIN, YORK_EXTENSION  # noqa: E402
+from towns_adams import TOWNS as ADAMS  # noqa: E402
+from towns_franklin import TOWNS as FRANKLIN  # noqa: E402
+from towns_lebanon import TOWNS as LEBANON  # noqa: E402
 
 COUNTIES = {
     "lancaster": {
@@ -46,6 +49,9 @@ COUNTIES = {
         "slug": "cumberland-county-pennsylvania",
         "name": "Cumberland County",
     },
+    "adams": {"slug": "adams-county-pennsylvania", "name": "Adams County"},
+    "franklin": {"slug": "franklin-county-pennsylvania", "name": "Franklin County"},
+    "lebanon": {"slug": "lebanon-county-pennsylvania", "name": "Lebanon County"},
 }
 
 SERVICES = [
@@ -245,7 +251,7 @@ def assign_photo_indices(towns: list[dict]) -> None:
 
 
 def main() -> None:
-    raws = LANCASTER + LANCASTER_REST + CHESTER + DELAWARE + YORK + YORK_EXTENSION + CUMBERLAND + DAUPHIN
+    raws = LANCASTER + LANCASTER_REST + CHESTER + DELAWARE + YORK + YORK_EXTENSION + CUMBERLAND + DAUPHIN + ADAMS + FRANKLIN + LEBANON
     copy = load_copy()
     missing = [raw["slug"] for raw in raws if raw["slug"] not in copy]
     if missing:
@@ -261,7 +267,7 @@ def main() -> None:
         for n in t["neighbors"]:
             if n not in known:
                 raise SystemExit(f"{t['slug']} missing neighbor {n}")
-    expected = {"lancaster": 68, "chester": 24, "delaware": 9, "cumberland": 37, "dauphin": 38, "york": 77}
+    expected = {"lancaster": 68, "chester": 24, "delaware": 9, "cumberland": 37, "dauphin": 38, "york": 77, "adams": 6, "franklin": 5, "lebanon": 7}
     for key, count in expected.items():
         if len(by_county[key]) != count:
             raise SystemExit(f"{key} has {len(by_county[key])}, expected {count}")

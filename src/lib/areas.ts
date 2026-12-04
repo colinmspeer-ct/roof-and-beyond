@@ -20,7 +20,7 @@ export type ServiceBlock = {
 export type Town = {
   slug: string;
   name: string;
-  county: "lancaster" | "chester" | "delaware" | "york" | "cumberland" | "dauphin";
+  county: "lancaster" | "chester" | "delaware" | "york" | "cumberland" | "dauphin" | "adams" | "franklin" | "lebanon";
   researched?: boolean;
   photoIndex: number;
   countySlug: string;

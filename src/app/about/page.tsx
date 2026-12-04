@@ -12,7 +12,7 @@ import { photos } from "@/content/media";
 import { breadcrumbNode, companyGraph } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: { absolute: "About Roof & Beyond Home Solutions | Roofing Contractor in Media, PA" },
+  title: { absolute: "About Roof & Beyond Home Solutions | Roofing Contractor in Mechanicsburg, PA" },
   description: `${brand.dba} estimates ${servicesOffered} in seven Pennsylvania counties.`,
   openGraph: {
     title: "About the company",

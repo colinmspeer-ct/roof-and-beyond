@@ -15,7 +15,7 @@ lines = [
     "## Office",
     "- Phone: (717) 804-0990",
     "- Email: colin@roofnbeyond.com",
-    "- Location: Media, PA",
+    "- Location: Mechanicsburg, PA",
     "- Hours: 9 AM to 8 PM, 7 days a week",
     "- Registration: PA Home Improvement Contractor registered (PA240642), held by Pro Tech Brands LLC",
     "- No street address, star ratings, review counts, years in business, manufacturer list, or warranty terms are published.",
