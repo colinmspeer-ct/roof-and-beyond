@@ -87,18 +87,12 @@ export function SiteHeader() {
               <ul className="rounded-xl border border-line bg-white p-2 shadow-lift">
                 {serviceAreaCounties.map((county) => (
                   <li key={county.name}>
-                    {county.slug ? (
-                      <Link
-                        href={countyPath(county.slug)}
-                        className="flex items-center justify-between gap-3 rounded-lg px-3 py-2.5 text-[15px] font-semibold text-navy hover:bg-paper"
-                      >
-                        {county.name}
-                      </Link>
-                    ) : (
-                      <span className="flex items-center justify-between gap-3 rounded-lg px-3 py-2.5 text-[15px] font-semibold text-navy/80">
-                        {county.name}
-                      </span>
-                    )}
+                    <Link
+                      href={countyPath(county.slug)}
+                      className="flex items-center justify-between gap-3 rounded-lg px-3 py-2.5 text-[15px] font-semibold text-navy hover:bg-paper"
+                    >
+                      {county.name}
+                    </Link>
                   </li>
                 ))}
                 <li className="mt-1 border-t border-line pt-1">
@@ -160,24 +154,15 @@ export function SiteHeader() {
               <p className="mt-2 border-t border-line px-2 pb-1 pt-3 text-xs font-bold uppercase tracking-[0.16em] text-rust">
                 Where we work
               </p>
-              {serviceAreaCounties.map((county) =>
-                county.slug ? (
-                  <Link
-                    key={county.name}
-                    href={countyPath(county.slug)}
-                    className="flex min-h-11 items-center justify-between rounded-lg px-2 text-[15px] font-semibold text-navy hover:bg-paper"
-                  >
-                    {county.name}
-                  </Link>
-                ) : (
-                  <span
-                    key={county.name}
-                    className="flex min-h-11 items-center justify-between rounded-lg px-2 text-[15px] font-semibold text-navy/80"
-                  >
-                    {county.name}
-                  </span>
-                ),
-              )}
+              {serviceAreaCounties.map((county) => (
+                <Link
+                  key={county.name}
+                  href={countyPath(county.slug)}
+                  className="flex min-h-11 items-center justify-between rounded-lg px-2 text-[15px] font-semibold text-navy hover:bg-paper"
+                >
+                  {county.name}
+                </Link>
+              ))}
               <div className="mt-2 grid grid-cols-2 gap-1 border-t border-line pt-2">
                 <Link href="/about/" className="flex min-h-11 items-center rounded-lg px-2 text-[15px] font-semibold text-navy hover:bg-paper">
                   About

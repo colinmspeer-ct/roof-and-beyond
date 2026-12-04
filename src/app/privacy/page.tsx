@@ -58,7 +58,7 @@ export default function PrivacyPage() {
         </p>
         <p>
           For a privacy question, email {brand.email} or call {brand.phoneDisplay}.
-          Media, PA is the published city. No street address is listed.
+          Mechanicsburg, PA is the published city. No street address is listed.
         </p>
       </article>
     </main>

@@ -30211,6 +30211,2116 @@
           ]
         }
       }
+    },
+    "gettysburg-pa": {
+      "answer": "The ACS estimates 2,801 housing units in Gettysburg, PA, with a margin of error of 214 units. In Gettysburg, the estimated median building year is 1942. For Gettysburg, approximately 1,331 units date to 1939 or earlier. The estimated Gettysburg stock includes about 1,276 detached houses (46%) and 469 attached single-family homes (17%).",
+      "riskLead": "",
+      "localSections": [
+        {
+          "heading": "Weather records near Gettysburg",
+          "paragraphs": [
+            "Rock Creek and Stevens Run cut the east and south sides of the borough. After a long rain, streets along those corridors stay wet longer than hill lots near the college. This page does not assign flood depths. After a storm at your Gettysburg house, photograph the roof edge, the gutters, and any new indoor stain from the ground."
+          ]
+        },
+        {
+          "heading": "Permit and property checks in Gettysburg",
+          "paragraphs": [
+            "Gettysburg Borough is the municipality for addresses inside the borough line. Ask the borough what it requires before changing roof pitch, wall materials, or window openings, and ask whether the lot sits in the historic district, where visible materials can draw added review. A 17325 mailing label can also fall in a surrounding township; use the parcel record, not the postal name."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Where can I confirm exterior permit requirements in Gettysburg?",
+          "a": "Gettysburg Borough is the municipality for addresses inside the borough line. Ask the borough what it requires before changing roof pitch, wall materials, or window openings, and ask whether the lot sits in the historic district, where visible materials can draw added review. A 17325 mailing label can also fall in a surrounding township; use the parcel record, not the postal name."
+        }
+      ],
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=16000US4228960",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/4/query?where=GEOID%3D%274228960%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://www.census.gov/geographies/reference-files/2020/geo/relationship-files.html",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.adamscountypa.gov/",
+        "https://www.gettysburgpa.gov/"
+      ],
+      "services": {
+        "roofing": {
+          "answer": "The ACS estimates about 2,801 housing units in Gettysburg, PA. The median year built in Gettysburg is estimated at 1942. In Gettysburg, about 1,331 units date to 1939 or earlier (48%). For Gettysburg, the 2,801-unit estimate has a 214-unit margin of error.",
+          "priceNote": "Published band, not a local bid. Jack Gray, RRO, Pennsylvania Roof Replacement Cost Guide (Roof Observations, updated January 11, 2026) puts architectural asphalt near $7.10 per square foot installed on a simple 6/12 pitch, about $12,070 for 1,700 square feet of roof, including that table's tear-off allowance. Three-tab asphalt is near $6.45 per square foot. The guide says complexity can add as much as 30 percent. Angi, Philadelphia shingle costs, updated May 26, 2026, shows project totals about $7,695 to $24,624, typical near $10,773. Slate on that Pennsylvania table starts near $24 per square foot. None of these figures is a Roof & Beyond price.",
+          "faqs": [
+            {
+              "q": "Can I tell how old a roof is from Gettysburg housing figures?",
+              "a": "Look for an installation record for your Gettysburg house. The Census dates the structure itself."
+            },
+            {
+              "q": "For a Gettysburg reroof, what changes the estimate?",
+              "a": "Roof area, the number of layers to remove, and any decking repairs shape the estimate for a Gettysburg house."
+            }
+          ]
+        },
+        "roof-repair": {
+          "answer": "For Gettysburg, PA, the ACS estimates 2,801 housing units. Among those Gettysburg units, about 1,331 were built before 1940. That is roughly 48% of the Gettysburg housing stock. The median building year for Gettysburg is 1942 in the survey.",
+          "priceNote": "A repair is not a percentage of a replacement. The January 11, 2026 Pennsylvania guide prices full roofs (about $6.45 per square foot for 3-tab and about $7.10 for architectural asphalt on a simple 6/12), not one number for a flashing repair. If the field is done, that replacement band is the published context. The visit decides which scope this house is.",
+          "faqs": [
+            {
+              "q": "Where should I look first for a leak in Gettysburg?",
+              "a": "Photograph where the stain appears inside your Gettysburg home and note whether it shows up during wind-driven rain."
+            },
+            {
+              "q": "What affects roof repair cost in Gettysburg?",
+              "a": "For roof repair in Gettysburg, the scope depends on the entry point and how far water has reached underneath."
+            }
+          ]
+        },
+        "siding": {
+          "answer": "About 1,276 detached single-family homes are estimated in Gettysburg, PA. That is roughly 46% of Gettysburg’s 2,801 housing units. The ACS estimates 469 single-family attached homes in Gettysburg, or about 17% of the 2,801 units. If your Gettysburg home shares siding, confirm ownership.",
+          "priceNote": "Angi, vinyl siding in Philadelphia, updated February 25, 2026: about $2 to $9 per square foot installed, and a typical project about $6,277 to $16,986. That is a Philadelphia vinyl band. Brick and stone are not in it. It is not a bid for this house.",
+          "faqs": [
+            {
+              "q": "Can I replace one wall of siding in Gettysburg?",
+              "a": "Ask whether the sound siding at your Gettysburg house can stay and how the installer will finish the adjoining corners."
+            },
+            {
+              "q": "What affects siding cost in Gettysburg?",
+              "a": "The wall area at a Gettysburg home is only part of the scope. Corner trim and repairs to the wall beneath also matter."
+            }
+          ]
+        },
+        "windows": {
+          "answer": "The survey’s 1942 median year built applies to Gettysburg, PA and its estimated 2,801 units. In Gettysburg, approximately 1,331 units were built by 1939, roughly 48%. Check your Gettysburg window openings for framing from later work. For your Gettysburg home, decide which frames can stay.",
+          "priceNote": "Modernize, Window Replacement Cost in Pennsylvania, updated August 27, 2026: about $1,028 per window installed as a statewide average. The same guide's city table only runs from about $1,019 to $1,038, and it lists both Lancaster and York at $1,028, so it does not show a meaningful local discount. Count the openings on this house.",
+          "faqs": [
+            {
+              "q": "Does every window in my Gettysburg house need the same installation?",
+              "a": "A sound frame may take an insert at your Gettysburg house. A deteriorated sill may call for a full-frame scope."
+            },
+            {
+              "q": "How is window replacement priced in Gettysburg?",
+              "a": "The count, size, and condition of the openings at your Gettysburg house help decide the scope window by window."
+            }
+          ]
+        },
+        "gutters": {
+          "answer": "The ACS estimates 1,276 single-family detached units for Gettysburg, PA. That accounts for about 46% of Gettysburg’s estimated 2,801 units. Map roof runoff on your Gettysburg property. Follow that drainage to its exit from the Gettysburg lot.",
+          "priceNote": "Angi, gutter installation in Philadelphia, updated July 8, 2026: about $5 to $36 per linear foot, aluminum about $7 to $12, and a typical project about $737 to $1,998. Outlet location and fascia condition move a job around inside that band. This is not a local bid.",
+          "faqs": [
+            {
+              "q": "Where should the downspouts at my Gettysburg home go?",
+              "a": "Walk the lot at your Gettysburg home and look for a path that carries runoff clear of the foundation."
+            },
+            {
+              "q": "What changes the cost of gutters in Gettysburg?",
+              "a": "Measure the gutter runs at the Gettysburg house and identify every outlet. Fascia repairs and difficult access add work."
+            }
+          ]
+        },
+        "gutter-guards": {
+          "answer": "The ACS estimates 469 single-family attached homes for Gettysburg, PA. That is about 17% of Gettysburg’s estimated 2,801 units. The detached count for Gettysburg is estimated at 1,276, or roughly 46%. Check which outlets on a Gettysburg house are yours. Arrange access for cleaning those Gettysburg gutters before covering them.",
+          "priceNote": "The same Angi Philadelphia gutter guide, updated July 8, 2026, lists gutter protection around $4 to $11 per linear foot. A cover does not mean the gutter never needs a look, and it is the wrong first step when the trough or the fascia has already failed.",
+          "faqs": [
+            {
+              "q": "What should I check before adding gutter protection in Gettysburg?",
+              "a": "Look inside the gutters at your Gettysburg house to see whether needles, leaves, or shingle grit are clogging the outlets."
+            },
+            {
+              "q": "What affects the cost of gutter protection in Gettysburg?",
+              "a": "The length and profile of each gutter on your Gettysburg house affect the fit. Repair loose gutters before covering them."
+            }
+          ]
+        }
+      }
+    },
+    "mcsherrystown-pa": {
+      "answer": "The ACS estimates 1,228 housing units in McSherrystown, PA, with a margin of error of 136 units. In McSherrystown, the estimated median building year is 1973. For McSherrystown, approximately 174 units date to 1939 or earlier. The estimated McSherrystown stock includes about 654 detached houses (53%) and 265 attached single-family homes (22%).",
+      "riskLead": "",
+      "localSections": [
+        {
+          "heading": "Weather records near McSherrystown",
+          "paragraphs": [
+            "McSherrystown sits near the Conewago Creek drainage on the eastern edge of Adams County. Low streets can hold runoff after heavy rain longer than slightly higher blocks toward the township line. This page does not assign flood depths. After a storm, photograph your own roof edge, siding splash line, and any new indoor mark from the ground."
+          ]
+        },
+        {
+          "heading": "Permit and property checks in McSherrystown",
+          "paragraphs": [
+            "McSherrystown Borough is the municipality for properties inside the borough. Confirm permit rules with the borough office before altering roof structure, siding, or window openings. The borough sits against Hanover in York County, and a mailing name can cross that line; use the Adams County parcel record to be sure which office applies."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Where can I confirm exterior permit requirements in McSherrystown?",
+          "a": "McSherrystown Borough is the municipality for properties inside the borough. Confirm permit rules with the borough office before altering roof structure, siding, or window openings. The borough sits against Hanover in York County, and a mailing name can cross that line; use the Adams County parcel record to be sure which office applies."
+        }
+      ],
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=16000US4246376",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/4/query?where=GEOID%3D%274246376%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://www.census.gov/geographies/reference-files/2020/geo/relationship-files.html",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.adamscountypa.gov/"
+      ],
+      "services": {
+        "roofing": {
+          "answer": "The ACS estimates about 1,228 housing units in McSherrystown, PA. The median year built in McSherrystown is estimated at 1973. In McSherrystown, about 174 units date to 1939 or earlier (14%). For McSherrystown, the 1,228-unit estimate has a 136-unit margin of error.",
+          "priceNote": "Published band, not a local bid. Jack Gray, RRO, Pennsylvania Roof Replacement Cost Guide (Roof Observations, updated January 11, 2026) puts architectural asphalt near $7.10 per square foot installed on a simple 6/12 pitch, about $12,070 for 1,700 square feet of roof, including that table's tear-off allowance. Three-tab asphalt is near $6.45 per square foot. The guide says complexity can add as much as 30 percent. Angi, Philadelphia shingle costs, updated May 26, 2026, shows project totals about $7,695 to $24,624, typical near $10,773. Slate on that Pennsylvania table starts near $24 per square foot. None of these figures is a Roof & Beyond price.",
+          "faqs": [
+            {
+              "q": "Can I tell how old a roof is from McSherrystown housing figures?",
+              "a": "Look for an installation record for your McSherrystown house. The Census dates the structure itself."
+            },
+            {
+              "q": "For a McSherrystown reroof, what changes the estimate?",
+              "a": "Roof area, the number of layers to remove, and any decking repairs shape the estimate for a McSherrystown house."
+            }
+          ]
+        },
+        "roof-repair": {
+          "answer": "For McSherrystown, PA, the ACS estimates 1,228 housing units. Among those McSherrystown units, about 174 were built before 1940. That is roughly 14% of the McSherrystown housing stock. The median building year for McSherrystown is 1973 in the survey.",
+          "priceNote": "A repair is not a percentage of a replacement. The January 11, 2026 Pennsylvania guide prices full roofs (about $6.45 per square foot for 3-tab and about $7.10 for architectural asphalt on a simple 6/12), not one number for a flashing repair. If the field is done, that replacement band is the published context. The visit decides which scope this house is.",
+          "faqs": [
+            {
+              "q": "Where should I look first for a leak in McSherrystown?",
+              "a": "Photograph where the stain appears inside your McSherrystown home and note whether it shows up during wind-driven rain."
+            },
+            {
+              "q": "What affects roof repair cost in McSherrystown?",
+              "a": "For roof repair in McSherrystown, the scope depends on the entry point and how far water has reached underneath."
+            }
+          ]
+        },
+        "siding": {
+          "answer": "About 654 detached single-family homes are estimated in McSherrystown, PA. That is roughly 53% of McSherrystown’s 1,228 housing units. The ACS estimates 265 single-family attached homes in McSherrystown, or about 22% of the 1,228 units. If your McSherrystown home shares siding, confirm ownership.",
+          "priceNote": "Angi, vinyl siding in Philadelphia, updated February 25, 2026: about $2 to $9 per square foot installed, and a typical project about $6,277 to $16,986. That is a Philadelphia vinyl band. Brick and stone are not in it. It is not a bid for this house.",
+          "faqs": [
+            {
+              "q": "Can I replace one wall of siding in McSherrystown?",
+              "a": "Ask whether the sound siding at your McSherrystown house can stay and how the installer will finish the adjoining corners."
+            },
+            {
+              "q": "What affects siding cost in McSherrystown?",
+              "a": "The wall area at a McSherrystown home is only part of the scope. Corner trim and repairs to the wall beneath also matter."
+            }
+          ]
+        },
+        "windows": {
+          "answer": "The survey’s 1973 median year built applies to McSherrystown, PA and its estimated 1,228 units. In McSherrystown, approximately 174 units were built by 1939, roughly 14%. Check your McSherrystown window openings for framing from later work. For your McSherrystown home, decide which frames can stay.",
+          "priceNote": "Modernize, Window Replacement Cost in Pennsylvania, updated August 27, 2026: about $1,028 per window installed as a statewide average. The same guide's city table only runs from about $1,019 to $1,038, and it lists both Lancaster and York at $1,028, so it does not show a meaningful local discount. Count the openings on this house.",
+          "faqs": [
+            {
+              "q": "Does every window in my McSherrystown house need the same installation?",
+              "a": "A sound frame may take an insert at your McSherrystown house. A deteriorated sill may call for a full-frame scope."
+            },
+            {
+              "q": "How is window replacement priced in McSherrystown?",
+              "a": "The count, size, and condition of the openings at your McSherrystown house help decide the scope window by window."
+            }
+          ]
+        },
+        "gutters": {
+          "answer": "The ACS estimates 654 single-family detached units for McSherrystown, PA. That accounts for about 53% of McSherrystown’s estimated 1,228 units. Map roof runoff on your McSherrystown property. Follow that drainage to its exit from the McSherrystown lot.",
+          "priceNote": "Angi, gutter installation in Philadelphia, updated July 8, 2026: about $5 to $36 per linear foot, aluminum about $7 to $12, and a typical project about $737 to $1,998. Outlet location and fascia condition move a job around inside that band. This is not a local bid.",
+          "faqs": [
+            {
+              "q": "Where should the downspouts at my McSherrystown home go?",
+              "a": "Walk the lot at your McSherrystown home and look for a path that carries runoff clear of the foundation."
+            },
+            {
+              "q": "What changes the cost of gutters in McSherrystown?",
+              "a": "Measure the gutter runs at the McSherrystown house and identify every outlet. Fascia repairs and difficult access add work."
+            }
+          ]
+        },
+        "gutter-guards": {
+          "answer": "The ACS estimates 265 single-family attached homes for McSherrystown, PA. That is about 22% of McSherrystown’s estimated 1,228 units. The detached count for McSherrystown is estimated at 654, or roughly 53%. Check which outlets on a McSherrystown house are yours. Arrange access for cleaning those McSherrystown gutters before covering them.",
+          "priceNote": "The same Angi Philadelphia gutter guide, updated July 8, 2026, lists gutter protection around $4 to $11 per linear foot. A cover does not mean the gutter never needs a look, and it is the wrong first step when the trough or the fascia has already failed.",
+          "faqs": [
+            {
+              "q": "What should I check before adding gutter protection in McSherrystown?",
+              "a": "Look inside the gutters at your McSherrystown house to see whether needles, leaves, or shingle grit are clogging the outlets."
+            },
+            {
+              "q": "What affects the cost of gutter protection in McSherrystown?",
+              "a": "The length and profile of each gutter on your McSherrystown house affect the fit. Repair loose gutters before covering them."
+            }
+          ]
+        }
+      }
+    },
+    "new-oxford-pa": {
+      "answer": "The ACS estimates 750 housing units in New Oxford, PA, with a margin of error of 97 units. In New Oxford, the estimated median building year is 1968. For New Oxford, approximately 211 units date to 1939 or earlier. The estimated New Oxford stock includes about 335 detached houses (45%) and 172 attached single-family homes (23%).",
+      "riskLead": "",
+      "localSections": [
+        {
+          "heading": "Weather records near New Oxford",
+          "paragraphs": [
+            "US 30 (the Lincoln Highway) runs through the square and carries grit and runoff across the commercial frontage. Side streets and lots nearer the South Branch Conewago sit in a different drainage pattern. This page does not assign flood depths. After a storm, photograph your New Oxford roof edge and where water leaves the lot."
+          ]
+        },
+        {
+          "heading": "Permit and property checks in New Oxford",
+          "paragraphs": [
+            "New Oxford Borough is the municipality for houses inside the borough line. Confirm permit and any historic-review requirements with the borough before changing roof form, visible wall materials, or window openings. Properties with a New Oxford mailing address may sit in an adjacent township; use the parcel jurisdiction."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Where can I confirm exterior permit requirements in New Oxford?",
+          "a": "New Oxford Borough is the municipality for houses inside the borough line. Confirm permit and any historic-review requirements with the borough before changing roof form, visible wall materials, or window openings. Properties with a New Oxford mailing address may sit in an adjacent township; use the parcel jurisdiction."
+        }
+      ],
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=16000US4253920",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/4/query?where=GEOID%3D%274253920%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://www.census.gov/geographies/reference-files/2020/geo/relationship-files.html",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.adamscountypa.gov/"
+      ],
+      "services": {
+        "roofing": {
+          "answer": "The ACS estimates about 750 housing units in New Oxford, PA. The median year built in New Oxford is estimated at 1968. In New Oxford, about 211 units date to 1939 or earlier (28%). For New Oxford, the 750-unit estimate has a 97-unit margin of error.",
+          "priceNote": "Published band, not a local bid. Jack Gray, RRO, Pennsylvania Roof Replacement Cost Guide (Roof Observations, updated January 11, 2026) puts architectural asphalt near $7.10 per square foot installed on a simple 6/12 pitch, about $12,070 for 1,700 square feet of roof, including that table's tear-off allowance. Three-tab asphalt is near $6.45 per square foot. The guide says complexity can add as much as 30 percent. Angi, Philadelphia shingle costs, updated May 26, 2026, shows project totals about $7,695 to $24,624, typical near $10,773. Slate on that Pennsylvania table starts near $24 per square foot. None of these figures is a Roof & Beyond price.",
+          "faqs": [
+            {
+              "q": "Can I tell how old a roof is from New Oxford housing figures?",
+              "a": "Look for an installation record for your New Oxford house. The Census dates the structure itself."
+            },
+            {
+              "q": "For a New Oxford reroof, what changes the estimate?",
+              "a": "Roof area, the number of layers to remove, and any decking repairs shape the estimate for a New Oxford house."
+            }
+          ]
+        },
+        "roof-repair": {
+          "answer": "For New Oxford, PA, the ACS estimates 750 housing units. Among those New Oxford units, about 211 were built before 1940. That is roughly 28% of the New Oxford housing stock. The median building year for New Oxford is 1968 in the survey.",
+          "priceNote": "A repair is not a percentage of a replacement. The January 11, 2026 Pennsylvania guide prices full roofs (about $6.45 per square foot for 3-tab and about $7.10 for architectural asphalt on a simple 6/12), not one number for a flashing repair. If the field is done, that replacement band is the published context. The visit decides which scope this house is.",
+          "faqs": [
+            {
+              "q": "Where should I look first for a leak in New Oxford?",
+              "a": "Photograph where the stain appears inside your New Oxford home and note whether it shows up during wind-driven rain."
+            },
+            {
+              "q": "What affects roof repair cost in New Oxford?",
+              "a": "For roof repair in New Oxford, the scope depends on the entry point and how far water has reached underneath."
+            }
+          ]
+        },
+        "siding": {
+          "answer": "About 335 detached single-family homes are estimated in New Oxford, PA. That is roughly 45% of New Oxford’s 750 housing units. The ACS estimates 172 single-family attached homes in New Oxford, or about 23% of the 750 units. If your New Oxford home shares siding, confirm ownership.",
+          "priceNote": "Angi, vinyl siding in Philadelphia, updated February 25, 2026: about $2 to $9 per square foot installed, and a typical project about $6,277 to $16,986. That is a Philadelphia vinyl band. Brick and stone are not in it. It is not a bid for this house.",
+          "faqs": [
+            {
+              "q": "Can I replace one wall of siding in New Oxford?",
+              "a": "Ask whether the sound siding at your New Oxford house can stay and how the installer will finish the adjoining corners."
+            },
+            {
+              "q": "What affects siding cost in New Oxford?",
+              "a": "The wall area at a New Oxford home is only part of the scope. Corner trim and repairs to the wall beneath also matter."
+            }
+          ]
+        },
+        "windows": {
+          "answer": "The survey’s 1968 median year built applies to New Oxford, PA and its estimated 750 units. In New Oxford, approximately 211 units were built by 1939, roughly 28%. Check your New Oxford window openings for framing from later work. For your New Oxford home, decide which frames can stay.",
+          "priceNote": "Modernize, Window Replacement Cost in Pennsylvania, updated August 27, 2026: about $1,028 per window installed as a statewide average. The same guide's city table only runs from about $1,019 to $1,038, and it lists both Lancaster and York at $1,028, so it does not show a meaningful local discount. Count the openings on this house.",
+          "faqs": [
+            {
+              "q": "Does every window in my New Oxford house need the same installation?",
+              "a": "A sound frame may take an insert at your New Oxford house. A deteriorated sill may call for a full-frame scope."
+            },
+            {
+              "q": "How is window replacement priced in New Oxford?",
+              "a": "The count, size, and condition of the openings at your New Oxford house help decide the scope window by window."
+            }
+          ]
+        },
+        "gutters": {
+          "answer": "The ACS estimates 335 single-family detached units for New Oxford, PA. That accounts for about 45% of New Oxford’s estimated 750 units. Map roof runoff on your New Oxford property. Follow that drainage to its exit from the New Oxford lot.",
+          "priceNote": "Angi, gutter installation in Philadelphia, updated July 8, 2026: about $5 to $36 per linear foot, aluminum about $7 to $12, and a typical project about $737 to $1,998. Outlet location and fascia condition move a job around inside that band. This is not a local bid.",
+          "faqs": [
+            {
+              "q": "Where should the downspouts at my New Oxford home go?",
+              "a": "Walk the lot at your New Oxford home and look for a path that carries runoff clear of the foundation."
+            },
+            {
+              "q": "What changes the cost of gutters in New Oxford?",
+              "a": "Measure the gutter runs at the New Oxford house and identify every outlet. Fascia repairs and difficult access add work."
+            }
+          ]
+        },
+        "gutter-guards": {
+          "answer": "The ACS estimates 172 single-family attached homes for New Oxford, PA. That is about 23% of New Oxford’s estimated 750 units. The detached count for New Oxford is estimated at 335, or roughly 45%. Check which outlets on a New Oxford house are yours. Arrange access for cleaning those New Oxford gutters before covering them.",
+          "priceNote": "The same Angi Philadelphia gutter guide, updated July 8, 2026, lists gutter protection around $4 to $11 per linear foot. A cover does not mean the gutter never needs a look, and it is the wrong first step when the trough or the fascia has already failed.",
+          "faqs": [
+            {
+              "q": "What should I check before adding gutter protection in New Oxford?",
+              "a": "Look inside the gutters at your New Oxford house to see whether needles, leaves, or shingle grit are clogging the outlets."
+            },
+            {
+              "q": "What affects the cost of gutter protection in New Oxford?",
+              "a": "The length and profile of each gutter on your New Oxford house affect the fit. Repair loose gutters before covering them."
+            }
+          ]
+        }
+      }
+    },
+    "littlestown-pa": {
+      "answer": "The ACS estimates 1,971 housing units in Littlestown, PA, with a margin of error of 173 units. In Littlestown, the estimated median building year is 1966. For Littlestown, approximately 518 units date to 1939 or earlier. The estimated Littlestown stock includes about 1,175 detached houses (60%) and 374 attached single-family homes (19%).",
+      "riskLead": "",
+      "localSections": [
+        {
+          "heading": "Weather records near Littlestown",
+          "paragraphs": [
+            "Alloway Creek and the low ground toward the Maryland line give some Littlestown streets a longer wet period after heavy rain than higher blocks near PA 97 and PA 194. This page does not assign flood depths. After a storm, photograph your own roof edge, overflow stains, and any new indoor mark from the ground."
+          ]
+        },
+        {
+          "heading": "Permit and property checks in Littlestown",
+          "paragraphs": [
+            "Littlestown Borough is the municipality for addresses inside the borough. Ask the borough about permits before changing roof structure, exterior walls, or window and door openings. A Littlestown mailing address can extend into a neighboring township; confirm the parcel jurisdiction first."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Where can I confirm exterior permit requirements in Littlestown?",
+          "a": "Littlestown Borough is the municipality for addresses inside the borough. Ask the borough about permits before changing roof structure, exterior walls, or window and door openings. A Littlestown mailing address can extend into a neighboring township; confirm the parcel jurisdiction first."
+        }
+      ],
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=16000US4243944",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/4/query?where=GEOID%3D%274243944%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://www.census.gov/geographies/reference-files/2020/geo/relationship-files.html",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.adamscountypa.gov/"
+      ],
+      "services": {
+        "roofing": {
+          "answer": "The ACS estimates about 1,971 housing units in Littlestown, PA. The median year built in Littlestown is estimated at 1966. In Littlestown, about 518 units date to 1939 or earlier (26%). For Littlestown, the 1,971-unit estimate has a 173-unit margin of error.",
+          "priceNote": "Published band, not a local bid. Jack Gray, RRO, Pennsylvania Roof Replacement Cost Guide (Roof Observations, updated January 11, 2026) puts architectural asphalt near $7.10 per square foot installed on a simple 6/12 pitch, about $12,070 for 1,700 square feet of roof, including that table's tear-off allowance. Three-tab asphalt is near $6.45 per square foot. The guide says complexity can add as much as 30 percent. Angi, Philadelphia shingle costs, updated May 26, 2026, shows project totals about $7,695 to $24,624, typical near $10,773. Slate on that Pennsylvania table starts near $24 per square foot. None of these figures is a Roof & Beyond price.",
+          "faqs": [
+            {
+              "q": "Can I tell how old a roof is from Littlestown housing figures?",
+              "a": "Look for an installation record for your Littlestown house. The Census dates the structure itself."
+            },
+            {
+              "q": "For a Littlestown reroof, what changes the estimate?",
+              "a": "Roof area, the number of layers to remove, and any decking repairs shape the estimate for a Littlestown house."
+            }
+          ]
+        },
+        "roof-repair": {
+          "answer": "For Littlestown, PA, the ACS estimates 1,971 housing units. Among those Littlestown units, about 518 were built before 1940. That is roughly 26% of the Littlestown housing stock. The median building year for Littlestown is 1966 in the survey.",
+          "priceNote": "A repair is not a percentage of a replacement. The January 11, 2026 Pennsylvania guide prices full roofs (about $6.45 per square foot for 3-tab and about $7.10 for architectural asphalt on a simple 6/12), not one number for a flashing repair. If the field is done, that replacement band is the published context. The visit decides which scope this house is.",
+          "faqs": [
+            {
+              "q": "Where should I look first for a leak in Littlestown?",
+              "a": "Photograph where the stain appears inside your Littlestown home and note whether it shows up during wind-driven rain."
+            },
+            {
+              "q": "What affects roof repair cost in Littlestown?",
+              "a": "For roof repair in Littlestown, the scope depends on the entry point and how far water has reached underneath."
+            }
+          ]
+        },
+        "siding": {
+          "answer": "About 1,175 detached single-family homes are estimated in Littlestown, PA. That is roughly 60% of Littlestown’s 1,971 housing units. The ACS estimates 374 single-family attached homes in Littlestown, or about 19% of the 1,971 units. If your Littlestown home shares siding, confirm ownership.",
+          "priceNote": "Angi, vinyl siding in Philadelphia, updated February 25, 2026: about $2 to $9 per square foot installed, and a typical project about $6,277 to $16,986. That is a Philadelphia vinyl band. Brick and stone are not in it. It is not a bid for this house.",
+          "faqs": [
+            {
+              "q": "Can I replace one wall of siding in Littlestown?",
+              "a": "Ask whether the sound siding at your Littlestown house can stay and how the installer will finish the adjoining corners."
+            },
+            {
+              "q": "What affects siding cost in Littlestown?",
+              "a": "The wall area at a Littlestown home is only part of the scope. Corner trim and repairs to the wall beneath also matter."
+            }
+          ]
+        },
+        "windows": {
+          "answer": "The survey’s 1966 median year built applies to Littlestown, PA and its estimated 1,971 units. In Littlestown, approximately 518 units were built by 1939, roughly 26%. Check your Littlestown window openings for framing from later work. For your Littlestown home, decide which frames can stay.",
+          "priceNote": "Modernize, Window Replacement Cost in Pennsylvania, updated August 27, 2026: about $1,028 per window installed as a statewide average. The same guide's city table only runs from about $1,019 to $1,038, and it lists both Lancaster and York at $1,028, so it does not show a meaningful local discount. Count the openings on this house.",
+          "faqs": [
+            {
+              "q": "Does every window in my Littlestown house need the same installation?",
+              "a": "A sound frame may take an insert at your Littlestown house. A deteriorated sill may call for a full-frame scope."
+            },
+            {
+              "q": "How is window replacement priced in Littlestown?",
+              "a": "The count, size, and condition of the openings at your Littlestown house help decide the scope window by window."
+            }
+          ]
+        },
+        "gutters": {
+          "answer": "The ACS estimates 1,175 single-family detached units for Littlestown, PA. That accounts for about 60% of Littlestown’s estimated 1,971 units. Map roof runoff on your Littlestown property. Follow that drainage to its exit from the Littlestown lot.",
+          "priceNote": "Angi, gutter installation in Philadelphia, updated July 8, 2026: about $5 to $36 per linear foot, aluminum about $7 to $12, and a typical project about $737 to $1,998. Outlet location and fascia condition move a job around inside that band. This is not a local bid.",
+          "faqs": [
+            {
+              "q": "Where should the downspouts at my Littlestown home go?",
+              "a": "Walk the lot at your Littlestown home and look for a path that carries runoff clear of the foundation."
+            },
+            {
+              "q": "What changes the cost of gutters in Littlestown?",
+              "a": "Measure the gutter runs at the Littlestown house and identify every outlet. Fascia repairs and difficult access add work."
+            }
+          ]
+        },
+        "gutter-guards": {
+          "answer": "The ACS estimates 374 single-family attached homes for Littlestown, PA. That is about 19% of Littlestown’s estimated 1,971 units. The detached count for Littlestown is estimated at 1,175, or roughly 60%. Check which outlets on a Littlestown house are yours. Arrange access for cleaning those Littlestown gutters before covering them.",
+          "priceNote": "The same Angi Philadelphia gutter guide, updated July 8, 2026, lists gutter protection around $4 to $11 per linear foot. A cover does not mean the gutter never needs a look, and it is the wrong first step when the trough or the fascia has already failed.",
+          "faqs": [
+            {
+              "q": "What should I check before adding gutter protection in Littlestown?",
+              "a": "Look inside the gutters at your Littlestown house to see whether needles, leaves, or shingle grit are clogging the outlets."
+            },
+            {
+              "q": "What affects the cost of gutter protection in Littlestown?",
+              "a": "The length and profile of each gutter on your Littlestown house affect the fit. Repair loose gutters before covering them."
+            }
+          ]
+        }
+      }
+    },
+    "abbottstown-pa": {
+      "answer": "The ACS estimates 359 housing units in Abbottstown, PA, with a margin of error of 65 units. In Abbottstown, the estimated median building year is 1974. For Abbottstown, approximately 95 units date to 1939 or earlier. The estimated Abbottstown stock includes about 230 detached houses (64%) and 15 attached single-family homes (4%).",
+      "riskLead": "",
+      "localSections": [
+        {
+          "heading": "Weather records near Abbottstown",
+          "paragraphs": [
+            "Abbottstown is a small, slightly elevated crossroads on US 30. Highway runoff and tight square lots matter more here than a named creek through the middle of town. After a storm, photograph your own roof edge, the front gutter, and where water leaves the lot. This page does not assign flood depths."
+          ]
+        },
+        {
+          "heading": "Permit and property checks in Abbottstown",
+          "paragraphs": [
+            "Abbottstown Borough is the municipality for houses inside the borough. Check with the borough before changing roof structure, siding, or window and door openings. The borough sits near the York County line, and a 17301 mailing name can reach into Berwick Township or beyond; use the parcel record for the correct office."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Where can I confirm exterior permit requirements in Abbottstown?",
+          "a": "Abbottstown Borough is the municipality for houses inside the borough. Check with the borough before changing roof structure, siding, or window and door openings. The borough sits near the York County line, and a 17301 mailing name can reach into Berwick Township or beyond; use the parcel record for the correct office."
+        }
+      ],
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=16000US4200116",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/4/query?where=GEOID%3D%274200116%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://www.census.gov/geographies/reference-files/2020/geo/relationship-files.html",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.adamscountypa.gov/"
+      ],
+      "services": {
+        "roofing": {
+          "answer": "The ACS estimates about 359 housing units in Abbottstown, PA. The median year built in Abbottstown is estimated at 1974. In Abbottstown, about 95 units date to 1939 or earlier (26%). For Abbottstown, the 359-unit estimate has a 65-unit margin of error.",
+          "priceNote": "Published band, not a local bid. Jack Gray, RRO, Pennsylvania Roof Replacement Cost Guide (Roof Observations, updated January 11, 2026) puts architectural asphalt near $7.10 per square foot installed on a simple 6/12 pitch, about $12,070 for 1,700 square feet of roof, including that table's tear-off allowance. Three-tab asphalt is near $6.45 per square foot. The guide says complexity can add as much as 30 percent. Angi, Philadelphia shingle costs, updated May 26, 2026, shows project totals about $7,695 to $24,624, typical near $10,773. Slate on that Pennsylvania table starts near $24 per square foot. None of these figures is a Roof & Beyond price.",
+          "faqs": [
+            {
+              "q": "Can I tell how old a roof is from Abbottstown housing figures?",
+              "a": "Look for an installation record for your Abbottstown house. The Census dates the structure itself."
+            },
+            {
+              "q": "For a Abbottstown reroof, what changes the estimate?",
+              "a": "Roof area, the number of layers to remove, and any decking repairs shape the estimate for a Abbottstown house."
+            }
+          ]
+        },
+        "roof-repair": {
+          "answer": "For Abbottstown, PA, the ACS estimates 359 housing units. Among those Abbottstown units, about 95 were built before 1940. That is roughly 26% of the Abbottstown housing stock. The median building year for Abbottstown is 1974 in the survey.",
+          "priceNote": "A repair is not a percentage of a replacement. The January 11, 2026 Pennsylvania guide prices full roofs (about $6.45 per square foot for 3-tab and about $7.10 for architectural asphalt on a simple 6/12), not one number for a flashing repair. If the field is done, that replacement band is the published context. The visit decides which scope this house is.",
+          "faqs": [
+            {
+              "q": "Where should I look first for a leak in Abbottstown?",
+              "a": "Photograph where the stain appears inside your Abbottstown home and note whether it shows up during wind-driven rain."
+            },
+            {
+              "q": "What affects roof repair cost in Abbottstown?",
+              "a": "For roof repair in Abbottstown, the scope depends on the entry point and how far water has reached underneath."
+            }
+          ]
+        },
+        "siding": {
+          "answer": "About 230 detached single-family homes are estimated in Abbottstown, PA. That is roughly 64% of Abbottstown’s 359 housing units. The ACS estimates 15 single-family attached homes in Abbottstown, or about 4% of the 359 units. If your Abbottstown home shares siding, confirm ownership.",
+          "priceNote": "Angi, vinyl siding in Philadelphia, updated February 25, 2026: about $2 to $9 per square foot installed, and a typical project about $6,277 to $16,986. That is a Philadelphia vinyl band. Brick and stone are not in it. It is not a bid for this house.",
+          "faqs": [
+            {
+              "q": "Can I replace one wall of siding in Abbottstown?",
+              "a": "Ask whether the sound siding at your Abbottstown house can stay and how the installer will finish the adjoining corners."
+            },
+            {
+              "q": "What affects siding cost in Abbottstown?",
+              "a": "The wall area at a Abbottstown home is only part of the scope. Corner trim and repairs to the wall beneath also matter."
+            }
+          ]
+        },
+        "windows": {
+          "answer": "The survey’s 1974 median year built applies to Abbottstown, PA and its estimated 359 units. In Abbottstown, approximately 95 units were built by 1939, roughly 26%. Check your Abbottstown window openings for framing from later work. For your Abbottstown home, decide which frames can stay.",
+          "priceNote": "Modernize, Window Replacement Cost in Pennsylvania, updated August 27, 2026: about $1,028 per window installed as a statewide average. The same guide's city table only runs from about $1,019 to $1,038, and it lists both Lancaster and York at $1,028, so it does not show a meaningful local discount. Count the openings on this house.",
+          "faqs": [
+            {
+              "q": "Does every window in my Abbottstown house need the same installation?",
+              "a": "A sound frame may take an insert at your Abbottstown house. A deteriorated sill may call for a full-frame scope."
+            },
+            {
+              "q": "How is window replacement priced in Abbottstown?",
+              "a": "The count, size, and condition of the openings at your Abbottstown house help decide the scope window by window."
+            }
+          ]
+        },
+        "gutters": {
+          "answer": "The ACS estimates 230 single-family detached units for Abbottstown, PA. That accounts for about 64% of Abbottstown’s estimated 359 units. Map roof runoff on your Abbottstown property. Follow that drainage to its exit from the Abbottstown lot.",
+          "priceNote": "Angi, gutter installation in Philadelphia, updated July 8, 2026: about $5 to $36 per linear foot, aluminum about $7 to $12, and a typical project about $737 to $1,998. Outlet location and fascia condition move a job around inside that band. This is not a local bid.",
+          "faqs": [
+            {
+              "q": "Where should the downspouts at my Abbottstown home go?",
+              "a": "Walk the lot at your Abbottstown home and look for a path that carries runoff clear of the foundation."
+            },
+            {
+              "q": "What changes the cost of gutters in Abbottstown?",
+              "a": "Measure the gutter runs at the Abbottstown house and identify every outlet. Fascia repairs and difficult access add work."
+            }
+          ]
+        },
+        "gutter-guards": {
+          "answer": "The ACS estimates 15 single-family attached homes for Abbottstown, PA. That is about 4% of Abbottstown’s estimated 359 units. The detached count for Abbottstown is estimated at 230, or roughly 64%. Check which outlets on a Abbottstown house are yours. Arrange access for cleaning those Abbottstown gutters before covering them.",
+          "priceNote": "The same Angi Philadelphia gutter guide, updated July 8, 2026, lists gutter protection around $4 to $11 per linear foot. A cover does not mean the gutter never needs a look, and it is the wrong first step when the trough or the fascia has already failed.",
+          "faqs": [
+            {
+              "q": "What should I check before adding gutter protection in Abbottstown?",
+              "a": "Look inside the gutters at your Abbottstown house to see whether needles, leaves, or shingle grit are clogging the outlets."
+            },
+            {
+              "q": "What affects the cost of gutter protection in Abbottstown?",
+              "a": "The length and profile of each gutter on your Abbottstown house affect the fit. Repair loose gutters before covering them."
+            }
+          ]
+        }
+      }
+    },
+    "bendersville-pa": {
+      "answer": "The ACS estimates 227 housing units in Bendersville, PA, with a margin of error of 68 units. In Bendersville, the estimated median building year is 1951. For Bendersville, approximately 79 units date to 1939 or earlier. The estimated Bendersville stock includes about 147 detached houses (65%) and 44 attached single-family homes (19%).",
+      "riskLead": "",
+      "localSections": [
+        {
+          "heading": "Weather records near Bendersville",
+          "paragraphs": [
+            "Bendersville sits in the northern Adams fruit belt, with South Mountain close enough to change wind and shade from one street to the next. Orchard spray and leaf drop are a local debris condition, not a flood map. After a storm, photograph your own roof edge and outlets from the ground. This page does not assign flood depths."
+          ]
+        },
+        {
+          "heading": "Permit and property checks in Bendersville",
+          "paragraphs": [
+            "Bendersville Borough is the municipality for houses inside the borough line. Ask the borough what it requires before changing roof structure, siding, or window and door openings. A 17306 mailing address can reach surrounding townships in the fruit belt; confirm the parcel jurisdiction, not just the postal name."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Where can I confirm exterior permit requirements in Bendersville?",
+          "a": "Bendersville Borough is the municipality for houses inside the borough line. Ask the borough what it requires before changing roof structure, siding, or window and door openings. A 17306 mailing address can reach surrounding townships in the fruit belt; confirm the parcel jurisdiction, not just the postal name."
+        }
+      ],
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=16000US4205536",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/4/query?where=GEOID%3D%274205536%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://www.census.gov/geographies/reference-files/2020/geo/relationship-files.html",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.adamscountypa.gov/"
+      ],
+      "services": {
+        "roofing": {
+          "answer": "The ACS estimates about 227 housing units in Bendersville, PA. The median year built in Bendersville is estimated at 1951. In Bendersville, about 79 units date to 1939 or earlier (35%). For Bendersville, the 227-unit estimate has a 68-unit margin of error.",
+          "priceNote": "Published band, not a local bid. Jack Gray, RRO, Pennsylvania Roof Replacement Cost Guide (Roof Observations, updated January 11, 2026) puts architectural asphalt near $7.10 per square foot installed on a simple 6/12 pitch, about $12,070 for 1,700 square feet of roof, including that table's tear-off allowance. Three-tab asphalt is near $6.45 per square foot. The guide says complexity can add as much as 30 percent. Angi, Philadelphia shingle costs, updated May 26, 2026, shows project totals about $7,695 to $24,624, typical near $10,773. Slate on that Pennsylvania table starts near $24 per square foot. None of these figures is a Roof & Beyond price.",
+          "faqs": [
+            {
+              "q": "Can I tell how old a roof is from Bendersville housing figures?",
+              "a": "Look for an installation record for your Bendersville house. The Census dates the structure itself."
+            },
+            {
+              "q": "For a Bendersville reroof, what changes the estimate?",
+              "a": "Roof area, the number of layers to remove, and any decking repairs shape the estimate for a Bendersville house."
+            }
+          ]
+        },
+        "roof-repair": {
+          "answer": "For Bendersville, PA, the ACS estimates 227 housing units. Among those Bendersville units, about 79 were built before 1940. That is roughly 35% of the Bendersville housing stock. The median building year for Bendersville is 1951 in the survey.",
+          "priceNote": "A repair is not a percentage of a replacement. The January 11, 2026 Pennsylvania guide prices full roofs (about $6.45 per square foot for 3-tab and about $7.10 for architectural asphalt on a simple 6/12), not one number for a flashing repair. If the field is done, that replacement band is the published context. The visit decides which scope this house is.",
+          "faqs": [
+            {
+              "q": "Where should I look first for a leak in Bendersville?",
+              "a": "Photograph where the stain appears inside your Bendersville home and note whether it shows up during wind-driven rain."
+            },
+            {
+              "q": "What affects roof repair cost in Bendersville?",
+              "a": "For roof repair in Bendersville, the scope depends on the entry point and how far water has reached underneath."
+            }
+          ]
+        },
+        "siding": {
+          "answer": "About 147 detached single-family homes are estimated in Bendersville, PA. That is roughly 65% of Bendersville’s 227 housing units. The ACS estimates 44 single-family attached homes in Bendersville, or about 19% of the 227 units. If your Bendersville home shares siding, confirm ownership.",
+          "priceNote": "Angi, vinyl siding in Philadelphia, updated February 25, 2026: about $2 to $9 per square foot installed, and a typical project about $6,277 to $16,986. That is a Philadelphia vinyl band. Brick and stone are not in it. It is not a bid for this house.",
+          "faqs": [
+            {
+              "q": "Can I replace one wall of siding in Bendersville?",
+              "a": "Ask whether the sound siding at your Bendersville house can stay and how the installer will finish the adjoining corners."
+            },
+            {
+              "q": "What affects siding cost in Bendersville?",
+              "a": "The wall area at a Bendersville home is only part of the scope. Corner trim and repairs to the wall beneath also matter."
+            }
+          ]
+        },
+        "windows": {
+          "answer": "The survey’s 1951 median year built applies to Bendersville, PA and its estimated 227 units. In Bendersville, approximately 79 units were built by 1939, roughly 35%. Check your Bendersville window openings for framing from later work. For your Bendersville home, decide which frames can stay.",
+          "priceNote": "Modernize, Window Replacement Cost in Pennsylvania, updated August 27, 2026: about $1,028 per window installed as a statewide average. The same guide's city table only runs from about $1,019 to $1,038, and it lists both Lancaster and York at $1,028, so it does not show a meaningful local discount. Count the openings on this house.",
+          "faqs": [
+            {
+              "q": "Does every window in my Bendersville house need the same installation?",
+              "a": "A sound frame may take an insert at your Bendersville house. A deteriorated sill may call for a full-frame scope."
+            },
+            {
+              "q": "How is window replacement priced in Bendersville?",
+              "a": "The count, size, and condition of the openings at your Bendersville house help decide the scope window by window."
+            }
+          ]
+        },
+        "gutters": {
+          "answer": "The ACS estimates 147 single-family detached units for Bendersville, PA. That accounts for about 65% of Bendersville’s estimated 227 units. Map roof runoff on your Bendersville property. Follow that drainage to its exit from the Bendersville lot.",
+          "priceNote": "Angi, gutter installation in Philadelphia, updated July 8, 2026: about $5 to $36 per linear foot, aluminum about $7 to $12, and a typical project about $737 to $1,998. Outlet location and fascia condition move a job around inside that band. This is not a local bid.",
+          "faqs": [
+            {
+              "q": "Where should the downspouts at my Bendersville home go?",
+              "a": "Walk the lot at your Bendersville home and look for a path that carries runoff clear of the foundation."
+            },
+            {
+              "q": "What changes the cost of gutters in Bendersville?",
+              "a": "Measure the gutter runs at the Bendersville house and identify every outlet. Fascia repairs and difficult access add work."
+            }
+          ]
+        },
+        "gutter-guards": {
+          "answer": "The ACS estimates 44 single-family attached homes for Bendersville, PA. That is about 19% of Bendersville’s estimated 227 units. The detached count for Bendersville is estimated at 147, or roughly 65%. Check which outlets on a Bendersville house are yours. Arrange access for cleaning those Bendersville gutters before covering them.",
+          "priceNote": "The same Angi Philadelphia gutter guide, updated July 8, 2026, lists gutter protection around $4 to $11 per linear foot. A cover does not mean the gutter never needs a look, and it is the wrong first step when the trough or the fascia has already failed.",
+          "faqs": [
+            {
+              "q": "What should I check before adding gutter protection in Bendersville?",
+              "a": "Look inside the gutters at your Bendersville house to see whether needles, leaves, or shingle grit are clogging the outlets."
+            },
+            {
+              "q": "What affects the cost of gutter protection in Bendersville?",
+              "a": "The length and profile of each gutter on your Bendersville house affect the fit. Repair loose gutters before covering them."
+            }
+          ]
+        }
+      }
+    },
+    "chambersburg-pa": {
+      "answer": "The ACS estimates 10,329 housing units in Chambersburg, PA, with a margin of error of 453 units. In Chambersburg, the estimated median building year is 1963. For Chambersburg, approximately 2,445 units date to 1939 or earlier. The estimated Chambersburg stock includes about 4,038 detached houses (39%) and 2,942 attached single-family homes (28%).",
+      "riskLead": "",
+      "localSections": [
+        {
+          "heading": "Weather records near Chambersburg",
+          "paragraphs": [
+            "Falling Spring and the Conococheague Creek run through Chambersburg, and low streets along those corridors have a documented flood history that higher wards toward I-81 do not share. This page does not assign depths. After high water or a severe thunderstorm, photograph your own roof edge, siding splash line, and any new indoor stain from the ground."
+          ]
+        },
+        {
+          "heading": "Permit and property checks in Chambersburg",
+          "paragraphs": [
+            "The Borough of Chambersburg is the municipality for addresses inside the borough. Contact the borough's codes office before changing roof structure, exterior walls, or window and door openings, and ask whether the property falls in a historic district, where visible materials can require added review. A Chambersburg mailing ZIP can extend well outside the borough; use the Franklin County parcel record."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Where can I confirm exterior permit requirements in Chambersburg?",
+          "a": "The Borough of Chambersburg is the municipality for addresses inside the borough. Contact the borough's codes office before changing roof structure, exterior walls, or window and door openings, and ask whether the property falls in a historic district, where visible materials can require added review. A Chambersburg mailing ZIP can extend well outside the borough; use the Franklin County parcel record."
+        }
+      ],
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=16000US4212536",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/4/query?where=GEOID%3D%274212536%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://www.census.gov/geographies/reference-files/2020/geo/relationship-files.html",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.franklincountypa.gov/",
+        "https://www.chambersburgpa.gov/"
+      ],
+      "services": {
+        "roofing": {
+          "answer": "The ACS estimates about 10,329 housing units in Chambersburg, PA. The median year built in Chambersburg is estimated at 1963. In Chambersburg, about 2,445 units date to 1939 or earlier (24%). For Chambersburg, the 10,329-unit estimate has a 453-unit margin of error.",
+          "priceNote": "Published band, not a local bid. Jack Gray, RRO, Pennsylvania Roof Replacement Cost Guide (Roof Observations, updated January 11, 2026) puts architectural asphalt near $7.10 per square foot installed on a simple 6/12 pitch, about $12,070 for 1,700 square feet of roof, including that table's tear-off allowance. Three-tab asphalt is near $6.45 per square foot. The guide says complexity can add as much as 30 percent. Angi, Philadelphia shingle costs, updated May 26, 2026, shows project totals about $7,695 to $24,624, typical near $10,773. Slate on that Pennsylvania table starts near $24 per square foot. None of these figures is a Roof & Beyond price.",
+          "faqs": [
+            {
+              "q": "Can I tell how old a roof is from Chambersburg housing figures?",
+              "a": "Look for an installation record for your Chambersburg house. The Census dates the structure itself."
+            },
+            {
+              "q": "For a Chambersburg reroof, what changes the estimate?",
+              "a": "Roof area, the number of layers to remove, and any decking repairs shape the estimate for a Chambersburg house."
+            }
+          ]
+        },
+        "roof-repair": {
+          "answer": "For Chambersburg, PA, the ACS estimates 10,329 housing units. Among those Chambersburg units, about 2,445 were built before 1940. That is roughly 24% of the Chambersburg housing stock. The median building year for Chambersburg is 1963 in the survey.",
+          "priceNote": "A repair is not a percentage of a replacement. The January 11, 2026 Pennsylvania guide prices full roofs (about $6.45 per square foot for 3-tab and about $7.10 for architectural asphalt on a simple 6/12), not one number for a flashing repair. If the field is done, that replacement band is the published context. The visit decides which scope this house is.",
+          "faqs": [
+            {
+              "q": "Where should I look first for a leak in Chambersburg?",
+              "a": "Photograph where the stain appears inside your Chambersburg home and note whether it shows up during wind-driven rain."
+            },
+            {
+              "q": "What affects roof repair cost in Chambersburg?",
+              "a": "For roof repair in Chambersburg, the scope depends on the entry point and how far water has reached underneath."
+            }
+          ]
+        },
+        "siding": {
+          "answer": "About 4,038 detached single-family homes are estimated in Chambersburg, PA. That is roughly 39% of Chambersburg’s 10,329 housing units. The ACS estimates 2,942 single-family attached homes in Chambersburg, or about 28% of the 10,329 units. If your Chambersburg home shares siding, confirm ownership.",
+          "priceNote": "Angi, vinyl siding in Philadelphia, updated February 25, 2026: about $2 to $9 per square foot installed, and a typical project about $6,277 to $16,986. That is a Philadelphia vinyl band. Brick and stone are not in it. It is not a bid for this house.",
+          "faqs": [
+            {
+              "q": "Can I replace one wall of siding in Chambersburg?",
+              "a": "Ask whether the sound siding at your Chambersburg house can stay and how the installer will finish the adjoining corners."
+            },
+            {
+              "q": "What affects siding cost in Chambersburg?",
+              "a": "The wall area at a Chambersburg home is only part of the scope. Corner trim and repairs to the wall beneath also matter."
+            }
+          ]
+        },
+        "windows": {
+          "answer": "The survey’s 1963 median year built applies to Chambersburg, PA and its estimated 10,329 units. In Chambersburg, approximately 2,445 units were built by 1939, roughly 24%. Check your Chambersburg window openings for framing from later work. For your Chambersburg home, decide which frames can stay.",
+          "priceNote": "Modernize, Window Replacement Cost in Pennsylvania, updated August 27, 2026: about $1,028 per window installed as a statewide average. The same guide's city table only runs from about $1,019 to $1,038, and it lists both Lancaster and York at $1,028, so it does not show a meaningful local discount. Count the openings on this house.",
+          "faqs": [
+            {
+              "q": "Does every window in my Chambersburg house need the same installation?",
+              "a": "A sound frame may take an insert at your Chambersburg house. A deteriorated sill may call for a full-frame scope."
+            },
+            {
+              "q": "How is window replacement priced in Chambersburg?",
+              "a": "The count, size, and condition of the openings at your Chambersburg house help decide the scope window by window."
+            }
+          ]
+        },
+        "gutters": {
+          "answer": "The ACS estimates 4,038 single-family detached units for Chambersburg, PA. That accounts for about 39% of Chambersburg’s estimated 10,329 units. Map roof runoff on your Chambersburg property. Follow that drainage to its exit from the Chambersburg lot.",
+          "priceNote": "Angi, gutter installation in Philadelphia, updated July 8, 2026: about $5 to $36 per linear foot, aluminum about $7 to $12, and a typical project about $737 to $1,998. Outlet location and fascia condition move a job around inside that band. This is not a local bid.",
+          "faqs": [
+            {
+              "q": "Where should the downspouts at my Chambersburg home go?",
+              "a": "Walk the lot at your Chambersburg home and look for a path that carries runoff clear of the foundation."
+            },
+            {
+              "q": "What changes the cost of gutters in Chambersburg?",
+              "a": "Measure the gutter runs at the Chambersburg house and identify every outlet. Fascia repairs and difficult access add work."
+            }
+          ]
+        },
+        "gutter-guards": {
+          "answer": "The ACS estimates 2,942 single-family attached homes for Chambersburg, PA. That is about 28% of Chambersburg’s estimated 10,329 units. The detached count for Chambersburg is estimated at 4,038, or roughly 39%. Check which outlets on a Chambersburg house are yours. Arrange access for cleaning those Chambersburg gutters before covering them.",
+          "priceNote": "The same Angi Philadelphia gutter guide, updated July 8, 2026, lists gutter protection around $4 to $11 per linear foot. A cover does not mean the gutter never needs a look, and it is the wrong first step when the trough or the fascia has already failed.",
+          "faqs": [
+            {
+              "q": "What should I check before adding gutter protection in Chambersburg?",
+              "a": "Look inside the gutters at your Chambersburg house to see whether needles, leaves, or shingle grit are clogging the outlets."
+            },
+            {
+              "q": "What affects the cost of gutter protection in Chambersburg?",
+              "a": "The length and profile of each gutter on your Chambersburg house affect the fit. Repair loose gutters before covering them."
+            }
+          ]
+        }
+      }
+    },
+    "waynesboro-pa": {
+      "answer": "The ACS estimates 4,953 housing units in Waynesboro, PA, with a margin of error of 339 units. In Waynesboro, the estimated median building year is 1956. For Waynesboro, approximately 1,794 units date to 1939 or earlier. The estimated Waynesboro stock includes about 2,348 detached houses (47%) and 904 attached single-family homes (18%).",
+      "riskLead": "",
+      "localSections": [
+        {
+          "heading": "Weather records near Waynesboro",
+          "paragraphs": [
+            "East Branch Antietam Creek and related low ground cut through Waynesboro, while South Mountain rises just east of the borough. Low streets along the creek stay wet longer after heavy rain than higher blocks toward the mountain. This page does not assign flood depths. After a storm, photograph your own roof edge and overflow marks from the ground."
+          ]
+        },
+        {
+          "heading": "Permit and property checks in Waynesboro",
+          "paragraphs": [
+            "The Borough of Waynesboro is the municipality for addresses inside the borough. Confirm permit requirements with the borough before changing roof structure, siding, or window and door openings. A 17268 mailing address can extend into Washington Township and other nearby land; use the parcel record, not the postal name."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Where can I confirm exterior permit requirements in Waynesboro?",
+          "a": "The Borough of Waynesboro is the municipality for addresses inside the borough. Confirm permit requirements with the borough before changing roof structure, siding, or window and door openings. A 17268 mailing address can extend into Washington Township and other nearby land; use the parcel record, not the postal name."
+        }
+      ],
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=16000US4281824",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/4/query?where=GEOID%3D%274281824%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://www.census.gov/geographies/reference-files/2020/geo/relationship-files.html",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.franklincountypa.gov/",
+        "https://www.waynesboropa.org/"
+      ],
+      "services": {
+        "roofing": {
+          "answer": "The ACS estimates about 4,953 housing units in Waynesboro, PA. The median year built in Waynesboro is estimated at 1956. In Waynesboro, about 1,794 units date to 1939 or earlier (36%). For Waynesboro, the 4,953-unit estimate has a 339-unit margin of error.",
+          "priceNote": "Published band, not a local bid. Jack Gray, RRO, Pennsylvania Roof Replacement Cost Guide (Roof Observations, updated January 11, 2026) puts architectural asphalt near $7.10 per square foot installed on a simple 6/12 pitch, about $12,070 for 1,700 square feet of roof, including that table's tear-off allowance. Three-tab asphalt is near $6.45 per square foot. The guide says complexity can add as much as 30 percent. Angi, Philadelphia shingle costs, updated May 26, 2026, shows project totals about $7,695 to $24,624, typical near $10,773. Slate on that Pennsylvania table starts near $24 per square foot. None of these figures is a Roof & Beyond price.",
+          "faqs": [
+            {
+              "q": "Can I tell how old a roof is from Waynesboro housing figures?",
+              "a": "Look for an installation record for your Waynesboro house. The Census dates the structure itself."
+            },
+            {
+              "q": "For a Waynesboro reroof, what changes the estimate?",
+              "a": "Roof area, the number of layers to remove, and any decking repairs shape the estimate for a Waynesboro house."
+            }
+          ]
+        },
+        "roof-repair": {
+          "answer": "For Waynesboro, PA, the ACS estimates 4,953 housing units. Among those Waynesboro units, about 1,794 were built before 1940. That is roughly 36% of the Waynesboro housing stock. The median building year for Waynesboro is 1956 in the survey.",
+          "priceNote": "A repair is not a percentage of a replacement. The January 11, 2026 Pennsylvania guide prices full roofs (about $6.45 per square foot for 3-tab and about $7.10 for architectural asphalt on a simple 6/12), not one number for a flashing repair. If the field is done, that replacement band is the published context. The visit decides which scope this house is.",
+          "faqs": [
+            {
+              "q": "Where should I look first for a leak in Waynesboro?",
+              "a": "Photograph where the stain appears inside your Waynesboro home and note whether it shows up during wind-driven rain."
+            },
+            {
+              "q": "What affects roof repair cost in Waynesboro?",
+              "a": "For roof repair in Waynesboro, the scope depends on the entry point and how far water has reached underneath."
+            }
+          ]
+        },
+        "siding": {
+          "answer": "About 2,348 detached single-family homes are estimated in Waynesboro, PA. That is roughly 47% of Waynesboro’s 4,953 housing units. The ACS estimates 904 single-family attached homes in Waynesboro, or about 18% of the 4,953 units. If your Waynesboro home shares siding, confirm ownership.",
+          "priceNote": "Angi, vinyl siding in Philadelphia, updated February 25, 2026: about $2 to $9 per square foot installed, and a typical project about $6,277 to $16,986. That is a Philadelphia vinyl band. Brick and stone are not in it. It is not a bid for this house.",
+          "faqs": [
+            {
+              "q": "Can I replace one wall of siding in Waynesboro?",
+              "a": "Ask whether the sound siding at your Waynesboro house can stay and how the installer will finish the adjoining corners."
+            },
+            {
+              "q": "What affects siding cost in Waynesboro?",
+              "a": "The wall area at a Waynesboro home is only part of the scope. Corner trim and repairs to the wall beneath also matter."
+            }
+          ]
+        },
+        "windows": {
+          "answer": "The survey’s 1956 median year built applies to Waynesboro, PA and its estimated 4,953 units. In Waynesboro, approximately 1,794 units were built by 1939, roughly 36%. Check your Waynesboro window openings for framing from later work. For your Waynesboro home, decide which frames can stay.",
+          "priceNote": "Modernize, Window Replacement Cost in Pennsylvania, updated August 27, 2026: about $1,028 per window installed as a statewide average. The same guide's city table only runs from about $1,019 to $1,038, and it lists both Lancaster and York at $1,028, so it does not show a meaningful local discount. Count the openings on this house.",
+          "faqs": [
+            {
+              "q": "Does every window in my Waynesboro house need the same installation?",
+              "a": "A sound frame may take an insert at your Waynesboro house. A deteriorated sill may call for a full-frame scope."
+            },
+            {
+              "q": "How is window replacement priced in Waynesboro?",
+              "a": "The count, size, and condition of the openings at your Waynesboro house help decide the scope window by window."
+            }
+          ]
+        },
+        "gutters": {
+          "answer": "The ACS estimates 2,348 single-family detached units for Waynesboro, PA. That accounts for about 47% of Waynesboro’s estimated 4,953 units. Map roof runoff on your Waynesboro property. Follow that drainage to its exit from the Waynesboro lot.",
+          "priceNote": "Angi, gutter installation in Philadelphia, updated July 8, 2026: about $5 to $36 per linear foot, aluminum about $7 to $12, and a typical project about $737 to $1,998. Outlet location and fascia condition move a job around inside that band. This is not a local bid.",
+          "faqs": [
+            {
+              "q": "Where should the downspouts at my Waynesboro home go?",
+              "a": "Walk the lot at your Waynesboro home and look for a path that carries runoff clear of the foundation."
+            },
+            {
+              "q": "What changes the cost of gutters in Waynesboro?",
+              "a": "Measure the gutter runs at the Waynesboro house and identify every outlet. Fascia repairs and difficult access add work."
+            }
+          ]
+        },
+        "gutter-guards": {
+          "answer": "The ACS estimates 904 single-family attached homes for Waynesboro, PA. That is about 18% of Waynesboro’s estimated 4,953 units. The detached count for Waynesboro is estimated at 2,348, or roughly 47%. Check which outlets on a Waynesboro house are yours. Arrange access for cleaning those Waynesboro gutters before covering them.",
+          "priceNote": "The same Angi Philadelphia gutter guide, updated July 8, 2026, lists gutter protection around $4 to $11 per linear foot. A cover does not mean the gutter never needs a look, and it is the wrong first step when the trough or the fascia has already failed.",
+          "faqs": [
+            {
+              "q": "What should I check before adding gutter protection in Waynesboro?",
+              "a": "Look inside the gutters at your Waynesboro house to see whether needles, leaves, or shingle grit are clogging the outlets."
+            },
+            {
+              "q": "What affects the cost of gutter protection in Waynesboro?",
+              "a": "The length and profile of each gutter on your Waynesboro house affect the fit. Repair loose gutters before covering them."
+            }
+          ]
+        }
+      }
+    },
+    "greencastle-pa": {
+      "answer": "The ACS estimates 1,959 housing units in Greencastle, PA, with a margin of error of 182 units. In Greencastle, the estimated median building year is 1968. For Greencastle, approximately 546 units date to 1939 or earlier. The estimated Greencastle stock includes about 1,183 detached houses (60%) and 165 attached single-family homes (8%).",
+      "riskLead": "",
+      "localSections": [
+        {
+          "heading": "Weather records near Greencastle",
+          "paragraphs": [
+            "Greencastle sits near the Maryland line on US 11, with later growth toward the I-81 interchange. Low ground and tributaries toward the Conococheague stay wet longer after heavy rain than the higher streets around the square. This page does not assign flood depths. After a storm, photograph your own roof edge and discharge points from the ground."
+          ]
+        },
+        {
+          "heading": "Permit and property checks in Greencastle",
+          "paragraphs": [
+            "The Borough of Greencastle is the municipality for houses inside the borough. Ask the borough about permits before changing roof structure, visible wall materials, or window and door openings. A Greencastle mailing address can fall in Antrim Township or elsewhere along US 11; use the parcel jurisdiction."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Where can I confirm exterior permit requirements in Greencastle?",
+          "a": "The Borough of Greencastle is the municipality for houses inside the borough. Ask the borough about permits before changing roof structure, visible wall materials, or window and door openings. A Greencastle mailing address can fall in Antrim Township or elsewhere along US 11; use the parcel jurisdiction."
+        }
+      ],
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=16000US4230896",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/4/query?where=GEOID%3D%274230896%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://www.census.gov/geographies/reference-files/2020/geo/relationship-files.html",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.franklincountypa.gov/"
+      ],
+      "services": {
+        "roofing": {
+          "answer": "The ACS estimates about 1,959 housing units in Greencastle, PA. The median year built in Greencastle is estimated at 1968. In Greencastle, about 546 units date to 1939 or earlier (28%). For Greencastle, the 1,959-unit estimate has a 182-unit margin of error.",
+          "priceNote": "Published band, not a local bid. Jack Gray, RRO, Pennsylvania Roof Replacement Cost Guide (Roof Observations, updated January 11, 2026) puts architectural asphalt near $7.10 per square foot installed on a simple 6/12 pitch, about $12,070 for 1,700 square feet of roof, including that table's tear-off allowance. Three-tab asphalt is near $6.45 per square foot. The guide says complexity can add as much as 30 percent. Angi, Philadelphia shingle costs, updated May 26, 2026, shows project totals about $7,695 to $24,624, typical near $10,773. Slate on that Pennsylvania table starts near $24 per square foot. None of these figures is a Roof & Beyond price.",
+          "faqs": [
+            {
+              "q": "Can I tell how old a roof is from Greencastle housing figures?",
+              "a": "Look for an installation record for your Greencastle house. The Census dates the structure itself."
+            },
+            {
+              "q": "For a Greencastle reroof, what changes the estimate?",
+              "a": "Roof area, the number of layers to remove, and any decking repairs shape the estimate for a Greencastle house."
+            }
+          ]
+        },
+        "roof-repair": {
+          "answer": "For Greencastle, PA, the ACS estimates 1,959 housing units. Among those Greencastle units, about 546 were built before 1940. That is roughly 28% of the Greencastle housing stock. The median building year for Greencastle is 1968 in the survey.",
+          "priceNote": "A repair is not a percentage of a replacement. The January 11, 2026 Pennsylvania guide prices full roofs (about $6.45 per square foot for 3-tab and about $7.10 for architectural asphalt on a simple 6/12), not one number for a flashing repair. If the field is done, that replacement band is the published context. The visit decides which scope this house is.",
+          "faqs": [
+            {
+              "q": "Where should I look first for a leak in Greencastle?",
+              "a": "Photograph where the stain appears inside your Greencastle home and note whether it shows up during wind-driven rain."
+            },
+            {
+              "q": "What affects roof repair cost in Greencastle?",
+              "a": "For roof repair in Greencastle, the scope depends on the entry point and how far water has reached underneath."
+            }
+          ]
+        },
+        "siding": {
+          "answer": "About 1,183 detached single-family homes are estimated in Greencastle, PA. That is roughly 60% of Greencastle’s 1,959 housing units. The ACS estimates 165 single-family attached homes in Greencastle, or about 8% of the 1,959 units. If your Greencastle home shares siding, confirm ownership.",
+          "priceNote": "Angi, vinyl siding in Philadelphia, updated February 25, 2026: about $2 to $9 per square foot installed, and a typical project about $6,277 to $16,986. That is a Philadelphia vinyl band. Brick and stone are not in it. It is not a bid for this house.",
+          "faqs": [
+            {
+              "q": "Can I replace one wall of siding in Greencastle?",
+              "a": "Ask whether the sound siding at your Greencastle house can stay and how the installer will finish the adjoining corners."
+            },
+            {
+              "q": "What affects siding cost in Greencastle?",
+              "a": "The wall area at a Greencastle home is only part of the scope. Corner trim and repairs to the wall beneath also matter."
+            }
+          ]
+        },
+        "windows": {
+          "answer": "The survey’s 1968 median year built applies to Greencastle, PA and its estimated 1,959 units. In Greencastle, approximately 546 units were built by 1939, roughly 28%. Check your Greencastle window openings for framing from later work. For your Greencastle home, decide which frames can stay.",
+          "priceNote": "Modernize, Window Replacement Cost in Pennsylvania, updated August 27, 2026: about $1,028 per window installed as a statewide average. The same guide's city table only runs from about $1,019 to $1,038, and it lists both Lancaster and York at $1,028, so it does not show a meaningful local discount. Count the openings on this house.",
+          "faqs": [
+            {
+              "q": "Does every window in my Greencastle house need the same installation?",
+              "a": "A sound frame may take an insert at your Greencastle house. A deteriorated sill may call for a full-frame scope."
+            },
+            {
+              "q": "How is window replacement priced in Greencastle?",
+              "a": "The count, size, and condition of the openings at your Greencastle house help decide the scope window by window."
+            }
+          ]
+        },
+        "gutters": {
+          "answer": "The ACS estimates 1,183 single-family detached units for Greencastle, PA. That accounts for about 60% of Greencastle’s estimated 1,959 units. Map roof runoff on your Greencastle property. Follow that drainage to its exit from the Greencastle lot.",
+          "priceNote": "Angi, gutter installation in Philadelphia, updated July 8, 2026: about $5 to $36 per linear foot, aluminum about $7 to $12, and a typical project about $737 to $1,998. Outlet location and fascia condition move a job around inside that band. This is not a local bid.",
+          "faqs": [
+            {
+              "q": "Where should the downspouts at my Greencastle home go?",
+              "a": "Walk the lot at your Greencastle home and look for a path that carries runoff clear of the foundation."
+            },
+            {
+              "q": "What changes the cost of gutters in Greencastle?",
+              "a": "Measure the gutter runs at the Greencastle house and identify every outlet. Fascia repairs and difficult access add work."
+            }
+          ]
+        },
+        "gutter-guards": {
+          "answer": "The ACS estimates 165 single-family attached homes for Greencastle, PA. That is about 8% of Greencastle’s estimated 1,959 units. The detached count for Greencastle is estimated at 1,183, or roughly 60%. Check which outlets on a Greencastle house are yours. Arrange access for cleaning those Greencastle gutters before covering them.",
+          "priceNote": "The same Angi Philadelphia gutter guide, updated July 8, 2026, lists gutter protection around $4 to $11 per linear foot. A cover does not mean the gutter never needs a look, and it is the wrong first step when the trough or the fascia has already failed.",
+          "faqs": [
+            {
+              "q": "What should I check before adding gutter protection in Greencastle?",
+              "a": "Look inside the gutters at your Greencastle house to see whether needles, leaves, or shingle grit are clogging the outlets."
+            },
+            {
+              "q": "What affects the cost of gutter protection in Greencastle?",
+              "a": "The length and profile of each gutter on your Greencastle house affect the fit. Repair loose gutters before covering them."
+            }
+          ]
+        }
+      }
+    },
+    "mercersburg-pa": {
+      "answer": "The ACS estimates 859 housing units in Mercersburg, PA, with a margin of error of 147 units. In Mercersburg, the estimated median building year is 1942. For Mercersburg, approximately 422 units date to 1939 or earlier. The estimated Mercersburg stock includes about 508 detached houses (59%) and 105 attached single-family homes (12%).",
+      "riskLead": "",
+      "localSections": [
+        {
+          "heading": "Weather records near Mercersburg",
+          "paragraphs": [
+            "Mercersburg sits in a western Franklin cove, with Cove and Licking Creek drainage and mountain weather off the Tuscarora and Cove ridges. Low streets toward the creeks stay wet longer than higher lots in the borough. This page does not assign flood depths. After a storm, photograph your own roof edge and outlets from the ground."
+          ]
+        },
+        {
+          "heading": "Permit and property checks in Mercersburg",
+          "paragraphs": [
+            "The Borough of Mercersburg is the municipality for addresses inside the borough. Confirm permit and any historic-review requirements with the borough before changing roof form, visible wall materials, or window and door openings. A 17236 mailing address can extend into surrounding townships in the cove; use the parcel record."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Where can I confirm exterior permit requirements in Mercersburg?",
+          "a": "The Borough of Mercersburg is the municipality for addresses inside the borough. Confirm permit and any historic-review requirements with the borough before changing roof form, visible wall materials, or window and door openings. A 17236 mailing address can extend into surrounding townships in the cove; use the parcel record."
+        }
+      ],
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=16000US4248704",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/4/query?where=GEOID%3D%274248704%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://www.census.gov/geographies/reference-files/2020/geo/relationship-files.html",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.franklincountypa.gov/"
+      ],
+      "services": {
+        "roofing": {
+          "answer": "The ACS estimates about 859 housing units in Mercersburg, PA. The median year built in Mercersburg is estimated at 1942. In Mercersburg, about 422 units date to 1939 or earlier (49%). For Mercersburg, the 859-unit estimate has a 147-unit margin of error.",
+          "priceNote": "Published band, not a local bid. Jack Gray, RRO, Pennsylvania Roof Replacement Cost Guide (Roof Observations, updated January 11, 2026) puts architectural asphalt near $7.10 per square foot installed on a simple 6/12 pitch, about $12,070 for 1,700 square feet of roof, including that table's tear-off allowance. Three-tab asphalt is near $6.45 per square foot. The guide says complexity can add as much as 30 percent. Angi, Philadelphia shingle costs, updated May 26, 2026, shows project totals about $7,695 to $24,624, typical near $10,773. Slate on that Pennsylvania table starts near $24 per square foot. None of these figures is a Roof & Beyond price.",
+          "faqs": [
+            {
+              "q": "Can I tell how old a roof is from Mercersburg housing figures?",
+              "a": "Look for an installation record for your Mercersburg house. The Census dates the structure itself."
+            },
+            {
+              "q": "For a Mercersburg reroof, what changes the estimate?",
+              "a": "Roof area, the number of layers to remove, and any decking repairs shape the estimate for a Mercersburg house."
+            }
+          ]
+        },
+        "roof-repair": {
+          "answer": "For Mercersburg, PA, the ACS estimates 859 housing units. Among those Mercersburg units, about 422 were built before 1940. That is roughly 49% of the Mercersburg housing stock. The median building year for Mercersburg is 1942 in the survey.",
+          "priceNote": "A repair is not a percentage of a replacement. The January 11, 2026 Pennsylvania guide prices full roofs (about $6.45 per square foot for 3-tab and about $7.10 for architectural asphalt on a simple 6/12), not one number for a flashing repair. If the field is done, that replacement band is the published context. The visit decides which scope this house is.",
+          "faqs": [
+            {
+              "q": "Where should I look first for a leak in Mercersburg?",
+              "a": "Photograph where the stain appears inside your Mercersburg home and note whether it shows up during wind-driven rain."
+            },
+            {
+              "q": "What affects roof repair cost in Mercersburg?",
+              "a": "For roof repair in Mercersburg, the scope depends on the entry point and how far water has reached underneath."
+            }
+          ]
+        },
+        "siding": {
+          "answer": "About 508 detached single-family homes are estimated in Mercersburg, PA. That is roughly 59% of Mercersburg’s 859 housing units. The ACS estimates 105 single-family attached homes in Mercersburg, or about 12% of the 859 units. If your Mercersburg home shares siding, confirm ownership.",
+          "priceNote": "Angi, vinyl siding in Philadelphia, updated February 25, 2026: about $2 to $9 per square foot installed, and a typical project about $6,277 to $16,986. That is a Philadelphia vinyl band. Brick and stone are not in it. It is not a bid for this house.",
+          "faqs": [
+            {
+              "q": "Can I replace one wall of siding in Mercersburg?",
+              "a": "Ask whether the sound siding at your Mercersburg house can stay and how the installer will finish the adjoining corners."
+            },
+            {
+              "q": "What affects siding cost in Mercersburg?",
+              "a": "The wall area at a Mercersburg home is only part of the scope. Corner trim and repairs to the wall beneath also matter."
+            }
+          ]
+        },
+        "windows": {
+          "answer": "The survey’s 1942 median year built applies to Mercersburg, PA and its estimated 859 units. In Mercersburg, approximately 422 units were built by 1939, roughly 49%. Check your Mercersburg window openings for framing from later work. For your Mercersburg home, decide which frames can stay.",
+          "priceNote": "Modernize, Window Replacement Cost in Pennsylvania, updated August 27, 2026: about $1,028 per window installed as a statewide average. The same guide's city table only runs from about $1,019 to $1,038, and it lists both Lancaster and York at $1,028, so it does not show a meaningful local discount. Count the openings on this house.",
+          "faqs": [
+            {
+              "q": "Does every window in my Mercersburg house need the same installation?",
+              "a": "A sound frame may take an insert at your Mercersburg house. A deteriorated sill may call for a full-frame scope."
+            },
+            {
+              "q": "How is window replacement priced in Mercersburg?",
+              "a": "The count, size, and condition of the openings at your Mercersburg house help decide the scope window by window."
+            }
+          ]
+        },
+        "gutters": {
+          "answer": "The ACS estimates 508 single-family detached units for Mercersburg, PA. That accounts for about 59% of Mercersburg’s estimated 859 units. Map roof runoff on your Mercersburg property. Follow that drainage to its exit from the Mercersburg lot.",
+          "priceNote": "Angi, gutter installation in Philadelphia, updated July 8, 2026: about $5 to $36 per linear foot, aluminum about $7 to $12, and a typical project about $737 to $1,998. Outlet location and fascia condition move a job around inside that band. This is not a local bid.",
+          "faqs": [
+            {
+              "q": "Where should the downspouts at my Mercersburg home go?",
+              "a": "Walk the lot at your Mercersburg home and look for a path that carries runoff clear of the foundation."
+            },
+            {
+              "q": "What changes the cost of gutters in Mercersburg?",
+              "a": "Measure the gutter runs at the Mercersburg house and identify every outlet. Fascia repairs and difficult access add work."
+            }
+          ]
+        },
+        "gutter-guards": {
+          "answer": "The ACS estimates 105 single-family attached homes for Mercersburg, PA. That is about 12% of Mercersburg’s estimated 859 units. The detached count for Mercersburg is estimated at 508, or roughly 59%. Check which outlets on a Mercersburg house are yours. Arrange access for cleaning those Mercersburg gutters before covering them.",
+          "priceNote": "The same Angi Philadelphia gutter guide, updated July 8, 2026, lists gutter protection around $4 to $11 per linear foot. A cover does not mean the gutter never needs a look, and it is the wrong first step when the trough or the fascia has already failed.",
+          "faqs": [
+            {
+              "q": "What should I check before adding gutter protection in Mercersburg?",
+              "a": "Look inside the gutters at your Mercersburg house to see whether needles, leaves, or shingle grit are clogging the outlets."
+            },
+            {
+              "q": "What affects the cost of gutter protection in Mercersburg?",
+              "a": "The length and profile of each gutter on your Mercersburg house affect the fit. Repair loose gutters before covering them."
+            }
+          ]
+        }
+      }
+    },
+    "fayetteville-pa": {
+      "answer": "The ACS estimates 1,343 housing units in Fayetteville, PA, with a margin of error of 272 units. In Fayetteville, the estimated median building year is 1962. For Fayetteville, approximately 175 units date to 1939 or earlier. The estimated Fayetteville stock includes about 1,219 detached houses (91%) and 0 attached single-family homes (0%).",
+      "riskLead": "",
+      "localSections": [
+        {
+          "heading": "Weather records near Fayetteville",
+          "paragraphs": [
+            "Fayetteville stretches along US 30 east of Chambersburg, toward South Mountain. Mountain drainage and roadside ditches move water along the highway corridor after heavy rain, while some side streets sit slightly higher. This page does not assign flood depths. After a storm, photograph your own roof edge and where runoff leaves the lot."
+          ]
+        },
+        {
+          "heading": "Permit and property checks in Fayetteville",
+          "paragraphs": [
+            "Fayetteville is a census community, not a borough. Greene Township is the municipality for most addresses in this Census place. Confirm permit requirements with the township before changing roof structure, siding, or window and door openings. A 17222 mailing address can also fall outside the Census community; use the parcel record for the township or borough that actually governs the lot."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Where can I confirm exterior permit requirements in Fayetteville?",
+          "a": "Fayetteville is a census community, not a borough. Greene Township is the municipality for most addresses in this Census place. Confirm permit requirements with the township before changing roof structure, siding, or window and door openings. A 17222 mailing address can also fall outside the Census community; use the parcel record for the township or borough that actually governs the lot."
+        }
+      ],
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=16000US4225464",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/5/query?where=GEOID%3D%274225464%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://www.census.gov/geographies/reference-files/2020/geo/relationship-files.html",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.franklincountypa.gov/"
+      ],
+      "services": {
+        "roofing": {
+          "answer": "The ACS estimates about 1,343 housing units in Fayetteville, PA. The median year built in Fayetteville is estimated at 1962. In Fayetteville, about 175 units date to 1939 or earlier (13%). For Fayetteville, the 1,343-unit estimate has a 272-unit margin of error.",
+          "priceNote": "Published band, not a local bid. Jack Gray, RRO, Pennsylvania Roof Replacement Cost Guide (Roof Observations, updated January 11, 2026) puts architectural asphalt near $7.10 per square foot installed on a simple 6/12 pitch, about $12,070 for 1,700 square feet of roof, including that table's tear-off allowance. Three-tab asphalt is near $6.45 per square foot. The guide says complexity can add as much as 30 percent. Angi, Philadelphia shingle costs, updated May 26, 2026, shows project totals about $7,695 to $24,624, typical near $10,773. Slate on that Pennsylvania table starts near $24 per square foot. None of these figures is a Roof & Beyond price.",
+          "faqs": [
+            {
+              "q": "Can I tell how old a roof is from Fayetteville housing figures?",
+              "a": "Look for an installation record for your Fayetteville house. The Census dates the structure itself."
+            },
+            {
+              "q": "For a Fayetteville reroof, what changes the estimate?",
+              "a": "Roof area, the number of layers to remove, and any decking repairs shape the estimate for a Fayetteville house."
+            }
+          ]
+        },
+        "roof-repair": {
+          "answer": "For Fayetteville, PA, the ACS estimates 1,343 housing units. Among those Fayetteville units, about 175 were built before 1940. That is roughly 13% of the Fayetteville housing stock. The median building year for Fayetteville is 1962 in the survey.",
+          "priceNote": "A repair is not a percentage of a replacement. The January 11, 2026 Pennsylvania guide prices full roofs (about $6.45 per square foot for 3-tab and about $7.10 for architectural asphalt on a simple 6/12), not one number for a flashing repair. If the field is done, that replacement band is the published context. The visit decides which scope this house is.",
+          "faqs": [
+            {
+              "q": "Where should I look first for a leak in Fayetteville?",
+              "a": "Photograph where the stain appears inside your Fayetteville home and note whether it shows up during wind-driven rain."
+            },
+            {
+              "q": "What affects roof repair cost in Fayetteville?",
+              "a": "For roof repair in Fayetteville, the scope depends on the entry point and how far water has reached underneath."
+            }
+          ]
+        },
+        "siding": {
+          "answer": "About 1,219 detached single-family homes are estimated in Fayetteville, PA. That is roughly 91% of Fayetteville’s 1,343 housing units. The ACS estimates 0 single-family attached homes in Fayetteville, or about 0% of the 1,343 units. If your Fayetteville home shares siding, confirm ownership.",
+          "priceNote": "Angi, vinyl siding in Philadelphia, updated February 25, 2026: about $2 to $9 per square foot installed, and a typical project about $6,277 to $16,986. That is a Philadelphia vinyl band. Brick and stone are not in it. It is not a bid for this house.",
+          "faqs": [
+            {
+              "q": "Can I replace one wall of siding in Fayetteville?",
+              "a": "Ask whether the sound siding at your Fayetteville house can stay and how the installer will finish the adjoining corners."
+            },
+            {
+              "q": "What affects siding cost in Fayetteville?",
+              "a": "The wall area at a Fayetteville home is only part of the scope. Corner trim and repairs to the wall beneath also matter."
+            }
+          ]
+        },
+        "windows": {
+          "answer": "The survey’s 1962 median year built applies to Fayetteville, PA and its estimated 1,343 units. In Fayetteville, approximately 175 units were built by 1939, roughly 13%. Check your Fayetteville window openings for framing from later work. For your Fayetteville home, decide which frames can stay.",
+          "priceNote": "Modernize, Window Replacement Cost in Pennsylvania, updated August 27, 2026: about $1,028 per window installed as a statewide average. The same guide's city table only runs from about $1,019 to $1,038, and it lists both Lancaster and York at $1,028, so it does not show a meaningful local discount. Count the openings on this house.",
+          "faqs": [
+            {
+              "q": "Does every window in my Fayetteville house need the same installation?",
+              "a": "A sound frame may take an insert at your Fayetteville house. A deteriorated sill may call for a full-frame scope."
+            },
+            {
+              "q": "How is window replacement priced in Fayetteville?",
+              "a": "The count, size, and condition of the openings at your Fayetteville house help decide the scope window by window."
+            }
+          ]
+        },
+        "gutters": {
+          "answer": "The ACS estimates 1,219 single-family detached units for Fayetteville, PA. That accounts for about 91% of Fayetteville’s estimated 1,343 units. Map roof runoff on your Fayetteville property. Follow that drainage to its exit from the Fayetteville lot.",
+          "priceNote": "Angi, gutter installation in Philadelphia, updated July 8, 2026: about $5 to $36 per linear foot, aluminum about $7 to $12, and a typical project about $737 to $1,998. Outlet location and fascia condition move a job around inside that band. This is not a local bid.",
+          "faqs": [
+            {
+              "q": "Where should the downspouts at my Fayetteville home go?",
+              "a": "Walk the lot at your Fayetteville home and look for a path that carries runoff clear of the foundation."
+            },
+            {
+              "q": "What changes the cost of gutters in Fayetteville?",
+              "a": "Measure the gutter runs at the Fayetteville house and identify every outlet. Fascia repairs and difficult access add work."
+            }
+          ]
+        },
+        "gutter-guards": {
+          "answer": "The ACS estimates 0 single-family attached homes for Fayetteville, PA. That is about 0% of Fayetteville’s estimated 1,343 units. The detached count for Fayetteville is estimated at 1,219, or roughly 91%. Check which outlets on a Fayetteville house are yours. Arrange access for cleaning those Fayetteville gutters before covering them.",
+          "priceNote": "The same Angi Philadelphia gutter guide, updated July 8, 2026, lists gutter protection around $4 to $11 per linear foot. A cover does not mean the gutter never needs a look, and it is the wrong first step when the trough or the fascia has already failed.",
+          "faqs": [
+            {
+              "q": "What should I check before adding gutter protection in Fayetteville?",
+              "a": "Look inside the gutters at your Fayetteville house to see whether needles, leaves, or shingle grit are clogging the outlets."
+            },
+            {
+              "q": "What affects the cost of gutter protection in Fayetteville?",
+              "a": "The length and profile of each gutter on your Fayetteville house affect the fit. Repair loose gutters before covering them."
+            }
+          ]
+        }
+      }
+    },
+    "lebanon-pa": {
+      "answer": "The ACS estimates 11,685 housing units in Lebanon, PA, with a margin of error of 523 units. In Lebanon, the estimated median building year is 1947. For Lebanon, approximately 4,667 units date to 1939 or earlier. The estimated Lebanon stock includes about 3,740 detached houses (32%) and 3,933 attached single-family homes (34%).",
+      "riskLead": "",
+      "localSections": [
+        {
+          "heading": "Weather records near Lebanon",
+          "paragraphs": [
+            "The Quittapahilla Creek and remnants of the Union Canal corridor run through Lebanon. Low streets along that drainage stay wet longer after heavy rain than higher blocks in later wards. This page does not assign flood depths. After a storm, photograph your own roof edge, party-wall flashing, and any new indoor stain from the ground."
+          ]
+        },
+        {
+          "heading": "Permit and property checks in Lebanon",
+          "paragraphs": [
+            "The City of Lebanon is the municipality for addresses inside the city line. Contact the city's building office before changing roof structure, exterior walls, or window and door openings, and ask whether any local historic review applies to the property. The 17042 mailing ZIP is also used in nearby boroughs such as Cleona; use the parcel record, not the postal name, to confirm the city versus a neighboring municipality."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Where can I confirm exterior permit requirements in Lebanon?",
+          "a": "The City of Lebanon is the municipality for addresses inside the city line. Contact the city's building office before changing roof structure, exterior walls, or window and door openings, and ask whether any local historic review applies to the property. The 17042 mailing ZIP is also used in nearby boroughs such as Cleona; use the parcel record, not the postal name, to confirm the city versus a neighboring municipality."
+        }
+      ],
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=16000US4242168",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/4/query?where=GEOID%3D%274242168%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://www.census.gov/geographies/reference-files/2020/geo/relationship-files.html",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.lebanoncountypa.gov/",
+        "https://www.lebanonpa.org/"
+      ],
+      "services": {
+        "roofing": {
+          "answer": "The ACS estimates about 11,685 housing units in Lebanon, PA. The median year built in Lebanon is estimated at 1947. In Lebanon, about 4,667 units date to 1939 or earlier (40%). For Lebanon, the 11,685-unit estimate has a 523-unit margin of error.",
+          "priceNote": "Published band, not a local bid. Jack Gray, RRO, Pennsylvania Roof Replacement Cost Guide (Roof Observations, updated January 11, 2026) puts architectural asphalt near $7.10 per square foot installed on a simple 6/12 pitch, about $12,070 for 1,700 square feet of roof, including that table's tear-off allowance. Three-tab asphalt is near $6.45 per square foot. The guide says complexity can add as much as 30 percent. Angi, Philadelphia shingle costs, updated May 26, 2026, shows project totals about $7,695 to $24,624, typical near $10,773. Slate on that Pennsylvania table starts near $24 per square foot. None of these figures is a Roof & Beyond price.",
+          "faqs": [
+            {
+              "q": "Can I tell how old a roof is from Lebanon housing figures?",
+              "a": "Look for an installation record for your Lebanon house. The Census dates the structure itself."
+            },
+            {
+              "q": "For a Lebanon reroof, what changes the estimate?",
+              "a": "Roof area, the number of layers to remove, and any decking repairs shape the estimate for a Lebanon house."
+            }
+          ]
+        },
+        "roof-repair": {
+          "answer": "For Lebanon, PA, the ACS estimates 11,685 housing units. Among those Lebanon units, about 4,667 were built before 1940. That is roughly 40% of the Lebanon housing stock. The median building year for Lebanon is 1947 in the survey.",
+          "priceNote": "A repair is not a percentage of a replacement. The January 11, 2026 Pennsylvania guide prices full roofs (about $6.45 per square foot for 3-tab and about $7.10 for architectural asphalt on a simple 6/12), not one number for a flashing repair. If the field is done, that replacement band is the published context. The visit decides which scope this house is.",
+          "faqs": [
+            {
+              "q": "Where should I look first for a leak in Lebanon?",
+              "a": "Photograph where the stain appears inside your Lebanon home and note whether it shows up during wind-driven rain."
+            },
+            {
+              "q": "What affects roof repair cost in Lebanon?",
+              "a": "For roof repair in Lebanon, the scope depends on the entry point and how far water has reached underneath."
+            }
+          ]
+        },
+        "siding": {
+          "answer": "About 3,740 detached single-family homes are estimated in Lebanon, PA. That is roughly 32% of Lebanon’s 11,685 housing units. The ACS estimates 3,933 single-family attached homes in Lebanon, or about 34% of the 11,685 units. If your Lebanon home shares siding, confirm ownership.",
+          "priceNote": "Angi, vinyl siding in Philadelphia, updated February 25, 2026: about $2 to $9 per square foot installed, and a typical project about $6,277 to $16,986. That is a Philadelphia vinyl band. Brick and stone are not in it. It is not a bid for this house.",
+          "faqs": [
+            {
+              "q": "Can I replace one wall of siding in Lebanon?",
+              "a": "Ask whether the sound siding at your Lebanon house can stay and how the installer will finish the adjoining corners."
+            },
+            {
+              "q": "What affects siding cost in Lebanon?",
+              "a": "The wall area at a Lebanon home is only part of the scope. Corner trim and repairs to the wall beneath also matter."
+            }
+          ]
+        },
+        "windows": {
+          "answer": "The survey’s 1947 median year built applies to Lebanon, PA and its estimated 11,685 units. In Lebanon, approximately 4,667 units were built by 1939, roughly 40%. Check your Lebanon window openings for framing from later work. For your Lebanon home, decide which frames can stay.",
+          "priceNote": "Modernize, Window Replacement Cost in Pennsylvania, updated August 27, 2026: about $1,028 per window installed as a statewide average. The same guide's city table only runs from about $1,019 to $1,038, and it lists both Lancaster and York at $1,028, so it does not show a meaningful local discount. Count the openings on this house.",
+          "faqs": [
+            {
+              "q": "Does every window in my Lebanon house need the same installation?",
+              "a": "A sound frame may take an insert at your Lebanon house. A deteriorated sill may call for a full-frame scope."
+            },
+            {
+              "q": "How is window replacement priced in Lebanon?",
+              "a": "The count, size, and condition of the openings at your Lebanon house help decide the scope window by window."
+            }
+          ]
+        },
+        "gutters": {
+          "answer": "The ACS estimates 3,740 single-family detached units for Lebanon, PA. That accounts for about 32% of Lebanon’s estimated 11,685 units. Map roof runoff on your Lebanon property. Follow that drainage to its exit from the Lebanon lot.",
+          "priceNote": "Angi, gutter installation in Philadelphia, updated July 8, 2026: about $5 to $36 per linear foot, aluminum about $7 to $12, and a typical project about $737 to $1,998. Outlet location and fascia condition move a job around inside that band. This is not a local bid.",
+          "faqs": [
+            {
+              "q": "Where should the downspouts at my Lebanon home go?",
+              "a": "Walk the lot at your Lebanon home and look for a path that carries runoff clear of the foundation."
+            },
+            {
+              "q": "What changes the cost of gutters in Lebanon?",
+              "a": "Measure the gutter runs at the Lebanon house and identify every outlet. Fascia repairs and difficult access add work."
+            }
+          ]
+        },
+        "gutter-guards": {
+          "answer": "The ACS estimates 3,933 single-family attached homes for Lebanon, PA. That is about 34% of Lebanon’s estimated 11,685 units. The detached count for Lebanon is estimated at 3,740, or roughly 32%. Check which outlets on a Lebanon house are yours. Arrange access for cleaning those Lebanon gutters before covering them.",
+          "priceNote": "The same Angi Philadelphia gutter guide, updated July 8, 2026, lists gutter protection around $4 to $11 per linear foot. A cover does not mean the gutter never needs a look, and it is the wrong first step when the trough or the fascia has already failed.",
+          "faqs": [
+            {
+              "q": "What should I check before adding gutter protection in Lebanon?",
+              "a": "Look inside the gutters at your Lebanon house to see whether needles, leaves, or shingle grit are clogging the outlets."
+            },
+            {
+              "q": "What affects the cost of gutter protection in Lebanon?",
+              "a": "The length and profile of each gutter on your Lebanon house affect the fit. Repair loose gutters before covering them."
+            }
+          ]
+        }
+      }
+    },
+    "palmyra-pa": {
+      "answer": "The ACS estimates 3,086 housing units in Palmyra, PA, with a margin of error of 278 units. In Palmyra, the estimated median building year is 1957. For Palmyra, approximately 828 units date to 1939 or earlier. The estimated Palmyra stock includes about 1,508 detached houses (49%) and 591 attached single-family homes (19%).",
+      "riskLead": "",
+      "localSections": [
+        {
+          "heading": "Weather records near Palmyra",
+          "paragraphs": [
+            "Palmyra sits on US 422 at the western end of Lebanon County, toward Hershey. Some streets drain toward tributaries of the Spring Creek and Quittapahilla system and stay wet longer after heavy rain than higher blocks off Main Street. This page does not assign flood depths. After a storm, photograph your own roof edge and outlets from the ground."
+          ]
+        },
+        {
+          "heading": "Permit and property checks in Palmyra",
+          "paragraphs": [
+            "Palmyra Borough is the municipality for houses inside the borough. Confirm permit requirements with the borough before changing roof structure, siding, or window and door openings. A 17078 mailing address can extend into North Londonderry or South Londonderry Township, and the community sits near the Dauphin County line; use the parcel record for the correct office."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Where can I confirm exterior permit requirements in Palmyra?",
+          "a": "Palmyra Borough is the municipality for houses inside the borough. Confirm permit requirements with the borough before changing roof structure, siding, or window and door openings. A 17078 mailing address can extend into North Londonderry or South Londonderry Township, and the community sits near the Dauphin County line; use the parcel record for the correct office."
+        }
+      ],
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=16000US4257720",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/4/query?where=GEOID%3D%274257720%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://www.census.gov/geographies/reference-files/2020/geo/relationship-files.html",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.lebanoncountypa.gov/"
+      ],
+      "services": {
+        "roofing": {
+          "answer": "The ACS estimates about 3,086 housing units in Palmyra, PA. The median year built in Palmyra is estimated at 1957. In Palmyra, about 828 units date to 1939 or earlier (27%). For Palmyra, the 3,086-unit estimate has a 278-unit margin of error.",
+          "priceNote": "Published band, not a local bid. Jack Gray, RRO, Pennsylvania Roof Replacement Cost Guide (Roof Observations, updated January 11, 2026) puts architectural asphalt near $7.10 per square foot installed on a simple 6/12 pitch, about $12,070 for 1,700 square feet of roof, including that table's tear-off allowance. Three-tab asphalt is near $6.45 per square foot. The guide says complexity can add as much as 30 percent. Angi, Philadelphia shingle costs, updated May 26, 2026, shows project totals about $7,695 to $24,624, typical near $10,773. Slate on that Pennsylvania table starts near $24 per square foot. None of these figures is a Roof & Beyond price.",
+          "faqs": [
+            {
+              "q": "Can I tell how old a roof is from Palmyra housing figures?",
+              "a": "Look for an installation record for your Palmyra house. The Census dates the structure itself."
+            },
+            {
+              "q": "For a Palmyra reroof, what changes the estimate?",
+              "a": "Roof area, the number of layers to remove, and any decking repairs shape the estimate for a Palmyra house."
+            }
+          ]
+        },
+        "roof-repair": {
+          "answer": "For Palmyra, PA, the ACS estimates 3,086 housing units. Among those Palmyra units, about 828 were built before 1940. That is roughly 27% of the Palmyra housing stock. The median building year for Palmyra is 1957 in the survey.",
+          "priceNote": "A repair is not a percentage of a replacement. The January 11, 2026 Pennsylvania guide prices full roofs (about $6.45 per square foot for 3-tab and about $7.10 for architectural asphalt on a simple 6/12), not one number for a flashing repair. If the field is done, that replacement band is the published context. The visit decides which scope this house is.",
+          "faqs": [
+            {
+              "q": "Where should I look first for a leak in Palmyra?",
+              "a": "Photograph where the stain appears inside your Palmyra home and note whether it shows up during wind-driven rain."
+            },
+            {
+              "q": "What affects roof repair cost in Palmyra?",
+              "a": "For roof repair in Palmyra, the scope depends on the entry point and how far water has reached underneath."
+            }
+          ]
+        },
+        "siding": {
+          "answer": "About 1,508 detached single-family homes are estimated in Palmyra, PA. That is roughly 49% of Palmyra’s 3,086 housing units. The ACS estimates 591 single-family attached homes in Palmyra, or about 19% of the 3,086 units. If your Palmyra home shares siding, confirm ownership.",
+          "priceNote": "Angi, vinyl siding in Philadelphia, updated February 25, 2026: about $2 to $9 per square foot installed, and a typical project about $6,277 to $16,986. That is a Philadelphia vinyl band. Brick and stone are not in it. It is not a bid for this house.",
+          "faqs": [
+            {
+              "q": "Can I replace one wall of siding in Palmyra?",
+              "a": "Ask whether the sound siding at your Palmyra house can stay and how the installer will finish the adjoining corners."
+            },
+            {
+              "q": "What affects siding cost in Palmyra?",
+              "a": "The wall area at a Palmyra home is only part of the scope. Corner trim and repairs to the wall beneath also matter."
+            }
+          ]
+        },
+        "windows": {
+          "answer": "The survey’s 1957 median year built applies to Palmyra, PA and its estimated 3,086 units. In Palmyra, approximately 828 units were built by 1939, roughly 27%. Check your Palmyra window openings for framing from later work. For your Palmyra home, decide which frames can stay.",
+          "priceNote": "Modernize, Window Replacement Cost in Pennsylvania, updated August 27, 2026: about $1,028 per window installed as a statewide average. The same guide's city table only runs from about $1,019 to $1,038, and it lists both Lancaster and York at $1,028, so it does not show a meaningful local discount. Count the openings on this house.",
+          "faqs": [
+            {
+              "q": "Does every window in my Palmyra house need the same installation?",
+              "a": "A sound frame may take an insert at your Palmyra house. A deteriorated sill may call for a full-frame scope."
+            },
+            {
+              "q": "How is window replacement priced in Palmyra?",
+              "a": "The count, size, and condition of the openings at your Palmyra house help decide the scope window by window."
+            }
+          ]
+        },
+        "gutters": {
+          "answer": "The ACS estimates 1,508 single-family detached units for Palmyra, PA. That accounts for about 49% of Palmyra’s estimated 3,086 units. Map roof runoff on your Palmyra property. Follow that drainage to its exit from the Palmyra lot.",
+          "priceNote": "Angi, gutter installation in Philadelphia, updated July 8, 2026: about $5 to $36 per linear foot, aluminum about $7 to $12, and a typical project about $737 to $1,998. Outlet location and fascia condition move a job around inside that band. This is not a local bid.",
+          "faqs": [
+            {
+              "q": "Where should the downspouts at my Palmyra home go?",
+              "a": "Walk the lot at your Palmyra home and look for a path that carries runoff clear of the foundation."
+            },
+            {
+              "q": "What changes the cost of gutters in Palmyra?",
+              "a": "Measure the gutter runs at the Palmyra house and identify every outlet. Fascia repairs and difficult access add work."
+            }
+          ]
+        },
+        "gutter-guards": {
+          "answer": "The ACS estimates 591 single-family attached homes for Palmyra, PA. That is about 19% of Palmyra’s estimated 3,086 units. The detached count for Palmyra is estimated at 1,508, or roughly 49%. Check which outlets on a Palmyra house are yours. Arrange access for cleaning those Palmyra gutters before covering them.",
+          "priceNote": "The same Angi Philadelphia gutter guide, updated July 8, 2026, lists gutter protection around $4 to $11 per linear foot. A cover does not mean the gutter never needs a look, and it is the wrong first step when the trough or the fascia has already failed.",
+          "faqs": [
+            {
+              "q": "What should I check before adding gutter protection in Palmyra?",
+              "a": "Look inside the gutters at your Palmyra house to see whether needles, leaves, or shingle grit are clogging the outlets."
+            },
+            {
+              "q": "What affects the cost of gutter protection in Palmyra?",
+              "a": "The length and profile of each gutter on your Palmyra house affect the fit. Repair loose gutters before covering them."
+            }
+          ]
+        }
+      }
+    },
+    "annville-pa": {
+      "answer": "The ACS estimates 1,696 housing units in Annville, PA, with a margin of error of 128 units. In Annville, the estimated median building year is 1959. For Annville, approximately 441 units date to 1939 or earlier. The estimated Annville stock includes about 730 detached houses (43%) and 379 attached single-family homes (22%).",
+      "riskLead": "",
+      "localSections": [
+        {
+          "heading": "Weather records near Annville",
+          "paragraphs": [
+            "The Quittapahilla Creek runs through Annville, and low streets along that corridor stay wet longer after heavy rain than higher blocks toward the campus and US 422. This page does not assign flood depths. After a storm, photograph your own roof edge, siding splash line, and any new indoor stain from the ground."
+          ]
+        },
+        {
+          "heading": "Permit and property checks in Annville",
+          "paragraphs": [
+            "Annville is a census community inside Annville Township. The township, not a borough office, is the municipality to ask about permits before changing roof structure, siding, or window and door openings. A 17003 mailing address can also fall outside the Census community; use the parcel record to confirm the township jurisdiction."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Where can I confirm exterior permit requirements in Annville?",
+          "a": "Annville is a census community inside Annville Township. The township, not a borough office, is the municipality to ask about permits before changing roof structure, siding, or window and door openings. A 17003 mailing address can also fall outside the Census community; use the parcel record to confirm the township jurisdiction."
+        }
+      ],
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=16000US4202608",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/5/query?where=GEOID%3D%274202608%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://www.census.gov/geographies/reference-files/2020/geo/relationship-files.html",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.lebanoncountypa.gov/"
+      ],
+      "services": {
+        "roofing": {
+          "answer": "The ACS estimates about 1,696 housing units in Annville, PA. The median year built in Annville is estimated at 1959. In Annville, about 441 units date to 1939 or earlier (26%). For Annville, the 1,696-unit estimate has a 128-unit margin of error.",
+          "priceNote": "Published band, not a local bid. Jack Gray, RRO, Pennsylvania Roof Replacement Cost Guide (Roof Observations, updated January 11, 2026) puts architectural asphalt near $7.10 per square foot installed on a simple 6/12 pitch, about $12,070 for 1,700 square feet of roof, including that table's tear-off allowance. Three-tab asphalt is near $6.45 per square foot. The guide says complexity can add as much as 30 percent. Angi, Philadelphia shingle costs, updated May 26, 2026, shows project totals about $7,695 to $24,624, typical near $10,773. Slate on that Pennsylvania table starts near $24 per square foot. None of these figures is a Roof & Beyond price.",
+          "faqs": [
+            {
+              "q": "Can I tell how old a roof is from Annville housing figures?",
+              "a": "Look for an installation record for your Annville house. The Census dates the structure itself."
+            },
+            {
+              "q": "For a Annville reroof, what changes the estimate?",
+              "a": "Roof area, the number of layers to remove, and any decking repairs shape the estimate for a Annville house."
+            }
+          ]
+        },
+        "roof-repair": {
+          "answer": "For Annville, PA, the ACS estimates 1,696 housing units. Among those Annville units, about 441 were built before 1940. That is roughly 26% of the Annville housing stock. The median building year for Annville is 1959 in the survey.",
+          "priceNote": "A repair is not a percentage of a replacement. The January 11, 2026 Pennsylvania guide prices full roofs (about $6.45 per square foot for 3-tab and about $7.10 for architectural asphalt on a simple 6/12), not one number for a flashing repair. If the field is done, that replacement band is the published context. The visit decides which scope this house is.",
+          "faqs": [
+            {
+              "q": "Where should I look first for a leak in Annville?",
+              "a": "Photograph where the stain appears inside your Annville home and note whether it shows up during wind-driven rain."
+            },
+            {
+              "q": "What affects roof repair cost in Annville?",
+              "a": "For roof repair in Annville, the scope depends on the entry point and how far water has reached underneath."
+            }
+          ]
+        },
+        "siding": {
+          "answer": "About 730 detached single-family homes are estimated in Annville, PA. That is roughly 43% of Annville’s 1,696 housing units. The ACS estimates 379 single-family attached homes in Annville, or about 22% of the 1,696 units. If your Annville home shares siding, confirm ownership.",
+          "priceNote": "Angi, vinyl siding in Philadelphia, updated February 25, 2026: about $2 to $9 per square foot installed, and a typical project about $6,277 to $16,986. That is a Philadelphia vinyl band. Brick and stone are not in it. It is not a bid for this house.",
+          "faqs": [
+            {
+              "q": "Can I replace one wall of siding in Annville?",
+              "a": "Ask whether the sound siding at your Annville house can stay and how the installer will finish the adjoining corners."
+            },
+            {
+              "q": "What affects siding cost in Annville?",
+              "a": "The wall area at a Annville home is only part of the scope. Corner trim and repairs to the wall beneath also matter."
+            }
+          ]
+        },
+        "windows": {
+          "answer": "The survey’s 1959 median year built applies to Annville, PA and its estimated 1,696 units. In Annville, approximately 441 units were built by 1939, roughly 26%. Check your Annville window openings for framing from later work. For your Annville home, decide which frames can stay.",
+          "priceNote": "Modernize, Window Replacement Cost in Pennsylvania, updated August 27, 2026: about $1,028 per window installed as a statewide average. The same guide's city table only runs from about $1,019 to $1,038, and it lists both Lancaster and York at $1,028, so it does not show a meaningful local discount. Count the openings on this house.",
+          "faqs": [
+            {
+              "q": "Does every window in my Annville house need the same installation?",
+              "a": "A sound frame may take an insert at your Annville house. A deteriorated sill may call for a full-frame scope."
+            },
+            {
+              "q": "How is window replacement priced in Annville?",
+              "a": "The count, size, and condition of the openings at your Annville house help decide the scope window by window."
+            }
+          ]
+        },
+        "gutters": {
+          "answer": "The ACS estimates 730 single-family detached units for Annville, PA. That accounts for about 43% of Annville’s estimated 1,696 units. Map roof runoff on your Annville property. Follow that drainage to its exit from the Annville lot.",
+          "priceNote": "Angi, gutter installation in Philadelphia, updated July 8, 2026: about $5 to $36 per linear foot, aluminum about $7 to $12, and a typical project about $737 to $1,998. Outlet location and fascia condition move a job around inside that band. This is not a local bid.",
+          "faqs": [
+            {
+              "q": "Where should the downspouts at my Annville home go?",
+              "a": "Walk the lot at your Annville home and look for a path that carries runoff clear of the foundation."
+            },
+            {
+              "q": "What changes the cost of gutters in Annville?",
+              "a": "Measure the gutter runs at the Annville house and identify every outlet. Fascia repairs and difficult access add work."
+            }
+          ]
+        },
+        "gutter-guards": {
+          "answer": "The ACS estimates 379 single-family attached homes for Annville, PA. That is about 22% of Annville’s estimated 1,696 units. The detached count for Annville is estimated at 730, or roughly 43%. Check which outlets on a Annville house are yours. Arrange access for cleaning those Annville gutters before covering them.",
+          "priceNote": "The same Angi Philadelphia gutter guide, updated July 8, 2026, lists gutter protection around $4 to $11 per linear foot. A cover does not mean the gutter never needs a look, and it is the wrong first step when the trough or the fascia has already failed.",
+          "faqs": [
+            {
+              "q": "What should I check before adding gutter protection in Annville?",
+              "a": "Look inside the gutters at your Annville house to see whether needles, leaves, or shingle grit are clogging the outlets."
+            },
+            {
+              "q": "What affects the cost of gutter protection in Annville?",
+              "a": "The length and profile of each gutter on your Annville house affect the fit. Repair loose gutters before covering them."
+            }
+          ]
+        }
+      }
+    },
+    "myerstown-pa": {
+      "answer": "The ACS estimates 1,405 housing units in Myerstown, PA, with a margin of error of 147 units. In Myerstown, the estimated median building year is 1942. For Myerstown, approximately 662 units date to 1939 or earlier. The estimated Myerstown stock includes about 631 detached houses (45%) and 430 attached single-family homes (31%).",
+      "riskLead": "",
+      "localSections": [
+        {
+          "heading": "Weather records near Myerstown",
+          "paragraphs": [
+            "Myerstown sits in eastern Lebanon County along US 422, with drainage toward the Tulpehocken system. Low streets stay wet longer after heavy rain than slightly higher blocks in the borough. This page does not assign flood depths. After a storm, photograph your own roof edge and discharge points from the ground."
+          ]
+        },
+        {
+          "heading": "Permit and property checks in Myerstown",
+          "paragraphs": [
+            "Myerstown Borough is the municipality for houses inside the borough. Confirm permit requirements with the borough before changing roof structure, siding, or window and door openings. A 17067 mailing address can extend into Jackson Township and other nearby land; use the parcel record, not the postal name."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Where can I confirm exterior permit requirements in Myerstown?",
+          "a": "Myerstown Borough is the municipality for houses inside the borough. Confirm permit requirements with the borough before changing roof structure, siding, or window and door openings. A 17067 mailing address can extend into Jackson Township and other nearby land; use the parcel record, not the postal name."
+        }
+      ],
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=16000US4252488",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/4/query?where=GEOID%3D%274252488%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://www.census.gov/geographies/reference-files/2020/geo/relationship-files.html",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.lebanoncountypa.gov/"
+      ],
+      "services": {
+        "roofing": {
+          "answer": "The ACS estimates about 1,405 housing units in Myerstown, PA. The median year built in Myerstown is estimated at 1942. In Myerstown, about 662 units date to 1939 or earlier (47%). For Myerstown, the 1,405-unit estimate has a 147-unit margin of error.",
+          "priceNote": "Published band, not a local bid. Jack Gray, RRO, Pennsylvania Roof Replacement Cost Guide (Roof Observations, updated January 11, 2026) puts architectural asphalt near $7.10 per square foot installed on a simple 6/12 pitch, about $12,070 for 1,700 square feet of roof, including that table's tear-off allowance. Three-tab asphalt is near $6.45 per square foot. The guide says complexity can add as much as 30 percent. Angi, Philadelphia shingle costs, updated May 26, 2026, shows project totals about $7,695 to $24,624, typical near $10,773. Slate on that Pennsylvania table starts near $24 per square foot. None of these figures is a Roof & Beyond price.",
+          "faqs": [
+            {
+              "q": "Can I tell how old a roof is from Myerstown housing figures?",
+              "a": "Look for an installation record for your Myerstown house. The Census dates the structure itself."
+            },
+            {
+              "q": "For a Myerstown reroof, what changes the estimate?",
+              "a": "Roof area, the number of layers to remove, and any decking repairs shape the estimate for a Myerstown house."
+            }
+          ]
+        },
+        "roof-repair": {
+          "answer": "For Myerstown, PA, the ACS estimates 1,405 housing units. Among those Myerstown units, about 662 were built before 1940. That is roughly 47% of the Myerstown housing stock. The median building year for Myerstown is 1942 in the survey.",
+          "priceNote": "A repair is not a percentage of a replacement. The January 11, 2026 Pennsylvania guide prices full roofs (about $6.45 per square foot for 3-tab and about $7.10 for architectural asphalt on a simple 6/12), not one number for a flashing repair. If the field is done, that replacement band is the published context. The visit decides which scope this house is.",
+          "faqs": [
+            {
+              "q": "Where should I look first for a leak in Myerstown?",
+              "a": "Photograph where the stain appears inside your Myerstown home and note whether it shows up during wind-driven rain."
+            },
+            {
+              "q": "What affects roof repair cost in Myerstown?",
+              "a": "For roof repair in Myerstown, the scope depends on the entry point and how far water has reached underneath."
+            }
+          ]
+        },
+        "siding": {
+          "answer": "About 631 detached single-family homes are estimated in Myerstown, PA. That is roughly 45% of Myerstown’s 1,405 housing units. The ACS estimates 430 single-family attached homes in Myerstown, or about 31% of the 1,405 units. If your Myerstown home shares siding, confirm ownership.",
+          "priceNote": "Angi, vinyl siding in Philadelphia, updated February 25, 2026: about $2 to $9 per square foot installed, and a typical project about $6,277 to $16,986. That is a Philadelphia vinyl band. Brick and stone are not in it. It is not a bid for this house.",
+          "faqs": [
+            {
+              "q": "Can I replace one wall of siding in Myerstown?",
+              "a": "Ask whether the sound siding at your Myerstown house can stay and how the installer will finish the adjoining corners."
+            },
+            {
+              "q": "What affects siding cost in Myerstown?",
+              "a": "The wall area at a Myerstown home is only part of the scope. Corner trim and repairs to the wall beneath also matter."
+            }
+          ]
+        },
+        "windows": {
+          "answer": "The survey’s 1942 median year built applies to Myerstown, PA and its estimated 1,405 units. In Myerstown, approximately 662 units were built by 1939, roughly 47%. Check your Myerstown window openings for framing from later work. For your Myerstown home, decide which frames can stay.",
+          "priceNote": "Modernize, Window Replacement Cost in Pennsylvania, updated August 27, 2026: about $1,028 per window installed as a statewide average. The same guide's city table only runs from about $1,019 to $1,038, and it lists both Lancaster and York at $1,028, so it does not show a meaningful local discount. Count the openings on this house.",
+          "faqs": [
+            {
+              "q": "Does every window in my Myerstown house need the same installation?",
+              "a": "A sound frame may take an insert at your Myerstown house. A deteriorated sill may call for a full-frame scope."
+            },
+            {
+              "q": "How is window replacement priced in Myerstown?",
+              "a": "The count, size, and condition of the openings at your Myerstown house help decide the scope window by window."
+            }
+          ]
+        },
+        "gutters": {
+          "answer": "The ACS estimates 631 single-family detached units for Myerstown, PA. That accounts for about 45% of Myerstown’s estimated 1,405 units. Map roof runoff on your Myerstown property. Follow that drainage to its exit from the Myerstown lot.",
+          "priceNote": "Angi, gutter installation in Philadelphia, updated July 8, 2026: about $5 to $36 per linear foot, aluminum about $7 to $12, and a typical project about $737 to $1,998. Outlet location and fascia condition move a job around inside that band. This is not a local bid.",
+          "faqs": [
+            {
+              "q": "Where should the downspouts at my Myerstown home go?",
+              "a": "Walk the lot at your Myerstown home and look for a path that carries runoff clear of the foundation."
+            },
+            {
+              "q": "What changes the cost of gutters in Myerstown?",
+              "a": "Measure the gutter runs at the Myerstown house and identify every outlet. Fascia repairs and difficult access add work."
+            }
+          ]
+        },
+        "gutter-guards": {
+          "answer": "The ACS estimates 430 single-family attached homes for Myerstown, PA. That is about 31% of Myerstown’s estimated 1,405 units. The detached count for Myerstown is estimated at 631, or roughly 45%. Check which outlets on a Myerstown house are yours. Arrange access for cleaning those Myerstown gutters before covering them.",
+          "priceNote": "The same Angi Philadelphia gutter guide, updated July 8, 2026, lists gutter protection around $4 to $11 per linear foot. A cover does not mean the gutter never needs a look, and it is the wrong first step when the trough or the fascia has already failed.",
+          "faqs": [
+            {
+              "q": "What should I check before adding gutter protection in Myerstown?",
+              "a": "Look inside the gutters at your Myerstown house to see whether needles, leaves, or shingle grit are clogging the outlets."
+            },
+            {
+              "q": "What affects the cost of gutter protection in Myerstown?",
+              "a": "The length and profile of each gutter on your Myerstown house affect the fit. Repair loose gutters before covering them."
+            }
+          ]
+        }
+      }
+    },
+    "cleona-pa": {
+      "answer": "The ACS estimates 882 housing units in Cleona, PA, with a margin of error of 111 units. In Cleona, the estimated median building year is 1957. For Cleona, approximately 217 units date to 1939 or earlier. The estimated Cleona stock includes about 557 detached houses (63%) and 245 attached single-family homes (28%).",
+      "riskLead": "",
+      "localSections": [
+        {
+          "heading": "Weather records near Cleona",
+          "paragraphs": [
+            "Cleona is a small borough on US 422 between the city of Lebanon and Annville. It does not have the city's long creek corridor, but compact lots and short side yards still hold splash and runoff after heavy rain. After a storm, photograph your own roof edge and outlets from the ground. This page does not assign flood depths."
+          ]
+        },
+        {
+          "heading": "Permit and property checks in Cleona",
+          "paragraphs": [
+            "Cleona Borough is the municipality for houses inside the borough. Ask the borough about permits before changing roof structure, siding, or window and door openings. Cleona shares the 17042 mailing ZIP with the city of Lebanon, so a postal label is not proof of the municipality; use the parcel record before contacting a building office."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Where can I confirm exterior permit requirements in Cleona?",
+          "a": "Cleona Borough is the municipality for houses inside the borough. Ask the borough about permits before changing roof structure, siding, or window and door openings. Cleona shares the 17042 mailing ZIP with the city of Lebanon, so a postal label is not proof of the municipality; use the parcel record before contacting a building office."
+        }
+      ],
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=16000US4214160",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/4/query?where=GEOID%3D%274214160%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://www.census.gov/geographies/reference-files/2020/geo/relationship-files.html",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.lebanoncountypa.gov/"
+      ],
+      "services": {
+        "roofing": {
+          "answer": "The ACS estimates about 882 housing units in Cleona, PA. The median year built in Cleona is estimated at 1957. In Cleona, about 217 units date to 1939 or earlier (25%). For Cleona, the 882-unit estimate has a 111-unit margin of error.",
+          "priceNote": "Published band, not a local bid. Jack Gray, RRO, Pennsylvania Roof Replacement Cost Guide (Roof Observations, updated January 11, 2026) puts architectural asphalt near $7.10 per square foot installed on a simple 6/12 pitch, about $12,070 for 1,700 square feet of roof, including that table's tear-off allowance. Three-tab asphalt is near $6.45 per square foot. The guide says complexity can add as much as 30 percent. Angi, Philadelphia shingle costs, updated May 26, 2026, shows project totals about $7,695 to $24,624, typical near $10,773. Slate on that Pennsylvania table starts near $24 per square foot. None of these figures is a Roof & Beyond price.",
+          "faqs": [
+            {
+              "q": "Can I tell how old a roof is from Cleona housing figures?",
+              "a": "Look for an installation record for your Cleona house. The Census dates the structure itself."
+            },
+            {
+              "q": "For a Cleona reroof, what changes the estimate?",
+              "a": "Roof area, the number of layers to remove, and any decking repairs shape the estimate for a Cleona house."
+            }
+          ]
+        },
+        "roof-repair": {
+          "answer": "For Cleona, PA, the ACS estimates 882 housing units. Among those Cleona units, about 217 were built before 1940. That is roughly 25% of the Cleona housing stock. The median building year for Cleona is 1957 in the survey.",
+          "priceNote": "A repair is not a percentage of a replacement. The January 11, 2026 Pennsylvania guide prices full roofs (about $6.45 per square foot for 3-tab and about $7.10 for architectural asphalt on a simple 6/12), not one number for a flashing repair. If the field is done, that replacement band is the published context. The visit decides which scope this house is.",
+          "faqs": [
+            {
+              "q": "Where should I look first for a leak in Cleona?",
+              "a": "Photograph where the stain appears inside your Cleona home and note whether it shows up during wind-driven rain."
+            },
+            {
+              "q": "What affects roof repair cost in Cleona?",
+              "a": "For roof repair in Cleona, the scope depends on the entry point and how far water has reached underneath."
+            }
+          ]
+        },
+        "siding": {
+          "answer": "About 557 detached single-family homes are estimated in Cleona, PA. That is roughly 63% of Cleona’s 882 housing units. The ACS estimates 245 single-family attached homes in Cleona, or about 28% of the 882 units. If your Cleona home shares siding, confirm ownership.",
+          "priceNote": "Angi, vinyl siding in Philadelphia, updated February 25, 2026: about $2 to $9 per square foot installed, and a typical project about $6,277 to $16,986. That is a Philadelphia vinyl band. Brick and stone are not in it. It is not a bid for this house.",
+          "faqs": [
+            {
+              "q": "Can I replace one wall of siding in Cleona?",
+              "a": "Ask whether the sound siding at your Cleona house can stay and how the installer will finish the adjoining corners."
+            },
+            {
+              "q": "What affects siding cost in Cleona?",
+              "a": "The wall area at a Cleona home is only part of the scope. Corner trim and repairs to the wall beneath also matter."
+            }
+          ]
+        },
+        "windows": {
+          "answer": "The survey’s 1957 median year built applies to Cleona, PA and its estimated 882 units. In Cleona, approximately 217 units were built by 1939, roughly 25%. Check your Cleona window openings for framing from later work. For your Cleona home, decide which frames can stay.",
+          "priceNote": "Modernize, Window Replacement Cost in Pennsylvania, updated August 27, 2026: about $1,028 per window installed as a statewide average. The same guide's city table only runs from about $1,019 to $1,038, and it lists both Lancaster and York at $1,028, so it does not show a meaningful local discount. Count the openings on this house.",
+          "faqs": [
+            {
+              "q": "Does every window in my Cleona house need the same installation?",
+              "a": "A sound frame may take an insert at your Cleona house. A deteriorated sill may call for a full-frame scope."
+            },
+            {
+              "q": "How is window replacement priced in Cleona?",
+              "a": "The count, size, and condition of the openings at your Cleona house help decide the scope window by window."
+            }
+          ]
+        },
+        "gutters": {
+          "answer": "The ACS estimates 557 single-family detached units for Cleona, PA. That accounts for about 63% of Cleona’s estimated 882 units. Map roof runoff on your Cleona property. Follow that drainage to its exit from the Cleona lot.",
+          "priceNote": "Angi, gutter installation in Philadelphia, updated July 8, 2026: about $5 to $36 per linear foot, aluminum about $7 to $12, and a typical project about $737 to $1,998. Outlet location and fascia condition move a job around inside that band. This is not a local bid.",
+          "faqs": [
+            {
+              "q": "Where should the downspouts at my Cleona home go?",
+              "a": "Walk the lot at your Cleona home and look for a path that carries runoff clear of the foundation."
+            },
+            {
+              "q": "What changes the cost of gutters in Cleona?",
+              "a": "Measure the gutter runs at the Cleona house and identify every outlet. Fascia repairs and difficult access add work."
+            }
+          ]
+        },
+        "gutter-guards": {
+          "answer": "The ACS estimates 245 single-family attached homes for Cleona, PA. That is about 28% of Cleona’s estimated 882 units. The detached count for Cleona is estimated at 557, or roughly 63%. Check which outlets on a Cleona house are yours. Arrange access for cleaning those Cleona gutters before covering them.",
+          "priceNote": "The same Angi Philadelphia gutter guide, updated July 8, 2026, lists gutter protection around $4 to $11 per linear foot. A cover does not mean the gutter never needs a look, and it is the wrong first step when the trough or the fascia has already failed.",
+          "faqs": [
+            {
+              "q": "What should I check before adding gutter protection in Cleona?",
+              "a": "Look inside the gutters at your Cleona house to see whether needles, leaves, or shingle grit are clogging the outlets."
+            },
+            {
+              "q": "What affects the cost of gutter protection in Cleona?",
+              "a": "The length and profile of each gutter on your Cleona house affect the fit. Repair loose gutters before covering them."
+            }
+          ]
+        }
+      }
+    },
+    "jonestown-pa": {
+      "answer": "The ACS estimates 715 housing units in Jonestown, PA, with a margin of error of 103 units. In Jonestown, the estimated median building year is 1993. For Jonestown, approximately 157 units date to 1939 or earlier. The estimated Jonestown stock includes about 516 detached houses (72%) and 135 attached single-family homes (19%).",
+      "riskLead": "",
+      "localSections": [
+        {
+          "heading": "Weather records near Jonestown",
+          "paragraphs": [
+            "Jonestown sits near Swatara Creek and the I-81 / US 22 corridor. Low streets toward the creek stay wet longer after heavy rain than later streets toward the interchange. This page does not assign flood depths. After a storm, photograph your own roof edge and discharge points from the ground."
+          ]
+        },
+        {
+          "heading": "Permit and property checks in Jonestown",
+          "paragraphs": [
+            "Jonestown Borough is the municipality for houses inside the borough. Confirm permit requirements with the borough before changing roof structure, siding, or window and door openings. A 17038 mailing address can extend into Swatara Township or other nearby land in northern Lebanon County; use the parcel record, not the postal name."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Where can I confirm exterior permit requirements in Jonestown?",
+          "a": "Jonestown Borough is the municipality for houses inside the borough. Confirm permit requirements with the borough before changing roof structure, siding, or window and door openings. A 17038 mailing address can extend into Swatara Township or other nearby land in northern Lebanon County; use the parcel record, not the postal name."
+        }
+      ],
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=16000US4238400",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/4/query?where=GEOID%3D%274238400%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://www.census.gov/geographies/reference-files/2020/geo/relationship-files.html",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.lebanoncountypa.gov/"
+      ],
+      "services": {
+        "roofing": {
+          "answer": "The ACS estimates about 715 housing units in Jonestown, PA. The median year built in Jonestown is estimated at 1993. In Jonestown, about 157 units date to 1939 or earlier (22%). For Jonestown, the 715-unit estimate has a 103-unit margin of error.",
+          "priceNote": "Published band, not a local bid. Jack Gray, RRO, Pennsylvania Roof Replacement Cost Guide (Roof Observations, updated January 11, 2026) puts architectural asphalt near $7.10 per square foot installed on a simple 6/12 pitch, about $12,070 for 1,700 square feet of roof, including that table's tear-off allowance. Three-tab asphalt is near $6.45 per square foot. The guide says complexity can add as much as 30 percent. Angi, Philadelphia shingle costs, updated May 26, 2026, shows project totals about $7,695 to $24,624, typical near $10,773. Slate on that Pennsylvania table starts near $24 per square foot. None of these figures is a Roof & Beyond price.",
+          "faqs": [
+            {
+              "q": "Can I tell how old a roof is from Jonestown housing figures?",
+              "a": "Look for an installation record for your Jonestown house. The Census dates the structure itself."
+            },
+            {
+              "q": "For a Jonestown reroof, what changes the estimate?",
+              "a": "Roof area, the number of layers to remove, and any decking repairs shape the estimate for a Jonestown house."
+            }
+          ]
+        },
+        "roof-repair": {
+          "answer": "For Jonestown, PA, the ACS estimates 715 housing units. Among those Jonestown units, about 157 were built before 1940. That is roughly 22% of the Jonestown housing stock. The median building year for Jonestown is 1993 in the survey.",
+          "priceNote": "A repair is not a percentage of a replacement. The January 11, 2026 Pennsylvania guide prices full roofs (about $6.45 per square foot for 3-tab and about $7.10 for architectural asphalt on a simple 6/12), not one number for a flashing repair. If the field is done, that replacement band is the published context. The visit decides which scope this house is.",
+          "faqs": [
+            {
+              "q": "Where should I look first for a leak in Jonestown?",
+              "a": "Photograph where the stain appears inside your Jonestown home and note whether it shows up during wind-driven rain."
+            },
+            {
+              "q": "What affects roof repair cost in Jonestown?",
+              "a": "For roof repair in Jonestown, the scope depends on the entry point and how far water has reached underneath."
+            }
+          ]
+        },
+        "siding": {
+          "answer": "About 516 detached single-family homes are estimated in Jonestown, PA. That is roughly 72% of Jonestown’s 715 housing units. The ACS estimates 135 single-family attached homes in Jonestown, or about 19% of the 715 units. If your Jonestown home shares siding, confirm ownership.",
+          "priceNote": "Angi, vinyl siding in Philadelphia, updated February 25, 2026: about $2 to $9 per square foot installed, and a typical project about $6,277 to $16,986. That is a Philadelphia vinyl band. Brick and stone are not in it. It is not a bid for this house.",
+          "faqs": [
+            {
+              "q": "Can I replace one wall of siding in Jonestown?",
+              "a": "Ask whether the sound siding at your Jonestown house can stay and how the installer will finish the adjoining corners."
+            },
+            {
+              "q": "What affects siding cost in Jonestown?",
+              "a": "The wall area at a Jonestown home is only part of the scope. Corner trim and repairs to the wall beneath also matter."
+            }
+          ]
+        },
+        "windows": {
+          "answer": "The survey’s 1993 median year built applies to Jonestown, PA and its estimated 715 units. In Jonestown, approximately 157 units were built by 1939, roughly 22%. Check your Jonestown window openings for framing from later work. For your Jonestown home, decide which frames can stay.",
+          "priceNote": "Modernize, Window Replacement Cost in Pennsylvania, updated August 27, 2026: about $1,028 per window installed as a statewide average. The same guide's city table only runs from about $1,019 to $1,038, and it lists both Lancaster and York at $1,028, so it does not show a meaningful local discount. Count the openings on this house.",
+          "faqs": [
+            {
+              "q": "Does every window in my Jonestown house need the same installation?",
+              "a": "A sound frame may take an insert at your Jonestown house. A deteriorated sill may call for a full-frame scope."
+            },
+            {
+              "q": "How is window replacement priced in Jonestown?",
+              "a": "The count, size, and condition of the openings at your Jonestown house help decide the scope window by window."
+            }
+          ]
+        },
+        "gutters": {
+          "answer": "The ACS estimates 516 single-family detached units for Jonestown, PA. That accounts for about 72% of Jonestown’s estimated 715 units. Map roof runoff on your Jonestown property. Follow that drainage to its exit from the Jonestown lot.",
+          "priceNote": "Angi, gutter installation in Philadelphia, updated July 8, 2026: about $5 to $36 per linear foot, aluminum about $7 to $12, and a typical project about $737 to $1,998. Outlet location and fascia condition move a job around inside that band. This is not a local bid.",
+          "faqs": [
+            {
+              "q": "Where should the downspouts at my Jonestown home go?",
+              "a": "Walk the lot at your Jonestown home and look for a path that carries runoff clear of the foundation."
+            },
+            {
+              "q": "What changes the cost of gutters in Jonestown?",
+              "a": "Measure the gutter runs at the Jonestown house and identify every outlet. Fascia repairs and difficult access add work."
+            }
+          ]
+        },
+        "gutter-guards": {
+          "answer": "The ACS estimates 135 single-family attached homes for Jonestown, PA. That is about 19% of Jonestown’s estimated 715 units. The detached count for Jonestown is estimated at 516, or roughly 72%. Check which outlets on a Jonestown house are yours. Arrange access for cleaning those Jonestown gutters before covering them.",
+          "priceNote": "The same Angi Philadelphia gutter guide, updated July 8, 2026, lists gutter protection around $4 to $11 per linear foot. A cover does not mean the gutter never needs a look, and it is the wrong first step when the trough or the fascia has already failed.",
+          "faqs": [
+            {
+              "q": "What should I check before adding gutter protection in Jonestown?",
+              "a": "Look inside the gutters at your Jonestown house to see whether needles, leaves, or shingle grit are clogging the outlets."
+            },
+            {
+              "q": "What affects the cost of gutter protection in Jonestown?",
+              "a": "The length and profile of each gutter on your Jonestown house affect the fit. Repair loose gutters before covering them."
+            }
+          ]
+        }
+      }
+    },
+    "schaefferstown-pa": {
+      "answer": "The ACS estimates 438 housing units in Schaefferstown, PA, with a margin of error of 164 units. In Schaefferstown, the estimated median building year is 1950. For Schaefferstown, approximately 177 units date to 1939 or earlier. The estimated Schaefferstown stock includes about 367 detached houses (84%) and 8 attached single-family homes (2%).",
+      "riskLead": "",
+      "localSections": [
+        {
+          "heading": "Weather records near Schaefferstown",
+          "paragraphs": [
+            "Schaefferstown sits at the PA 419 and PA 501 crossroads in southern Lebanon County, in a village and farm setting rather than on the US 422 commercial strip. Lot drainage and low spots in the village can stay wet after heavy rain. This page does not assign flood depths. After a storm, photograph your own roof edge and outlets from the ground."
+          ]
+        },
+        {
+          "heading": "Permit and property checks in Schaefferstown",
+          "paragraphs": [
+            "Schaefferstown is a census community and historic village in Heidelberg Township, not a borough. The township is the municipality to ask about permits before changing roof structure, siding, or window and door openings. A 17088 mailing address can also fall outside the Census community; use the parcel record for the township jurisdiction."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Where can I confirm exterior permit requirements in Schaefferstown?",
+          "a": "Schaefferstown is a census community and historic village in Heidelberg Township, not a borough. The township is the municipality to ask about permits before changing roof structure, siding, or window and door openings. A 17088 mailing address can also fall outside the Census community; use the parcel record for the township jurisdiction."
+        }
+      ],
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=16000US4268144",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/5/query?where=GEOID%3D%274268144%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://www.census.gov/geographies/reference-files/2020/geo/relationship-files.html",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.lebanoncountypa.gov/"
+      ],
+      "services": {
+        "roofing": {
+          "answer": "The ACS estimates about 438 housing units in Schaefferstown, PA. The median year built in Schaefferstown is estimated at 1950. In Schaefferstown, about 177 units date to 1939 or earlier (40%). For Schaefferstown, the 438-unit estimate has a 164-unit margin of error.",
+          "priceNote": "Published band, not a local bid. Jack Gray, RRO, Pennsylvania Roof Replacement Cost Guide (Roof Observations, updated January 11, 2026) puts architectural asphalt near $7.10 per square foot installed on a simple 6/12 pitch, about $12,070 for 1,700 square feet of roof, including that table's tear-off allowance. Three-tab asphalt is near $6.45 per square foot. The guide says complexity can add as much as 30 percent. Angi, Philadelphia shingle costs, updated May 26, 2026, shows project totals about $7,695 to $24,624, typical near $10,773. Slate on that Pennsylvania table starts near $24 per square foot. None of these figures is a Roof & Beyond price.",
+          "faqs": [
+            {
+              "q": "Can I tell how old a roof is from Schaefferstown housing figures?",
+              "a": "Look for an installation record for your Schaefferstown house. The Census dates the structure itself."
+            },
+            {
+              "q": "For a Schaefferstown reroof, what changes the estimate?",
+              "a": "Roof area, the number of layers to remove, and any decking repairs shape the estimate for a Schaefferstown house."
+            }
+          ]
+        },
+        "roof-repair": {
+          "answer": "For Schaefferstown, PA, the ACS estimates 438 housing units. Among those Schaefferstown units, about 177 were built before 1940. That is roughly 40% of the Schaefferstown housing stock. The median building year for Schaefferstown is 1950 in the survey.",
+          "priceNote": "A repair is not a percentage of a replacement. The January 11, 2026 Pennsylvania guide prices full roofs (about $6.45 per square foot for 3-tab and about $7.10 for architectural asphalt on a simple 6/12), not one number for a flashing repair. If the field is done, that replacement band is the published context. The visit decides which scope this house is.",
+          "faqs": [
+            {
+              "q": "Where should I look first for a leak in Schaefferstown?",
+              "a": "Photograph where the stain appears inside your Schaefferstown home and note whether it shows up during wind-driven rain."
+            },
+            {
+              "q": "What affects roof repair cost in Schaefferstown?",
+              "a": "For roof repair in Schaefferstown, the scope depends on the entry point and how far water has reached underneath."
+            }
+          ]
+        },
+        "siding": {
+          "answer": "About 367 detached single-family homes are estimated in Schaefferstown, PA. That is roughly 84% of Schaefferstown’s 438 housing units. The ACS estimates 8 single-family attached homes in Schaefferstown, or about 2% of the 438 units. If your Schaefferstown home shares siding, confirm ownership.",
+          "priceNote": "Angi, vinyl siding in Philadelphia, updated February 25, 2026: about $2 to $9 per square foot installed, and a typical project about $6,277 to $16,986. That is a Philadelphia vinyl band. Brick and stone are not in it. It is not a bid for this house.",
+          "faqs": [
+            {
+              "q": "Can I replace one wall of siding in Schaefferstown?",
+              "a": "Ask whether the sound siding at your Schaefferstown house can stay and how the installer will finish the adjoining corners."
+            },
+            {
+              "q": "What affects siding cost in Schaefferstown?",
+              "a": "The wall area at a Schaefferstown home is only part of the scope. Corner trim and repairs to the wall beneath also matter."
+            }
+          ]
+        },
+        "windows": {
+          "answer": "The survey’s 1950 median year built applies to Schaefferstown, PA and its estimated 438 units. In Schaefferstown, approximately 177 units were built by 1939, roughly 40%. Check your Schaefferstown window openings for framing from later work. For your Schaefferstown home, decide which frames can stay.",
+          "priceNote": "Modernize, Window Replacement Cost in Pennsylvania, updated August 27, 2026: about $1,028 per window installed as a statewide average. The same guide's city table only runs from about $1,019 to $1,038, and it lists both Lancaster and York at $1,028, so it does not show a meaningful local discount. Count the openings on this house.",
+          "faqs": [
+            {
+              "q": "Does every window in my Schaefferstown house need the same installation?",
+              "a": "A sound frame may take an insert at your Schaefferstown house. A deteriorated sill may call for a full-frame scope."
+            },
+            {
+              "q": "How is window replacement priced in Schaefferstown?",
+              "a": "The count, size, and condition of the openings at your Schaefferstown house help decide the scope window by window."
+            }
+          ]
+        },
+        "gutters": {
+          "answer": "The ACS estimates 367 single-family detached units for Schaefferstown, PA. That accounts for about 84% of Schaefferstown’s estimated 438 units. Map roof runoff on your Schaefferstown property. Follow that drainage to its exit from the Schaefferstown lot.",
+          "priceNote": "Angi, gutter installation in Philadelphia, updated July 8, 2026: about $5 to $36 per linear foot, aluminum about $7 to $12, and a typical project about $737 to $1,998. Outlet location and fascia condition move a job around inside that band. This is not a local bid.",
+          "faqs": [
+            {
+              "q": "Where should the downspouts at my Schaefferstown home go?",
+              "a": "Walk the lot at your Schaefferstown home and look for a path that carries runoff clear of the foundation."
+            },
+            {
+              "q": "What changes the cost of gutters in Schaefferstown?",
+              "a": "Measure the gutter runs at the Schaefferstown house and identify every outlet. Fascia repairs and difficult access add work."
+            }
+          ]
+        },
+        "gutter-guards": {
+          "answer": "The ACS estimates 8 single-family attached homes for Schaefferstown, PA. That is about 2% of Schaefferstown’s estimated 438 units. The detached count for Schaefferstown is estimated at 367, or roughly 84%. Check which outlets on a Schaefferstown house are yours. Arrange access for cleaning those Schaefferstown gutters before covering them.",
+          "priceNote": "The same Angi Philadelphia gutter guide, updated July 8, 2026, lists gutter protection around $4 to $11 per linear foot. A cover does not mean the gutter never needs a look, and it is the wrong first step when the trough or the fascia has already failed.",
+          "faqs": [
+            {
+              "q": "What should I check before adding gutter protection in Schaefferstown?",
+              "a": "Look inside the gutters at your Schaefferstown house to see whether needles, leaves, or shingle grit are clogging the outlets."
+            },
+            {
+              "q": "What affects the cost of gutter protection in Schaefferstown?",
+              "a": "The length and profile of each gutter on your Schaefferstown house affect the fit. Repair loose gutters before covering them."
+            }
+          ]
+        }
+      }
     }
   }
 }

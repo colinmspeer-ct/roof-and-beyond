@@ -80,15 +80,9 @@ export function SiteFooter() {
           <ul className="mt-4 space-y-1">
             {serviceAreaCounties.map((county) => (
               <li key={county.name}>
-                {county.slug ? (
-                  <Link href={countyPath(county.slug)} className={link}>
-                    {county.name}
-                  </Link>
-                ) : (
-                  <span className="inline-flex min-h-9 items-center text-[15px] text-white/80">
-                    {county.name}
-                  </span>
-                )}
+                <Link href={countyPath(county.slug)} className={link}>
+                  {county.name}
+                </Link>
               </li>
             ))}
             <li>

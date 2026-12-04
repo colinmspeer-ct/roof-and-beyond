@@ -118,6 +118,9 @@ export const countyPhoto: Record<Town["county"], Photo> = {
   york: photos.splitLevel,
   cumberland: photos.farmhouse,
   dauphin: photos.rows,
+  adams: photos.victorian,
+  franklin: photos.metal,
+  lebanon: photos.street,
 };
 
 const boroughPhotos = [photos.rows, photos.victorian, photos.street, photos.twinWindows, photos.cape];

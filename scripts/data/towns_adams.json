@@ -1,0 +1,318 @@
+[
+  {
+    "slug": "gettysburg-pa",
+    "name": "Gettysburg",
+    "county": "adams",
+    "kind": "borough",
+    "zips": [
+      "17325"
+    ],
+    "neighbors": [
+      "new-oxford-pa",
+      "littlestown-pa",
+      "bendersville-pa"
+    ],
+    "hook": "Gettysburg's square, pikes, and battlefield edge",
+    "research": {
+      "housing": {
+        "units": 2801,
+        "units_moe": 214,
+        "median_year": 1942,
+        "pct_detached": 46,
+        "pct_attached": 17,
+        "pct_pre1939": 48,
+        "detached": 1276,
+        "attached": 469,
+        "older": 1331
+      },
+      "scope": "Gettysburg, PA",
+      "permit": "Gettysburg Borough is the municipality for addresses inside the borough line. Ask the borough what it requires before changing roof pitch, wall materials, or window openings, and ask whether the lot sits in the historic district, where visible materials can draw added review. A 17325 mailing label can also fall in a surrounding township; use the parcel record, not the postal name.",
+      "storm": "Rock Creek and Stevens Run cut the east and south sides of the borough. After a long rain, streets along those corridors stay wet longer than hill lots near the college. This page does not assign flood depths. After a storm at your Gettysburg house, photograph the roof edge, the gutters, and any new indoor stain from the ground.",
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=16000US4228960",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/4/query?where=GEOID%3D%274228960%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://www.census.gov/geographies/reference-files/2020/geo/relationship-files.html",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.adamscountypa.gov/",
+        "https://www.gettysburgpa.gov/"
+      ]
+    },
+    "meta": {
+      "town": "Roofing, siding, windows and doors, gutters, and gutter protection in Gettysburg, PA, around the square and battlefield edge.",
+      "roofing": "Roofing in Gettysburg, PA. Get a written scope for short downtown planes, rear ells, and later roofs toward US 15.",
+      "siding": "Siding in Gettysburg, PA. Plan wall work around brick street faces, later cladding, and lots near the historic district.",
+      "windows": "Windows and doors in Gettysburg, PA. Count street sash, rear openings, and entry units one by one for a written estimate.",
+      "gutters": "Gutters in Gettysburg, PA. Map runoff on compact square-block lots and on wider streets toward US 15.",
+      "gutter_guards": "Gutter protection in Gettysburg, PA. Check outlet access and leaf load on shaded streets before covering the troughs."
+    },
+    "town": "Gettysburg Borough is organized around Lincoln Square, with Chambersburg, York, Baltimore, and Carlisle Streets still setting the blocks. Houses tight to that square are mostly brick and frame, with short, cut-up roofs, narrow side yards, and a rear ell that was often added after the original ridge was in place. Closer to US 15 and on later streets west of the core, lots widen, gables simplify, and a low ranch or a broader suburban roof appears. Rock Creek and Stevens Run drain the east and south edges; those streets stay damp after a storm in a way a higher lot near the college does not.\n\nThis page covers the borough, not a surrounding township and not every property that happens to carry a Gettysburg mailing label. A house facing Steinwehr Avenue sits on a commercial pike with a different wall and opening pattern than a quiet north-side street. Some lots near the historic district need a municipal conversation before visible materials change. Read the ridge, the lot line, and the municipality rather than treating the town as one Adams County roof type.",
+    "roofing": "A Gettysburg roof near the square is usually a short pair of slopes broken by dormers, a rear ell, and a porch that does not share the main pitch. Tear-off work has to treat those junctions as separate details, especially where a later kitchen roof dies into an older brick wall. Toward US 15 the planes get simpler, but a wide eave, a ridge vent, and any low addition still belong in the written scope. North and creek-side slopes hold moisture longer. Sun-facing slopes along the pikes lose granules first. A single square-foot figure that ignores the ell, the porch, and a historic-street face hides the real work on a 17325 house.",
+    "roof_repair": "Leaks in the Gettysburg core often start where a rear ell meets the original slope, or where a porch roof was flashed into brick that has already been painted or parged. The stain on a ceiling can follow that joint while shingles out in the field still flex. Soft wood at the intersection is the point where a patch stops being honest. On later streets, a cracked pipe boot or a lifted first course on a shallower pitch is a different, smaller problem. Creek-side decks stay wet longer than decks on a higher lot, so the inspection should name the junction, not just the neighborhood.",
+    "siding": "Street walls near Lincoln Square are often brick, with lighter cladding on a side or rear elevation that was recovered later. The brick stays brick unless the owner has a separate masonry conversation. Vinyl or aluminum on a west gable chalks and unlocks where it was pinned tight or butted into a channel with no room to move. Later houses toward US 15 are more often clad all the way around, and rot shows first in the band board when a gutter overflows behind the skin. A historic-district lot may limit what can face the street. Front material and side material on a Gettysburg house do not belong on one line of an estimate.",
+    "windows": "Openings on a Gettysburg square-block house rarely match from front to rear anymore. A street pair may still be wood sash that the borough or a historic review will want described carefully. Rear kitchen and ell openings are smaller, plumb-less regular, and a different item from the facade. Later houses toward the bypass are mostly vinyl already, and their failures show as a fogged insulating unit or a worn operator rather than a rotten historic sill. Sills along the creeks stay damp longer than openings on a high, sunny lot. Count each opening, including the entry door, instead of pricing a typical Gettysburg window.",
+    "gutters": "Tight lots around the square throw water into short troughs that turn at corners and often share an outlet with a porch roof. Those corners sag first, and a downspout that dumps onto a narrow walk or a neighbor's grade becomes the drainage problem. Toward US 15, longer eaves and wider lawns change the outlet question: the water has farther to go, and a buried leader may already be in the way. Leaves from street trees pack the east- and north-facing runs. Map the eave, the outlet, and where the water leaves a Gettysburg lot before choosing a trough size or a new discharge point.",
+    "gutter_guards": "Gutter protection on a Gettysburg house has to leave a way to reach every outlet, including the short porch run and the ell that sits behind a tight side yard. Covers that cannot be opened turn a packed corner into a hidden overflow against brick. Shaded streets near Rock Creek and Stevens Run load more debris than a bare lot closer to the bypass. The profile of the existing trough matters; an older half-round or a spiked K-style may need to be replaced before a cover is worth installing. Write the access path and the cleaning plan for this address, not a generic screen."
+  },
+  {
+    "slug": "mcsherrystown-pa",
+    "name": "McSherrystown",
+    "county": "adams",
+    "kind": "borough",
+    "zips": [
+      "17344"
+    ],
+    "neighbors": [
+      "new-oxford-pa",
+      "littlestown-pa",
+      "abbottstown-pa"
+    ],
+    "hook": "McSherrystown's tight streets on the Hanover side of Adams",
+    "research": {
+      "housing": {
+        "units": 1228,
+        "units_moe": 136,
+        "median_year": 1973,
+        "pct_detached": 53,
+        "pct_attached": 22,
+        "pct_pre1939": 14,
+        "detached": 654,
+        "attached": 265,
+        "older": 174
+      },
+      "scope": "McSherrystown, PA",
+      "permit": "McSherrystown Borough is the municipality for properties inside the borough. Confirm permit rules with the borough office before altering roof structure, siding, or window openings. The borough sits against Hanover in York County, and a mailing name can cross that line; use the Adams County parcel record to be sure which office applies.",
+      "storm": "McSherrystown sits near the Conewago Creek drainage on the eastern edge of Adams County. Low streets can hold runoff after heavy rain longer than slightly higher blocks toward the township line. This page does not assign flood depths. After a storm, photograph your own roof edge, siding splash line, and any new indoor mark from the ground.",
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=16000US4246376",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/4/query?where=GEOID%3D%274246376%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://www.census.gov/geographies/reference-files/2020/geo/relationship-files.html",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.adamscountypa.gov/"
+      ]
+    },
+    "meta": {
+      "town": "Roofing, siding, windows and doors, gutters, and gutter protection in McSherrystown, PA, a compact Adams Borough next to Hanover.",
+      "roofing": "Roofing in McSherrystown, PA. Plan tear-off work around shared ridges, short borough planes, and tight side lots.",
+      "siding": "Siding in McSherrystown, PA. Check party-line walls and splash stripes before pricing a wall replacement.",
+      "windows": "Windows and doors in McSherrystown, PA. Count mismatched sash on compact houses and write each opening into the estimate.",
+      "gutters": "Gutters in McSherrystown, PA. Trace short troughs, shared corners, and where runoff leaves a tight 17344 lot.",
+      "gutter_guards": "Gutter protection in McSherrystown, PA. Plan cleaning access on narrow side yards before covering the troughs."
+    },
+    "town": "McSherrystown is a compact Adams County borough pressed against Hanover, which is in York County. The two names get used interchangeably in conversation, but this page is only the Adams borough. Streets are short, lots are tight, and many houses share a wall, a ridge, or a barely separated side yard. The older core is brick and frame with modest gables and rear additions that fill what little depth the lot had. Later edges toward Conewago Township loosen a little, but they still do not look like a rural Adams farmstead.\n\nWater in this end of the county drains toward the Conewago system. A low street can stay wet after a storm while a slightly higher block dries. Because the borough sits on a county line, a 17344 or Hanover-area mailing label is not proof of the municipality. Look up the parcel, then read the party wall, the alley access, and the rear addition as the actual house, not as a suburb of Hanover and not as a stand-in for New Oxford or Littlestown.",
+    "roofing": "Many McSherrystown roofs are short gables that continue over a neighbor's house or stop at a parapet-like party line. A rear kitchen or porch sheds into a small valley that was never part of the original rafters. Tear-off on one half of a shared ridge has to meet the neighboring shingles so the joint is not left as an open seam. Alley access can be the only way to stage materials on a tight lot. Later houses at the edge have simpler planes, but they still sit close enough that fall protection and staging belong in the scope. Price the shared line and the addition, not a typical Adams County square.",
+    "roof_repair": "A leak in McSherrystown often shows up at the party-line ridge after only one household reroofed, or at the valley where a rear addition cuts the main slope. The ceiling stain tracks that seam. Shingles in the field can still be serviceable while the metal and the step flashing have failed. On a low porch roof, wind lifts the first course and a boot cracks in the sun. Those stay limited jobs only while the surrounding deck is sound. Name the joint and the access path in the work order; a packed alley and a shared ridge are not the same repair as a cracked boot on a later, wider lot.",
+    "siding": "Walls in McSherrystown commonly split between a street face and a narrower side or rear elevation that takes more weather and more splash from a close downspout. Brick fronts stay masonry. Vinyl on a party-wall side fails where it was run tight to a neighbor's trim or left with no room to expand. A splash stripe near grade is a drainage problem as much as a siding problem. Later edge lots may be clad more uniformly, yet they still sit close to the next house. An estimate should say which elevations are in the job and how the party line will be finished, rather than pricing every 17344 wall the same way.",
+    "windows": "Neighboring halves of a McSherrystown pair often no longer match at the openings. One household may still carry wood sash; the other may already have vinyl replacements from a later decade. Changing only the street pair on one house changes the look of the whole row. Rear openings over a kitchen addition are smaller and should be counted separately from the front. Sills on the tight, shaded side of a lot stay wet longer than sills that see afternoon sun. Include the entry door when the frame or threshold is part of the same wall opening, and write each unit instead of assuming a standard borough window.",
+    "gutters": "Short McSherrystown eaves turn quickly, and a corner at a party line is usually the first place a trough sags or pulls a spike. Downspouts often discharge onto a narrow walk, an alley, or the neighbor's grade. That outlet, not the length of the eave, is the drainage problem. Hidden leaders and tight side yards make it hard to add a new discharge without crossing someone else's property. After a storm, look at whether water is staining the lower wall. Map the corners and the legal outlet for this lot before choosing a trough size or extending a run along a shared wall.",
+    "gutter_guards": "Covering McSherrystown gutters only helps if every outlet can still be reached from a narrow side yard or the alley. A sealed cover over a party-line corner hides the clog until water is already behind the cladding. Tree lanes and close houses drop more debris into those short runs than an open township lot would. The existing spiked trough may need to be replaced before a cover is installed, because a twisted hanging edge will not carry a screen evenly. Write the access, the shared corners, and the cleaning plan for this address rather than selling a generic guard."
+  },
+  {
+    "slug": "new-oxford-pa",
+    "name": "New Oxford",
+    "county": "adams",
+    "kind": "borough",
+    "zips": [
+      "17350"
+    ],
+    "neighbors": [
+      "gettysburg-pa",
+      "mcsherrystown-pa",
+      "abbottstown-pa"
+    ],
+    "hook": "New Oxford's Lincoln Highway square and side streets",
+    "research": {
+      "housing": {
+        "units": 750,
+        "units_moe": 97,
+        "median_year": 1968,
+        "pct_detached": 45,
+        "pct_attached": 23,
+        "pct_pre1939": 28,
+        "detached": 335,
+        "attached": 172,
+        "older": 211
+      },
+      "scope": "New Oxford, PA",
+      "permit": "New Oxford Borough is the municipality for houses inside the borough line. Confirm permit and any historic-review requirements with the borough before changing roof form, visible wall materials, or window openings. Properties with a New Oxford mailing address may sit in an adjacent township; use the parcel jurisdiction.",
+      "storm": "US 30 (the Lincoln Highway) runs through the square and carries grit and runoff across the commercial frontage. Side streets and lots nearer the South Branch Conewago sit in a different drainage pattern. This page does not assign flood depths. After a storm, photograph your New Oxford roof edge and where water leaves the lot.",
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=16000US4253920",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/4/query?where=GEOID%3D%274253920%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://www.census.gov/geographies/reference-files/2020/geo/relationship-files.html",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.adamscountypa.gov/"
+      ]
+    },
+    "meta": {
+      "town": "Roofing, siding, windows and doors, gutters, and gutter protection in New Oxford, PA, from the US 30 square to the side streets.",
+      "roofing": "Roofing in New Oxford, PA. Scope short square-block roofs separately from later planes off the Lincoln Highway.",
+      "siding": "Siding in New Oxford, PA. Distinguish brick street fronts along US 30 from later cladding on the side streets.",
+      "windows": "Windows and doors in New Oxford, PA. Count highway-facing sash and quieter rear openings as separate estimate lines.",
+      "gutters": "Gutters in New Oxford, PA. Plan outlets on compact square lots and on later streets away from US 30.",
+      "gutter_guards": "Gutter protection in New Oxford, PA. Account for highway grit and tree debris before covering the troughs."
+    },
+    "town": "New Oxford sits on the Lincoln Highway, with Center Square still doing the work of a small borough downtown. Brick storefronts and older houses face US 30. Behind them, tighter residential streets keep short roofs, modest setbacks, and rear sheds that were added to already shallow lots. Farther off the highway the stock thins into later ranches and simpler gables. The South Branch of Conewago Creek is close enough that some edges of town sit lower and wetter than the square.\n\nThis is not Gettysburg, and it is not Abbottstown, even though all three sit on the same road. Highway grit, truck traffic, and a commercial face change what a street wall and a front gutter have to put up with. A house one block off the square does not take that load. The borough line also does not match every 17350 mailing address. Use the parcel, then read whether the house is a square-block building, a side-street frame house, or a later lot off the highway.",
+    "roofing": "Roofs on New Oxford's square are short and often cut up by a storefront parapet, a porch, or a rear addition that never shared the original ridge. Tear-off work has to include those transitions and any wall flashing against older brick. Side-street houses are simpler, but a tight lot can still make staging and fall protection part of the job. Later roofs off US 30 run longer and flatter, and a wide eave or a low-slope bump-out should be written as its own plane. Sun and grit off the highway wear the front slope differently from a shaded rear plane. Price those differences, not a single 17350 square.",
+    "roof_repair": "On a New Oxford square building, water often enters where a rear roof meets the older brick wall, or where a porch was tied into a storefront cornice. The leak can be a flashing failure while the field shingles still bend. Side-street houses show the more ordinary problems: a cracked boot, a lifted first course, a packed valley behind an addition. Highway-facing metal ages faster in grit and sun than a rear slope under trees. Name the junction and the elevation in the work order. A parapet flash and a pipe boot are not interchangeable patches on the same borough map.",
+    "siding": "Street elevations along US 30 in New Oxford are often masonry or an older storefront plane, with lighter cladding on the sides and rear. The front and the side are different materials and different exposures. Vinyl on a west or south wall takes highway sun and can unlock if it was hung without room to move. Splash near grade usually traces back to a short downspout on a shallow lot. Later houses off the highway may be vinyl all around, with trim and wrap as the items that actually fail. Write each elevation, and do not price a square-block wall as if it were a ranch on a wider lot.",
+    "windows": "A New Oxford house that faces the highway asks more of its street sash than a house a block behind the square. Street openings may be older wood, later inserts, or a mix, and replacing only the front pair changes the face of the building. Rear and side openings are often a different size and a different generation of frame. Later houses off US 30 are mostly vinyl, and fogged glass or a failed operator is the usual complaint. Include entry doors when the unit and the frame are part of the same opening. Count each one instead of using a generic borough window price.",
+    "gutters": "On the square, New Oxford gutters are short, turn often, and discharge onto sidewalks, alleys, or tight side yards already sharing space with the highway. Corners and the front run collect grit as well as leaves. A downspout that dumps onto the walk is a pedestrian problem as much as a house problem. Off the highway, longer eaves and slightly deeper lots give more room for an outlet, but a buried leader may already be there. Map the discharge for this property, including any shared corner, before choosing a trough size or moving an outlet toward the neighbor.",
+    "gutter_guards": "Gutter protection in New Oxford has to deal with two loads: leaf drop on the side streets and fine grit off US 30 on the square frontage. A cover that traps highway dust at the outlet will overflow even if the screen looks clear from the sidewalk. Tight square-block lots also limit the ladder path, so a cover that cannot be opened becomes a maintenance problem. Confirm the existing trough is straight and securely hung before adding a system. Write the access and the cleaning plan for this 17350 house rather than treating every borough eave the same."
+  },
+  {
+    "slug": "littlestown-pa",
+    "name": "Littlestown",
+    "county": "adams",
+    "kind": "borough",
+    "zips": [
+      "17340"
+    ],
+    "neighbors": [
+      "gettysburg-pa",
+      "mcsherrystown-pa",
+      "new-oxford-pa"
+    ],
+    "hook": "Littlestown's PA 97 core and the Maryland-side edge of Adams",
+    "research": {
+      "housing": {
+        "units": 1971,
+        "units_moe": 173,
+        "median_year": 1966,
+        "pct_detached": 60,
+        "pct_attached": 19,
+        "pct_pre1939": 26,
+        "detached": 1175,
+        "attached": 374,
+        "older": 518
+      },
+      "scope": "Littlestown, PA",
+      "permit": "Littlestown Borough is the municipality for addresses inside the borough. Ask the borough about permits before changing roof structure, exterior walls, or window and door openings. A Littlestown mailing address can extend into a neighboring township; confirm the parcel jurisdiction first.",
+      "storm": "Alloway Creek and the low ground toward the Maryland line give some Littlestown streets a longer wet period after heavy rain than higher blocks near PA 97 and PA 194. This page does not assign flood depths. After a storm, photograph your own roof edge, overflow stains, and any new indoor mark from the ground.",
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=16000US4243944",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/4/query?where=GEOID%3D%274243944%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://www.census.gov/geographies/reference-files/2020/geo/relationship-files.html",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.adamscountypa.gov/"
+      ]
+    },
+    "meta": {
+      "town": "Roofing, siding, windows and doors, gutters, and gutter protection in Littlestown, PA, from the PA 97 core to the borough edge.",
+      "roofing": "Roofing in Littlestown, PA. Scope older downtown planes separately from later roofs toward the Maryland line.",
+      "siding": "Siding in Littlestown, PA. Plan wall work around brick cores, later cladding, and splash at close side lots.",
+      "windows": "Windows and doors in Littlestown, PA. Count older street sash and later vinyl openings as separate estimate items.",
+      "gutters": "Gutters in Littlestown, PA. Map outlets on compact downtown lots and on later streets toward Alloway Creek.",
+      "gutter_guards": "Gutter protection in Littlestown, PA. Plan cleaning access and debris load before covering the troughs."
+    },
+    "town": "Littlestown sits in southern Adams County where PA 97 and PA 194 meet, a short run from the Maryland line. The older downtown is a walkable commercial and residential core: brick and frame houses, modest storefronts, short roofs, and lots that do not leave much room beside the wall. Around that core, later streets add ranches, simpler colonials, and a few attached houses. Alloway Creek and the lower ground toward the state line make some edges of the borough slower to dry after a long rain than the higher blocks near the main intersection.\n\nThis is a borough page, not a page for every farm or township lot that uses a 17340 mailing label. It is also not McSherrystown and not a Maryland town just because the state line is close. Read whether the house sits in the older core, on a later street, or on a lower lot toward the creek, then use the parcel to confirm the municipality before asking about permits.",
+    "roofing": "Downtown Littlestown roofs are typically short gables or hips broken by a porch and a rear addition. The valleys and the wall flashing against older brick are the details that belong in a tear-off scope. Later streets carry longer, simpler planes, sometimes with a low-slope bump-out over a family room or garage. North slopes and roofs near the creek hold moisture; south and west slopes take more sun. Staging on a tight King Street or downtown lot is not the same job as staging on a wider later street. Write those planes and the access path rather than pricing every 17340 roof as one shape.",
+    "roof_repair": "Leaks in the Littlestown core show up where a porch or a rear shed ties into the main slope, and where step flashing against brick has opened. The field shingles may still be flexible. On later houses, a cracked boot, a lifted starter course, or a packed valley behind a garage is the more typical complaint. Lower lots toward Alloway Creek keep decks damp longer, so a small stain can have a wetter underlayment than the same mark on a higher street. Identify the junction and the elevation. A brick-wall flash and a sun-cracked boot are different work orders inside the same borough.",
+    "siding": "Older Littlestown street faces are often brick or a painted frame wall, with later vinyl or aluminum on a side or rear elevation. The masonry stays unless masonry work is separately scoped. Vinyl fails first where a close downspout stains the lower courses or where a west wall was hung too tight. Later streets may be clad more uniformly, and the band board and window wrap are the usual weak points. Splash near grade is a gutter and grade question as much as a siding question. Name each elevation and the clearance above the lot, rather than giving one price for every wall in 17340.",
+    "windows": "Street openings in downtown Littlestown may still be wood sash, later inserts, or a mix on the same facade. Replacing only the front pair changes how the building sits on the block. Rear and side openings are often a different size, especially over a kitchen addition. Later houses are mostly vinyl, and a fogged unit or a worn operator is the usual failure, not a historic sill. Shaded openings toward the creek stay wet longer than openings on a high, bare lot. Count windows and doors separately, and do not assume a downtown unit and a later vinyl opening cost the same to replace.",
+    "gutters": "Compact downtown lots in Littlestown leave little room for a downspout to discharge without wetting a walk, a driveway, or the neighbor's grade. Corners sag first, and a short front run can overflow onto the wall. On later streets the eaves are longer and the lawn may accept an outlet, but a swale toward Alloway Creek can still send water back toward the foundation if the discharge is aimed poorly. After a storm, look for splash stripes and standing water at the outlet. Map the legal discharge for this house before choosing a trough size or extending a run.",
+    "gutter_guards": "Gutter protection in Littlestown is only useful if the outlets can still be cleaned, including the tight downtown corners and any rear run hidden by a porch or a fence. Tree cover and a creek-side lot load more debris than a bare later street. A cover on a twisted or undersized trough will not sit flat and will overflow at the low corner. Confirm the hanging edge and the downspout size first. Write the ladder path and the cleaning plan for this 17340 address; a sealed system on a narrow downtown lot is a different decision from a cover on a wide, open eave."
+  },
+  {
+    "slug": "abbottstown-pa",
+    "name": "Abbottstown",
+    "county": "adams",
+    "kind": "borough",
+    "zips": [
+      "17301"
+    ],
+    "neighbors": [
+      "new-oxford-pa",
+      "mcsherrystown-pa"
+    ],
+    "hook": "Abbottstown's small US 30 square at the Adams–York line",
+    "research": {
+      "housing": {
+        "units": 359,
+        "units_moe": 65,
+        "median_year": 1974,
+        "pct_detached": 64,
+        "pct_attached": 4,
+        "pct_pre1939": 26,
+        "detached": 230,
+        "attached": 15,
+        "older": 95
+      },
+      "scope": "Abbottstown, PA",
+      "permit": "Abbottstown Borough is the municipality for houses inside the borough. Check with the borough before changing roof structure, siding, or window and door openings. The borough sits near the York County line, and a 17301 mailing name can reach into Berwick Township or beyond; use the parcel record for the correct office.",
+      "storm": "Abbottstown is a small, slightly elevated crossroads on US 30. Highway runoff and tight square lots matter more here than a named creek through the middle of town. After a storm, photograph your own roof edge, the front gutter, and where water leaves the lot. This page does not assign flood depths.",
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=16000US4200116",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/4/query?where=GEOID%3D%274200116%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://www.census.gov/geographies/reference-files/2020/geo/relationship-files.html",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.adamscountypa.gov/"
+      ]
+    },
+    "meta": {
+      "town": "Roofing, siding, windows and doors, gutters, and gutter protection in Abbottstown, PA, a small borough on US 30.",
+      "roofing": "Roofing in Abbottstown, PA. Scope the short square-block roofs and the later planes just off the Lincoln Highway.",
+      "siding": "Siding in Abbottstown, PA. Separate masonry street faces from later cladding on this small US 30 borough.",
+      "windows": "Windows and doors in Abbottstown, PA. Count highway-facing sash and quieter side openings for a written estimate.",
+      "gutters": "Gutters in Abbottstown, PA. Plan outlets on compact square lots that already share space with US 30.",
+      "gutter_guards": "Gutter protection in Abbottstown, PA. Account for highway grit and tight access before covering the troughs."
+    },
+    "town": "Abbottstown is a small borough on US 30 at the eastern edge of Adams County, almost on the York County line. The old square and the first ring of streets still hold most of the older houses: short brick and frame buildings, modest commercial fronts, and lots that end quickly at a rear alley or a neighbor. A thinner band of later houses sits off the highway. There is no large suburban grid here, and there is no reason to treat the place as a smaller copy of New Oxford just because both sit on the Lincoln Highway.\n\nThe mailing ZIP, 17301, reaches beyond the borough, including into Berwick Township. A house with an Abbottstown postal name may not be in the borough at all. The highway itself is the local condition: grit, noise, and a front elevation that weathers differently from a side street fifty yards off the square. Confirm the parcel, then read the actual roof and lot, not the road number.",
+    "roofing": "An Abbottstown roof on the square is a short plane, often broken by a porch and a small rear addition. There is not much ridge length, so the junctions and the wall flashing do more of the work than a long field of shingles would. Later houses just off US 30 add a wider eave or a simpler gable, and those should be scoped as their own shape. The front slope takes highway sun and grit; the rear slope may sit in shade. Staging on a tiny lot next to the highway is part of the job. Write the transitions and the access, not a farm-scale square count borrowed from the countryside around 17301.",
+    "roof_repair": "Water in Abbottstown usually shows at a porch-to-wall joint, a rear shed flashing, or a pipe boot on a small roof that has few other penetrations. Because the planes are short, a failed detail can wet a large share of the rooms under that roof. Field shingles may still flex. Highway-facing metal and sealant age faster than the same parts on a shaded rear slope. Identify the junction. A square-block flash against brick and a lifted starter course on a later house off the highway are not the same patch, even though both sit inside a very small borough.",
+    "siding": "Many Abbottstown street faces are masonry or painted frame, with later siding on a side or rear wall that sees less of the square and more of the weather. Vinyl on a west or south wall takes highway sun. Tight clearance at grade often means a splash stripe from a short downspout. There are not many large, fully vinyl later tracts inside the borough, so an estimate should stay with the elevations that actually exist on the house. Do not price an Abbottstown wall as if it were a long suburban side on a deep lot. Name the material on each face and how it meets the neighbor.",
+    "windows": "Openings that face US 30 in Abbottstown take more grit and sun than openings on a side street. Street sash may still be wood, later vinyl, or a mix, and changing only the front pair changes the face of a very small square. Rear openings are often a different size and a later generation of frame. Include the entry door when that unit is part of the work. Because the borough is small, it is tempting to reuse a New Oxford or Hanover-area window price; the openings still have to be measured here. Count each unit and note the exposure.",
+    "gutters": "Abbottstown lots around the square leave little room to discharge a downspout without wetting a walk, the highway edge, or a neighbor's yard. Short troughs turn often, and the front run collects grit from US 30 as well as leaves. A sagging corner is usually the first failure. Off-square lots have slightly more lawn, but the grade may still fall toward a driveway or the road. Map the outlet for this property before choosing a trough or moving a downspout. The problem is rarely a long eave; it is where the water is allowed to land.",
+    "gutter_guards": "A cover on an Abbottstown gutter has to handle highway grit as well as leaves, and it has to leave a way to reach outlets on a tiny lot beside US 30. Dust that packs under a screen will overflow even when the cover looks clean from the street. Confirm the trough is straight and adequately sized before adding a system; many of these runs are short and already slightly twisted at the corners. Write the cleaning access for this address. A sealed cover that cannot be opened is a poor fit for a square-block eave that already clogs at the turns."
+  },
+  {
+    "slug": "bendersville-pa",
+    "name": "Bendersville",
+    "county": "adams",
+    "kind": "borough",
+    "zips": [
+      "17306"
+    ],
+    "neighbors": [
+      "gettysburg-pa"
+    ],
+    "hook": "Bendersville in Adams County's northern fruit belt",
+    "research": {
+      "housing": {
+        "units": 227,
+        "units_moe": 68,
+        "median_year": 1951,
+        "pct_detached": 65,
+        "pct_attached": 19,
+        "pct_pre1939": 35,
+        "detached": 147,
+        "attached": 44,
+        "older": 79
+      },
+      "scope": "Bendersville, PA",
+      "permit": "Bendersville Borough is the municipality for houses inside the borough line. Ask the borough what it requires before changing roof structure, siding, or window and door openings. A 17306 mailing address can reach surrounding townships in the fruit belt; confirm the parcel jurisdiction, not just the postal name.",
+      "storm": "Bendersville sits in the northern Adams fruit belt, with South Mountain close enough to change wind and shade from one street to the next. Orchard spray and leaf drop are a local debris condition, not a flood map. After a storm, photograph your own roof edge and outlets from the ground. This page does not assign flood depths.",
+      "sources": [
+        "https://api.censusreporter.org/1.0/data/show/acs2024_5yr?table_ids=B25024,B25034,B25035&geo_ids=16000US4205536",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/4/query?where=GEOID%3D%274205536%27&outFields=NAME,POP100&returnGeometry=false&f=json",
+        "https://www.census.gov/geographies/reference-files/2020/geo/relationship-files.html",
+        "https://www.puc.beta.pa.gov/telecommunications/area-codes/",
+        "https://www.adamscountypa.gov/"
+      ]
+    },
+    "meta": {
+      "town": "Roofing, siding, windows and doors, gutters, and gutter protection in Bendersville, PA, in the northern Adams fruit belt.",
+      "roofing": "Roofing in Bendersville, PA. Scope the small borough planes and the way South Mountain weather hits each slope.",
+      "siding": "Siding in Bendersville, PA. Plan wall work on compact fruit-belt lots, not on a Gettysburg or highway square.",
+      "windows": "Windows and doors in Bendersville, PA. Count older frames and later replacements on this small northern borough.",
+      "gutters": "Gutters in Bendersville, PA. Plan outlets for orchard debris, tight lots, and runoff toward the lower streets.",
+      "gutter_guards": "Gutter protection in Bendersville, PA. Account for leaf and blossom debris before covering the troughs."
+    },
+    "town": "Bendersville is a small borough in northern Adams County, in the fruit belt north of Gettysburg and toward South Mountain. PA 234 is the through road. The housing stock is a tight cluster of older frame and brick houses, a few later infill buildings, and almost none of the tourist-commercial pattern that defines Gettysburg. Lots are modest. Orchards and open ground come up quickly at the edge of town, which means more wind at some ridges and more leaf and blossom debris in the gutters than a sheltered in-town street would see.\n\nA 17306 mailing label can belong to a township house well outside the borough. This page is the borough. It is not a Gettysburg neighborhood, and it is not interchangeable with Biglerville or York Springs just because those names share the same agricultural landscape. Confirm the municipality on the parcel, then look at whether the house sits in the older core or on a slightly more open edge lot facing the mountain or the orchards.",
+    "roofing": "Bendersville roofs are mostly short residential gables, sometimes with a porch and a small rear addition, on lots that do not offer much staging room. The field of shingles is not large, so flashing, ridge, and the eaves do a lot of the weather work. Slopes that face the mountain weather differently from slopes that face the orchards and the afternoon sun. Ice at a shaded eave is a winter condition here in a way a tight, heated Gettysburg block may not see as often. Write the plane, the access, and those exposures. A square-foot price borrowed from a larger Adams borough hides how small and how open some of these roofs are.",
+    "roof_repair": "On a small Bendersville roof, a failed boot, a lifted first course, or an open joint at a porch can wet a large share of the rooms underneath because there is not much roof to begin with. Field shingles may still be sound. Shaded mountain-facing slopes stay wet longer; sun-facing slopes cook the sealant and the boots. Orchard debris packed against a step flashing can look like a leak in the field when the problem is at the wall. Name the detail and the slope. This is not a tourist-district parapet problem and not a shared-ridge problem like McSherrystown.",
+    "siding": "Walls in Bendersville are mostly painted frame or a later vinyl or aluminum cover, with some masonry at the street on older buildings. There is little of the dense party-wall pattern seen on the Hanover side of the county. Wind across open orchard ground can fatigue unlocked vinyl on an exposed gable. Splash at grade often means a short downspout and a lot that falls toward the wall. An estimate should say which elevations are included and how the corner boards and band will be handled. Do not price these walls as if they were a row house in a tight borough or a long suburban side in a later tract.",
+    "windows": "Openings in Bendersville are a mix of older wood sash and later replacements, often on the same house, because the borough is small and work has been done a wall at a time. Replacing only the street pair changes the face of a very short block. Rear openings over additions are usually a different size. Wind and driving rain off the open ground can test a weak sash or a failed insulating unit harder than a sheltered lot would. Count each window and door. There is no reason to reuse a Gettysburg or New Oxford opening schedule for a fruit-belt house this size.",
+    "gutters": "Bendersville gutters collect more blossom, leaf, and twig debris than a town without orchards at the edge. The runs themselves are short. The drainage question is whether a downspout can discharge without wetting the foundation or sending water toward a neighbor on a modest lot. Lower streets take runoff from slightly higher ground in town. After a hard rain, look at the outlet and the splash line, not just the trough. Size the gutters and pick the discharge for this lot, including winter ice at a shaded eave, rather than copying a highway-borough gutter plan.",
+    "gutter_guards": "Gutter protection is a practical question in Bendersville because orchard and street-tree debris loads the troughs seasonally. A cover still has to be cleanable; fine blossom and seed can pack under a screen and overflow at a corner. Tight lots and rear additions can block the ladder path to an outlet. Confirm the existing trough is sound and correctly pitched before adding a system. Spell out how this 17306 eave will be reached and cleaned. A sealed cover that cannot be opened will not help a short fruit-belt eave that already clogs after petal fall."
+  }
+]

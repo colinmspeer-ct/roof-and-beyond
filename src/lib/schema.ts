@@ -36,7 +36,7 @@ export function companyNode() {
     openingHours: "Mo-Su 09:00-20:00",
     address: {
       "@type": "PostalAddress",
-      addressLocality: "Media",
+      addressLocality: "Mechanicsburg",
       addressRegion: "PA",
       addressCountry: "US",
     },

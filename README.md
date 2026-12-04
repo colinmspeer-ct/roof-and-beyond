@@ -1,6 +1,6 @@
 # Roof & Beyond Home Solutions
 
-Marketing site for **Roof & Beyond Home Solutions**, the DBA of **Pro Tech Brands LLC**. Phone (717) 804-0990, email colin@roofnbeyond.com, hours 9 AM to 8 PM every day, location Media, PA 19063. PA HIC #PA240642 is held by Pro Tech Brands LLC. This repository does not change DNS.
+Marketing site for **Roof & Beyond Home Solutions**, the DBA of **Pro Tech Brands LLC**. Phone (717) 804-0990, email colin@roofnbeyond.com, hours 9 AM to 8 PM every day, location Mechanicsburg, PA. PA HIC #PA240642 is held by Pro Tech Brands LLC. This repository does not change DNS.
 
 ## Launch build
 
@@ -40,7 +40,7 @@ npm run check:links
 
 `npm run build` writes `out/` with `CNAME` and `.nojekyll`. GitHub Actions (`.github/workflows/pages.yml`) uploads that folder to GitHub Pages. There is no `basePath`. DNS is not changed by this repository.
 
-The estimate form is the HighLevel Roofing Services Registration embed in `src/components/estimate-form.tsx`. The public location is Media, PA. No street address is published.
+The estimate form is the HighLevel Roofing Services Registration embed in `src/components/estimate-form.tsx`. The public location is Mechanicsburg, PA. No street address is published.
 
 ## Scope
 

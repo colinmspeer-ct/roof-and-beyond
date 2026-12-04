@@ -18,6 +18,9 @@ from towns_delaware import TOWNS as DELAWARE  # noqa: E402
 from towns_york import TOWNS as YORK  # noqa: E402
 from towns_cumberland import FACTS as CUMBERLAND_FACTS, TOWNS as CUMBERLAND  # noqa: E402
 from towns_extension import DAUPHIN, YORK_EXTENSION  # noqa: E402
+from towns_adams import TOWNS as ADAMS  # noqa: E402
+from towns_franklin import TOWNS as FRANKLIN  # noqa: E402
+from towns_lebanon import TOWNS as LEBANON  # noqa: E402
 
 FACTS_PATH = ROOT / "scripts" / "data" / "local_facts.json"
 OUT_PATH = ROOT / "scripts" / "data" / "local_copy.json"
@@ -572,7 +575,7 @@ def similarity_report(pages: list[tuple[str, str]]) -> tuple[int, float, str]:
 
 def main() -> None:
     facts = json.loads(FACTS_PATH.read_text())
-    towns = LANCASTER + LANCASTER_REST + CHESTER + DELAWARE + YORK + YORK_EXTENSION + CUMBERLAND + DAUPHIN
+    towns = LANCASTER + LANCASTER_REST + CHESTER + DELAWARE + YORK + YORK_EXTENSION + CUMBERLAND + DAUPHIN + ADAMS + FRANKLIN + LEBANON
     copy = build_copy(towns, facts)
     shared12, score, pair = similarity_report(article_texts(towns))
     print(f"shared12={shared12} jaccard={score:.4f} {pair}")

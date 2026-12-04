@@ -1,16 +1,17 @@
 /**
  * Advertised Pennsylvania service area, in the order requested
- * (partner notes, Dec 4, 2026). Counties with existing town
- * pages keep a slug; Adams, Franklin, and Lebanon are listed
- * only. Chester and Delaware county/town pages stay published
- * so existing URLs do not 404, but they are not in this list.
+ * (partner notes, Dec 4, 2026). All seven advertised counties
+ * now have county hubs and town pages. Chester and Delaware
+ * county/town pages stay published so existing URLs do not
+ * 404, but they are not in this list.
  */
 export const serviceAreaCounties = [
   {
     name: "Adams County",
     short: "Adams",
-    slug: null,
-    tagline: "Named in our Pennsylvania service area. Town pages are not published yet.",
+    slug: "adams-county-pennsylvania",
+    key: "adams",
+    tagline: "Gettysburg, the US 30 boroughs, and towns on the Hanover side of Adams County.",
   },
   {
     name: "Cumberland County",
@@ -22,8 +23,9 @@ export const serviceAreaCounties = [
   {
     name: "Franklin County",
     short: "Franklin",
-    slug: null,
-    tagline: "Named in our Pennsylvania service area. Town pages are not published yet.",
+    slug: "franklin-county-pennsylvania",
+    key: "franklin",
+    tagline: "Chambersburg, Waynesboro, Greencastle, Mercersburg, and Fayetteville along US 30.",
   },
   {
     name: "York County",
@@ -49,8 +51,9 @@ export const serviceAreaCounties = [
   {
     name: "Lebanon County",
     short: "Lebanon",
-    slug: null,
-    tagline: "Named in our Pennsylvania service area. Town pages are not published yet.",
+    slug: "lebanon-county-pennsylvania",
+    key: "lebanon",
+    tagline: "The city of Lebanon, Palmyra, Annville, and boroughs east and north of the city.",
   },
 ] as const;
 
