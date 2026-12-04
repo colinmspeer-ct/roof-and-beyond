@@ -50,11 +50,10 @@ COUNTIES = {
 
 SERVICES = [
     ("roofing", "Roofing", "roofing"),
-    ("roof_repair", "Roof repair", "roof-repair"),
     ("siding", "Siding", "siding"),
-    ("windows", "Windows", "windows"),
+    ("windows", "Windows and Doors", "windows"),
     ("gutters", "Gutters", "gutters"),
-    ("gutter_guards", "Gutter guards", "gutter-guards"),
+    ("gutter_guards", "Gutter Protection", "gutter-guards"),
 ]
 
 def clean(text: str) -> str:
@@ -72,19 +71,82 @@ def wc(text: str) -> int:
     return len(re.findall(r"[A-Za-z0-9'&-]+", text))
 
 
+def scrub(text: str) -> str:
+    """Rewrite retired service names in published town copy."""
+    if not text:
+        return text
+    replacements = (
+        ("roofing, roof repair, siding, windows, gutters, and gutter guards",
+         "roofing, siding, windows and doors, gutters, and gutter protection"),
+        ("Roofing, roof repair, siding, windows, gutters, and gutter guards",
+         "Roofing, siding, windows and doors, gutters, and gutter protection"),
+        ("roofing, roof repair, siding, windows, gutters, or gutter guards",
+         "roofing, siding, windows and doors, gutters, or gutter protection"),
+        ("Roofing, roof repair, siding, windows, gutters, or gutter guards",
+         "Roofing, siding, windows and doors, gutters, or gutter protection"),
+        ("roofing, roof repair, siding, windows, and gutters",
+         "roofing, siding, windows and doors, and gutters"),
+        ("siding, windows, gutters, and gutter guards",
+         "siding, windows and doors, gutters, and gutter protection"),
+        ("siding, windows, gutters, or gutter guards",
+         "siding, windows and doors, gutters, or gutter protection"),
+        (", roof repair, siding", ", siding"),
+        ("roofing, roof repair, siding", "roofing, siding"),
+        ("Roofing, roof repair, siding", "Roofing, siding"),
+        ("and roof repair,", "and"),
+        ("and roof repair ", "and "),
+        ("or roof repair,", "or"),
+        ("Gutter Guards", "Gutter Protection"),
+        ("gutter guards", "gutter protection"),
+        ("Gutter guards", "Gutter Protection"),
+        ("Gutter Guard", "Gutter Protection"),
+        ("gutter guard", "gutter protection"),
+        ("siding, windows, gutters", "siding, windows and doors, gutters"),
+        ("windows, gutters, and gutter protection", "windows and doors, gutters, and gutter protection"),
+        ("windows, gutters, or gutter protection", "windows and doors, gutters, or gutter protection"),
+        ("a roof repair", "roofing work"),
+        ("A roof repair", "Roofing work"),
+        ("for roof repair", "for roofing"),
+        ("For roof repair", "For roofing"),
+        ("Roof repairs", "Roofing work"),
+        ("roof repairs", "roofing work"),
+        ("Roof Repair", "roofing"),
+        ("roof repair", "roofing work"),
+        ("gutter protection are", "gutter protection is"),
+        ("Gutter Protection are", "Gutter Protection is"),
+        ("windows and doors and doors", "windows and doors"),
+        ("Windows and Doors and Doors", "Windows and Doors"),
+    )
+    for old, new in replacements:
+        text = text.replace(old, new)
+    return text
+
+
+def scrub_tree(value):
+    if isinstance(value, str):
+        return scrub(value)
+    if isinstance(value, list):
+        return [scrub_tree(item) for item in value]
+    if isinstance(value, dict):
+        return {key: scrub_tree(item) for key, item in value.items()}
+    return value
+
+
 META_DETAILS = {
     "roofing": "Get a written scope for roof replacement, including tear-off and flashing.",
     "roof-repair": "Request an estimate for leaks, loose shingles, or damaged flashing.",
     "siding": "Get a written estimate that covers siding, trim, and wall preparation.",
-    "windows": "Request a window replacement estimate based on each opening.",
+    "windows": "Request a window and door estimate based on each opening.",
     "gutters": "Get an estimate for gutter runs, outlets, and downspouts.",
-    "gutter-guards": "Ask which gutter covers fit your roof edge and existing gutters.",
+    "gutter-guards": "Ask which gutter protection fits your roof edge and existing gutters.",
 }
 
 
 def meta_description(name: str, service: str | None = None) -> str:
     if service:
-        label = "window replacement" if service == "windows" else service.replace("-", " ")
+        label = "window and door replacement" if service == "windows" else (
+            "gutter protection" if service == "gutter-guards" else service.replace("-", " ")
+        )
         description = f"Request {label} in {name}, PA. {META_DETAILS[service]}"
     else:
         description = f"Get a written estimate for roofing, siding, windows, or gutters in {name}, PA."
@@ -225,6 +287,7 @@ def main() -> None:
             {"key": key, "label": label, "slug": slug} for key, label, slug in SERVICES
         ],
     }
+    payload = scrub_tree(payload)
     dest = out_dir / "areas.json"
     dest.write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n")
     for key, slugs in by_county.items():

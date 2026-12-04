@@ -57,7 +57,7 @@ const countyFaqs = {
     },
     {
       q: "Does each Lancaster community have its own page?",
-      a: "Yes. The list below links a page for each community, and each of those pages links roofing, roof repair, siding, windows, gutters, and gutter guards.",
+      a: "Yes. The list below links a page for each community, and each of those pages links roofing, siding, windows and doors, gutters, and gutter protection.",
     },
   ],
   chester: [
@@ -153,7 +153,7 @@ export default async function CountyPage({
           <SectionHeading
             eyebrow={`${places.length} towns`}
             title={`Towns we serve in ${county.name}`}
-            intro="Pick your town for local housing figures and links to all six services."
+            intro="Pick your town for local housing figures and links to each exterior service."
           />
           <ul className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
             {places.map((town) => (
@@ -201,7 +201,7 @@ export default async function CountyPage({
           <SectionHeading
             eyebrow="Services"
             title={`Exterior services in ${county.name}`}
-            intro="The same six trades in every town, each with its own written scope."
+            intro="The same five trades in every town, each with its own written scope."
           />
           <div className="mt-10">
             <ServiceCards />

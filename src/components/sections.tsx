@@ -4,7 +4,8 @@ import { serviceOrder, type ServiceSlug } from "@/content/brand";
 import { servicePages } from "@/content/service-pages";
 import { serviceBlurb, servicePhoto } from "@/content/media";
 import { Picture } from "@/components/picture";
-import { counties, countyPath, townsInCounty } from "@/lib/areas";
+import { countyPath, townsInCounty } from "@/lib/areas";
+import { serviceAreaCounties } from "@/content/service-area";
 
 export function ServiceCards({
   hrefFor = (slug) => `/exterior/${slug}/`,
@@ -78,46 +79,53 @@ export function Steps() {
   );
 }
 
-const countyTagline: Record<string, string> = {
-  lancaster: "Brick city rows, river boroughs, and long farmhouse roofs out in the valleys.",
-  chester: "Borough twins, Main Line slate, and newer colonials on suburban lots.",
-  delaware: "The western slice of the county around the Media county seat.",
-  york: "The city, its ring of townships, and the boroughs out toward the river.",
-  cumberland: "West Shore boroughs, Carlisle, and townships across the Cumberland Valley.",
-  dauphin: "Harrisburg, Hershey, and boroughs up the Susquehanna.",
-};
-
 export function CountyCards({ current }: { current?: string }) {
+  const list = serviceAreaCounties.filter((county) => county.slug !== current);
   return (
-    <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
-      {counties
-        .filter((county) => county.slug !== current)
-        .map((county) => {
-          const places = townsInCounty(county.slug);
-          return (
-            <li key={county.slug}>
+    <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+      {list.map((county) => {
+        const places = county.slug ? townsInCounty(county.slug) : [];
+        const body = (
+          <>
+            <span className="flex items-center justify-between">
+              <span aria-hidden="true" className="grid size-11 place-items-center rounded-full bg-sand text-rust">
+                <MapPin className="size-5" />
+              </span>
+              {county.slug ? (
+                <span className="rounded-full bg-paper px-3 py-1 text-xs font-bold text-navy">
+                  {places.length} towns
+                </span>
+              ) : (
+                <span className="rounded-full bg-paper px-3 py-1 text-xs font-bold text-navy">County</span>
+              )}
+            </span>
+            <h3 className="mt-5 text-xl text-navy">{county.name}</h3>
+            <p className="mt-2 flex-1 text-sm leading-6 text-muted">{county.tagline}</p>
+            {county.slug ? (
+              <span className="mt-4 inline-flex items-center gap-1.5 text-[15px] font-bold text-rust">
+                See {county.short} towns
+                <ArrowRight aria-hidden="true" className="size-4 transition group-hover:translate-x-1" />
+              </span>
+            ) : null}
+          </>
+        );
+        return (
+          <li key={county.name}>
+            {county.slug ? (
               <Link
                 href={countyPath(county.slug)}
                 className="group flex h-full flex-col rounded-2xl border border-line bg-white p-6 shadow-card transition hover:-translate-y-0.5 hover:border-navy/30 hover:shadow-lift"
               >
-                <span className="flex items-center justify-between">
-                  <span aria-hidden="true" className="grid size-11 place-items-center rounded-full bg-sand text-rust">
-                    <MapPin className="size-5" />
-                  </span>
-                  <span className="rounded-full bg-paper px-3 py-1 text-xs font-bold text-navy">
-                    {places.length} towns
-                  </span>
-                </span>
-                <h3 className="mt-5 text-xl text-navy">{county.name}</h3>
-                <p className="mt-2 flex-1 text-sm leading-6 text-muted">{countyTagline[county.key]}</p>
-                <span className="mt-4 inline-flex items-center gap-1.5 text-[15px] font-bold text-rust">
-                  See {county.name.replace(" County", "")} towns
-                  <ArrowRight aria-hidden="true" className="size-4 transition group-hover:translate-x-1" />
-                </span>
+                {body}
               </Link>
-            </li>
-          );
-        })}
+            ) : (
+              <div className="flex h-full flex-col rounded-2xl border border-line bg-white p-6 shadow-card">
+                {body}
+              </div>
+            )}
+          </li>
+        );
+      })}
     </ul>
   );
 }

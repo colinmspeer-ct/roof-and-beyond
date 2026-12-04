@@ -26,9 +26,9 @@ SERVICE_KEYS = [
     ("roofing", "Roofing", "roofing"),
     ("roof_repair", "Roof repair", "roof-repair"),
     ("siding", "Siding", "siding"),
-    ("windows", "Windows", "windows"),
+    ("windows", "Windows and Doors", "windows"),
     ("gutters", "Gutters", "gutters"),
-    ("gutter_guards", "Gutter guards", "gutter-guards"),
+    ("gutter_guards", "Gutter Protection", "gutter-guards"),
 ]
 MONTHS = {
     "JAN": "January", "FEB": "February", "MAR": "March", "APR": "April",
@@ -75,7 +75,7 @@ PRICE_NOTES = {
         "condition move a job around inside that band. This is not a local bid."
     ),
     "gutter-guards": (
-        "The same Angi Philadelphia gutter guide, updated July 8, 2026, lists gutter guards around $4 to $11 "
+        "The same Angi Philadelphia gutter guide, updated July 8, 2026, lists gutter protection around $4 to $11 "
         "per linear foot. A cover does not mean the gutter never needs a look, and it is the wrong first step "
         "when the trough or the fascia has already failed."
     ),
@@ -234,9 +234,9 @@ SERVICE_GUIDANCE = {
     ),
     "gutter-guards": (
         "dated", "If your {town} house has been updated before, inspect the gutter profile and roof edge before fitting a cover.",
-        "What affects the cost of gutter guards in {town}?",
+        "What affects the cost of gutter protection in {town}?",
         "The length and profile of each gutter on your {town} house affect the fit. Repair loose gutters before covering them.",
-        "What should I check before adding gutter guards in {town}?",
+        "What should I check before adding gutter protection in {town}?",
         "Look inside the gutters at your {town} house to see whether needles, leaves, or shingle grit are clogging the outlets.",
     ),
 }

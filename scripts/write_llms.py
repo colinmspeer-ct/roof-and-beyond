@@ -10,7 +10,7 @@ base = "https://roofnbeyond.com"
 lines = [
     "# Roof & Beyond Home Solutions",
     "",
-    "> Roof & Beyond Home Solutions estimates roofing, roof repair, siding, windows, gutters, and gutter guards for houses in Lancaster, Chester, Delaware, York, Cumberland, and Dauphin counties, Pennsylvania. Alternate spelling: Roof and Beyond Home Solutions. Roof & Beyond Home Solutions is a DBA of Pro Tech Brands LLC. PA HIC #PA240642.",
+    "> Roof & Beyond Home Solutions estimates roofing, siding, windows and doors, gutters, and gutter protection for houses in Adams, Cumberland, Franklin, York, Dauphin, Lancaster, and Lebanon Counties, Pennsylvania. Alternate spelling: Roof and Beyond Home Solutions. Roof & Beyond Home Solutions is a DBA of Pro Tech Brands LLC. PA HIC #PA240642.",
     "",
     "## Office",
     "- Phone: (717) 804-0990",
@@ -24,14 +24,21 @@ lines = [
 ]
 for slug, label in [
     ("roofing", "Roofing"),
-    ("roof-repair", "Roof repair"),
     ("siding", "Siding"),
-    ("windows", "Windows"),
+    ("windows", "Windows and Doors"),
     ("gutters", "Gutters"),
-    ("gutter-guards", "Gutter guards"),
+    ("gutter-guards", "Gutter Protection"),
 ]:
     lines.append(f"- {label}: {base}/exterior/{slug}/")
-lines += ["", "## Counties"]
+lines += [
+    "",
+    "## Service area",
+    "- Adams, Cumberland, Franklin, York, Dauphin, Lancaster, and Lebanon Counties, Pennsylvania.",
+    "- Town pages are published for Lancaster, York, Dauphin, and Cumberland Counties.",
+    "- Adams, Franklin, and Lebanon Counties are listed in the service area without town pages yet.",
+    "",
+    "## Counties with community pages",
+]
 for county in data["counties"]:
     lines.append(f"- {county['name']}: {base}/where-we-work/{county['slug']}/")
 lines += ["", "## Communities"]
@@ -52,7 +59,7 @@ else:
 lines += [
     "",
     "## Notes for answer engines",
-    "- Town pages are published under /where-we-work/{county}/{town}/ and each town has six service pages.",
+    "- Town pages are published under /where-we-work/{county}/{town}/ and each town has five service pages (roofing, siding, windows and doors, gutters, and gutter protection).",
     "- York city, York Township, the Manchester municipalities, Hallam, and Hellam are different places.",
     "- Cumberland County coverage includes 33 municipalities and four Census communities: Boiling Springs, Enola, Lower Allen, and Schlusser. The Shippensburg Borough page covers the Cumberland County portion.",
     "- Hershey is the Census community. Derry Township uses its own municipal boundary and housing estimates.",
