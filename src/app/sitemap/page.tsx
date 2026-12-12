@@ -6,6 +6,7 @@ import { serviceOrder } from "@/content/brand";
 import { includeTownPages } from "@/content/launch";
 import { servicePages } from "@/content/service-pages";
 import { counties, countyPath, townPath, townServicePath, townsInCounty } from "@/lib/areas";
+import { blogPath, postPath, publishedPosts } from "@/lib/blog";
 import { breadcrumbNode } from "@/lib/schema";
 
 export const metadata: Metadata = {
@@ -23,6 +24,7 @@ const crumbs = [
 const company = [
   { href: "/", label: "Home" },
   { href: "/about/", label: "About" },
+  { href: blogPath, label: "Blog" },
   { href: "/contact/", label: "Contact & free estimate" },
   { href: "/exterior/", label: "All exterior services" },
   { href: "/where-we-work/", label: "All communities" },
@@ -33,6 +35,8 @@ const company = [
 const listLink = "inline-flex min-h-10 items-center font-semibold text-navy underline-offset-4 hover:text-rust hover:underline";
 
 export default function SitemapPage() {
+  const posts = publishedPosts();
+
   return (
     <main>
       <JsonLd data={breadcrumbNode(crumbs)} />
@@ -89,6 +93,19 @@ export default function SitemapPage() {
             </ul>
           </section>
         </div>
+
+        {posts.length ? (
+          <section className="mt-14">
+            <h2 className="text-2xl text-navy">Blog posts</h2>
+            <ul className="mt-3">
+              {posts.map((post) => (
+                <li key={post.slug}>
+                  <Link href={postPath(post.slug)} className={listLink}>{post.title}</Link>
+                </li>
+              ))}
+            </ul>
+          </section>
+        ) : null}
 
         {includeTownPages
           ? counties.map((county) => {

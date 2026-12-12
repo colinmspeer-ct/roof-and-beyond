@@ -101,6 +101,11 @@ export function SiteFooter() {
               </Link>
             </li>
             <li>
+              <Link href="/blog/" className={link}>
+                Blog
+              </Link>
+            </li>
+            <li>
               <Link href="/contact/" className={link}>
                 Contact
               </Link>

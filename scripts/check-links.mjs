@@ -15,7 +15,7 @@ function walk(dir, acc = []) {
 }
 
 function resolveTarget(fromFile, href) {
-  const clean = href.split("#")[0].split("?")[0];
+  const clean = decodeURI(href.split("#")[0].split("?")[0]);
   if (!clean) return null;
   let path;
   if (clean.startsWith("/")) path = join(outDir, clean);

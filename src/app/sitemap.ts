@@ -2,12 +2,13 @@ import type { MetadataRoute } from "next";
 import { brand, serviceOrder } from "@/content/brand";
 import { includeTownPages } from "@/content/launch";
 import { counties, towns, townPath, townServicePath } from "@/lib/areas";
+import { blogPath, postPath, publishedPosts } from "@/lib/blog";
 
 export const dynamic = "force-static";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();
-  const staticPaths = ["/", "/about/", "/contact/", "/privacy/", "/terms/", "/exterior/", "/where-we-work/", "/sitemap/"];
+  const staticPaths = ["/", "/about/", "/contact/", "/privacy/", "/terms/", "/exterior/", "/where-we-work/", "/sitemap/", blogPath];
   const urls: MetadataRoute.Sitemap = staticPaths.map((path) => ({
     url: `${brand.url}${path}`,
     lastModified: now,
@@ -47,6 +48,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
         });
       }
     }
+  }
+  for (const post of publishedPosts()) {
+    urls.push({
+      url: `${brand.url}${postPath(post.slug)}`,
+      lastModified: post.updated ?? post.date,
+    });
   }
   return urls;
 }
