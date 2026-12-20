@@ -90,7 +90,7 @@ export default async function TownServicePage({
     siding: `Siding cost in ${town.name}, PA`,
     windows: `Window and door replacement cost in ${town.name}, PA`,
     gutters: `Gutter cost in ${town.name}, PA`,
-    "gutter-guards": `Gutter protection cost in ${town.name}, PA`,
+    "gutter-protection": `Gutter protection cost in ${town.name}, PA`,
   }[block.slug];
 
   const planning = (
@@ -126,7 +126,7 @@ export default async function TownServicePage({
         sub={town.researched ? block.paragraphs[0].split(". ")[0] + "." : `${block.label} for houses in ${town.name}, ${town.countyName}. ${serviceBlurb[block.slug]}`}
         actions={<HeroActions phoneDisplay={brand.phoneDisplay} phoneTel={brand.phoneTel} />}
         checks={["Free written estimate", `PA HIC #${brand.hic}`, "Houses only"]}
-        aside={<QuickEstimate title={`Free ${block.label.toLowerCase()} estimate in ${town.name}`} />}
+        aside={<QuickEstimate title={`Free ${block.label.toLowerCase()} estimate in ${town.name}`} defaultService={block.slug} lockService town={town.name} county={town.countyName} />}
       />
       <TrustSignals />
 
@@ -214,6 +214,10 @@ export default async function TownServicePage({
       </section>
 
       <EstimateSection
+        defaultService={block.slug}
+        lockService
+        town={town.name}
+        county={town.countyName}
         heading={`Free ${block.label.toLowerCase()} estimate in ${town.name}`}
         body={`Send the ${town.name} address and what you are seeing. The ${block.label.toLowerCase()} scope goes on paper before anything is scheduled.`}
       />

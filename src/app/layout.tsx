@@ -1,8 +1,6 @@
 import type { Metadata } from "next";
 import { Montserrat } from "next/font/google";
-import { MobileActionBar } from "@/components/mobile-action-bar";
-import { SiteFooter } from "@/components/site-footer";
-import { SiteHeader, TopBar } from "@/components/site-header";
+import { SiteChrome } from "@/components/site-chrome";
 import { brand, socialImage } from "@/content/brand";
 import "./globals.css";
 
@@ -18,7 +16,7 @@ const montserrat = Montserrat({
 export const metadata: Metadata = {
   metadataBase: new URL(brand.url),
   title: {
-    default: `${brand.dba} | Roofs, walls, and gutters in seven Pennsylvania counties`,
+    default: `${brand.dba} | Roofing, Gutter Protection, ProVia Windows & Siding in Central PA`,
     template: `%s | ${brand.dba}`,
   },
   description: brand.description,
@@ -39,7 +37,7 @@ export const metadata: Metadata = {
     siteName: brand.dba,
     locale: "en_US",
     title: {
-      default: `${brand.dba} | Roofs, walls, and gutters in seven Pennsylvania counties`,
+      default: `${brand.dba} | Roofing, Gutter Protection, ProVia Windows & Siding in Central PA`,
       template: `%s | ${brand.dba}`,
     },
     description: brand.description,
@@ -60,19 +58,7 @@ export default function RootLayout({
   return (
     <html lang="en" className={montserrat.variable}>
       <body className="flex min-h-screen flex-col font-sans antialiased">
-        <a
-          href="#content"
-          className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded-md focus:bg-orange focus:px-3 focus:py-2 focus:font-bold focus:text-navy"
-        >
-          Skip to content
-        </a>
-        <TopBar />
-        <SiteHeader />
-        <div id="content" className="flex-1 pb-24 md:pb-0">
-          {children}
-        </div>
-        <SiteFooter />
-        <MobileActionBar />
+        <SiteChrome>{children}</SiteChrome>
       </body>
     </html>
   );

@@ -27,7 +27,7 @@ for slug, label in [
     ("siding", "Siding"),
     ("windows", "Windows and Doors"),
     ("gutters", "Gutters"),
-    ("gutter-guards", "Gutter Protection"),
+    ("gutter-protection", "Gutter Protection"),
 ]:
     lines.append(f"- {label}: {base}/exterior/{slug}/")
 lines += [

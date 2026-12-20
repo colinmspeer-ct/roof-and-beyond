@@ -174,7 +174,7 @@ export default async function CountyPage({
         sub={copy.metaDescription}
         actions={<HeroActions phoneDisplay={brand.phoneDisplay} phoneTel={brand.phoneTel} />}
         checks={["Free written estimate", `PA HIC #${brand.hic}`, "Houses only"]}
-        aside={<QuickEstimate title={`Free estimate in ${county.name}`} />}
+        aside={<QuickEstimate title={`Free estimate in ${county.name}`} county={county.name} />}
       />
       <TrustSignals />
 
@@ -247,6 +247,7 @@ export default async function CountyPage({
       </section>
 
       <EstimateSection
+        county={county.name}
         heading={`Get a free estimate in ${county.name}`}
         body="Send the address and what you are seeing on the roof, walls, windows, or gutters. The written scope comes first."
       />

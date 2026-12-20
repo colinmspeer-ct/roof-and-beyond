@@ -4,10 +4,14 @@ export type ServicePage = {
   slug: ServiceSlug;
   label: string;
   nav: string;
+  badge?: string;
+  heroTitle: string;
+  heroHighlight: string;
   metaTitle: string;
   metaDescription: string;
   h1: string;
   lede: string;
+  highlights: { title: string; body: string }[];
   paragraphs: string[];
   faqs: { q: string; a: string }[];
   image: { src: string; alt: string; width: number; height: number };
@@ -18,180 +22,296 @@ export const servicePages: Record<ServiceSlug, ServicePage> = {
     slug: "roofing",
     label: "Roofing",
     nav: "Roofing",
-    metaTitle: "House roofing in Adams, Cumberland, Franklin, York, Dauphin, Lancaster, and Lebanon counties",
+    badge: "GAF & CertainTeed Shingles · Standing-Seam Metal",
+    heroTitle: "Full Roof Replacement Built for",
+    heroHighlight: "Central Pennsylvania Weather",
+    metaTitle: "Roof Replacement in Central PA | Architectural Shingle & Metal Roofing",
     metaDescription:
-      "Full roof replacements for houses across seven Pennsylvania counties, with ventilation, decking, and edge metal called out in the written estimate.",
-    h1: "A new roof starts with the roof that is already there",
-    lede: "Roofing, on this site, means a full covering: the field, the edges, the penetrations, and the way the attic breathes. The written estimate names the slopes in the scope.",
+      "Full residential roof replacements across 7 Central PA counties using GAF & CertainTeed architectural shingles and metal roofing. Free written quote.",
+    h1: "A complete roofing system — not a quick shingle patch",
+    lede: "We replace aging and storm-damaged residential roofs with proven GAF and CertainTeed architectural shingles or standing-seam metal — with decking, ice-and-water barrier, flashing, and balanced ridge ventilation itemized in writing.",
+    highlights: [
+      {
+        title: "GAF & CertainTeed Architectural Shingles",
+        body: "Heavyweight dimensional shingles engineered for Central PA wind, snow loads, and crisp curb appeal.",
+      },
+      {
+        title: "Standing-Seam Metal Roofing",
+        body: "Long-life concealed-fastener metal roofs ideal for farmhouses, porches, and low-maintenance modern upgrades.",
+      },
+      {
+        title: "Complete System Details Included",
+        body: "Full tear-off, wood decking inspection, synthetic underlayment, ice-and-water shield, drip edge, pipe boots, and chimney flashing.",
+      },
+      {
+        title: "Retail & Storm Photo Documentation",
+        body: "Clear on-site photos of hail or wind damage so you have honest facts whether paying retail or reviewing a claim.",
+      },
+    ],
     paragraphs: [
-      "Houses in these seven counties do not share one roof. Lancaster city rows, York split-levels, Cumberland Valley farmhouses, and hillside lots in Franklin or Adams County each shed water differently. A replacement is priced from the slope in front of the crew, including whether the deck is boards or panels and whether the soffit can feed a ridge vent.",
-      "Asphalt is the common covering on later houses. Metal shows up on farmhouses and some porches. Older slate still sits on parts of the Main Line and on some borough streets. Those are different materials. The estimate names the covering proposed for that house.",
-      "Edge metal, chimney flashing, and pipe boots are part of a roof, not extras discovered after tear-off, when they are visible at the visit. If a valley has been coated over and over, the deck under it is inspected before the new field goes down. Closed soffits are not paired with a vented ridge that has no intake.",
-      "Storm photos can document what a slope looks like after wind or hail. They do not decide whether an insurer pays a claim. This page does not state a warranty.",
+      "Homes across Lancaster, York, Cumberland, Dauphin, Adams, Franklin, and Lebanon counties face hot humid summers, freeze-thaw winters, and high-wind storms. A dependable roof replacement starts beneath the shingles: inspecting the roof deck, sealing valleys and eaves with ice-and-water barrier, and pairing soffit intake with properly balanced ridge ventilation.",
+      "We install proven GAF and CertainTeed architectural asphalt shingle systems as well as standing-seam metal roofing. Every material, color option, flashing detail, and decking allowance is spelled out clearly on your written estimate before work is scheduled.",
+      "Whether your roof is reaching the end of its lifespan or took wind and hail damage in a recent storm, we inspect the slopes in person, take clear photos, and give you a straight written scope with zero hidden add-ons.",
     ],
     faqs: [
       {
-        q: "Does a roofing estimate always cover every slope?",
-        a: "No. Roofing here means replacing the covering on the slopes that are in the written scope. The estimate says which slopes are included and which are left alone.",
+        q: "What roofing materials do you install?",
+        a: "We install GAF and CertainTeed architectural asphalt shingle systems as well as standing-seam metal roofing for Central Pennsylvania homes. We walk you through styles and colors during your free on-site estimate.",
       },
       {
-        q: "Do you publish a shingle brand on this page?",
-        a: "No. The written estimate names the covering proposed for that house. This page does not list brands.",
+        q: "What is included in a written roof replacement estimate?",
+        a: "Your written estimate spells out the full tear-off, decking inspection, synthetic underlayment, ice-and-water shield, drip edge, chimney and valley flashing, pipe boots, ridge ventilation, and cleanup.",
       },
       {
-        q: "Does this page state a roof warranty?",
-        a: "No. Any warranty that applies would be written on that house's estimate, not advertised here.",
+        q: "Can you inspect my roof after a hail or wind storm?",
+        a: "Yes. We inspect the roof in person and provide clear photo documentation of missing shingles, bruised mats, or damaged flashing so you know exactly what your roof needs.",
+      },
+      {
+        q: "How do I schedule a free roofing estimate?",
+        a: "Use the 2-step quote form on this page or call (717) 804-0990 any day from 9 AM to 8 PM. We inspect in person and give you a clear written quote.",
       },
     ],
     image: {
-      src: "/images/shingles.webp",
-      alt: "Close view of gray architectural asphalt shingles.",
-      width: 960,
-      height: 640,
+      src: "/images/products/roofing-hero.webp",
+      alt: "Central Pennsylvania home with a newly installed charcoal architectural shingle roof.",
+      width: 1280,
+      height: 720,
+    },
+  },
+  "gutter-protection": {
+    slug: "gutter-protection",
+    label: "Gutter Protection",
+    nav: "Gutter Protection",
+    badge: "Stainless Micro-Mesh Gutter Protection",
+    heroTitle: "Never Clean Gutters Again with",
+    heroHighlight: "Permanent Gutter Protection",
+    metaTitle: "Gutter Protection in Central PA | Micro-Mesh Leaf & Debris Protection",
+    metaDescription:
+      "Stainless micro-mesh gutter protection for Central PA homes. Keep maple leaves, pine needles, and roof grit out of your gutters. Free inspection.",
+    h1: "Engineered to stop maple leaves, pine needles, and roof grit",
+    lede: "Stop climbing ladders every fall and spring. Our stainless micro-mesh gutter protection sheds leaves and pine needles off the top while letting heavy Pennsylvania downpours flow freely into your seamless gutters.",
+    highlights: [
+      {
+        title: "Blocks Fine Debris & Maple Seeds",
+        body: "Surgical-grade micro-mesh keeps out oak tassels, pine needles, maple helicopters, and shingle grit that clog cheap screens.",
+      },
+      {
+        title: "Built for Heavy PA Downpours",
+        body: "Precision mesh draws rainwater cleanly into the gutter trough instead of overshooting onto your siding or foundation.",
+      },
+      {
+        title: "Fits Existing Sound Gutters or New Seamless",
+        body: "We inspect pitch, hangers, fascia, and downspouts first — install on sound existing gutters or pair with new seamless gutters.",
+      },
+      {
+        title: "Protects Fascia, Basements & Walkways",
+        body: "Eliminate overflowing water, rotted wood trim, foundation pooling, and dangerous winter icicles.",
+      },
+    ],
+    paragraphs: [
+      "Central Pennsylvania trees drop debris year-round — spring oak tassels and maple helicopters, summer storm twigs, fall leaves, and winter pine needles. Open gutters pack with wet sludge, pull away from the fascia under weight, and dump rainwater right against your foundation.",
+      "Cheap foam inserts trap wet debris and cheap plastic screens warp or clog. Our low-profile stainless micro-mesh gutter protection mounts cleanly to your roofline, stays nearly invisible from the street, and keeps leaves on top so the wind blows them away.",
+      "Every free inspection includes a full check of your existing gutter alignment, fascia condition, and downspout flow — followed by a straight linear-foot written quote with zero pressure.",
+    ],
+    faqs: [
+      {
+        q: "Does gutter protection block pine needles and maple helicopters?",
+        a: "Yes. Unlike wide-slot plastic screens, fine stainless micro-mesh blocks small debris like pine needles, maple seeds, oak tassels, and shingle grit while letting rainwater pass straight through.",
+      },
+      {
+        q: "Can gutter protection be installed on my existing gutters?",
+        a: "Yes, as long as your existing gutters and fascia are structurally sound. During your free inspection, we check pitch, hangers, and seams first so you know whether protection alone or new seamless gutters makes more sense.",
+      },
+      {
+        q: "Will rainwater overshoot during heavy summer storms?",
+        a: "No. Properly pitched gutters paired with micro-mesh gutter protection handle heavy Pennsylvania rainstorms cleanly without cascading over the front edge.",
+      },
+      {
+        q: "How is gutter protection priced?",
+        a: "We measure your exact linear footage, corners, and roofline height in person and give you a clear written quote on the spot — no inflated gimmick pricing.",
+      },
+    ],
+    image: {
+      src: "/images/products/gutter-protection-hero.webp",
+      alt: "Central Pennsylvania home with seamless gutters and stainless micro-mesh gutter protection.",
+      width: 1280,
+      height: 720,
+    },
+  },
+  windows: {
+    slug: "windows",
+    label: "Windows & Doors",
+    nav: "Windows & Doors",
+    badge: "Authorized ProVia Distributor",
+    heroTitle: "Authorized ProVia",
+    heroHighlight: "Replacement Windows & Doors",
+    metaTitle: "ProVia Replacement Windows in Central PA | Authorized ProVia Distributor",
+    metaDescription:
+      "Authorized ProVia distributor in Central PA for Endure, Aeris, and Aspect replacement windows & patio doors. Honest per-opening written quotes.",
+    h1: "Professional-class ProVia windows — measured and quoted per opening",
+    lede: "As an Authorized ProVia Distributor, we install ProVia Endure, Aeris wood-clad vinyl, and Aspect replacement windows and patio doors — built for Pennsylvania winters and priced honestly line by line.",
+    highlights: [
+      {
+        title: "ProVia Endure™ Vinyl Windows",
+        body: "Multi-chamber insulated frames with ComforTech™ warm-edge glass packages for standout thermal efficiency and quiet comfort.",
+      },
+      {
+        title: "ProVia Aeris™ Wood-Clad & Aspect™ Series",
+        body: "Real wood interiors with low-maintenance vinyl exteriors (Aeris) or streamlined mid-tier performance (Aspect) tailored to your home.",
+      },
+      {
+        title: "Every Style Custom-Measured",
+        body: "Double-Hung, Casement, Slider, Picture, Awning, Bay & Bow windows, plus matching ProVia entry and sliding patio doors.",
+      },
+      {
+        title: "Honest Per-Opening Written Pricing",
+        body: "No inflated 'buy 2 get 2 free' sales games. Every window opening is measured and priced clearly in writing.",
+      },
+    ],
+    paragraphs: [
+      "Drafty sashes, condensation fogged between glass panes, and sticking balances make Pennsylvania winters uncomfortable and drive up heating and cooling bills. As an Authorized ProVia Distributor, Roof & Beyond brings professional-class custom windows directly to Central PA homeowners.",
+      "Whether you choose ProVia Endure vinyl windows for maximum energy efficiency, Aeris wood-clad vinyl for authentic interior woodwork, or Aspect for clean everyday value, every unit is custom-built to your exact openings and finished with crisp exterior trim capping.",
+      "You never have to replace your whole house at once unless you want to. We measure each opening in person and hand you a straightforward, line-by-line written estimate.",
+    ],
+    faqs: [
+      {
+        q: "Are you an authorized ProVia window distributor?",
+        a: "Yes. Roof & Beyond Home Solutions is an Authorized ProVia Distributor, giving you direct access to ProVia Endure, Aeris, and Aspect replacement windows and patio doors.",
+      },
+      {
+        q: "What window styles can you install?",
+        a: "We install Double-Hung, Casement, Horizontal Slider, Picture, Awning, Bay, and Bow windows, as well as ProVia patio and entry doors.",
+      },
+      {
+        q: "Do I have to replace every window in my house at once?",
+        a: "No. Because we measure and price each opening individually, you can replace a few problem windows now or upgrade the entire house at once.",
+      },
+      {
+        q: "Do you handle exterior trim wrapping and old window disposal?",
+        a: "Yes. Your written scope covers precision installation, custom exterior aluminum trim capping where needed, full cleanup, and hauling away old windows.",
+      },
+    ],
+    image: {
+      src: "/images/products/windows-hero.webp",
+      alt: "Central Pennsylvania brick and stone home with newly installed ProVia replacement windows.",
+      width: 1280,
+      height: 720,
     },
   },
   siding: {
     slug: "siding",
     label: "Siding",
     nav: "Siding",
-    metaTitle: "House siding repair and replacement in seven Pennsylvania counties",
+    badge: "Authorized ProVia Distributor",
+    heroTitle: "Authorized ProVia",
+    heroHighlight: "Insulated & Super Polymer Siding",
+    metaTitle: "ProVia Siding Installation in Central PA | CedarMAX & HeartTech Siding",
     metaDescription:
-      "Siding work for vinyl, wood, and fiber cement, with masonry left as masonry unless the estimate says otherwise.",
-    h1: "Wall cladding only works if the water in front of it is solved",
-    lede: "Siding is the skin of the wall. It is not a wrap for every material, and it is not a substitute for a gutter that misses the wall.",
+      "Authorized ProVia siding distributor in Central PA. CedarMAX insulated siding, HeartTech super-polymer lap siding, board & batten, and trim.",
+    h1: "ProVia CedarMAX® Insulated & HeartTech® Siding built to last",
+    lede: "Transform curb appeal and wrap your home in continuous thermal protection. As an Authorized ProVia Distributor, we install CedarMAX insulated siding, HeartTech and Cedar Peaks super-polymer profiles, vertical Board & Batten, and precision soffit & fascia.",
+    highlights: [
+      {
+        title: "ProVia CedarMAX® Insulated Siding",
+        body: "ASTM D7793 certified continuous rigid EPS foam thermal cladding bonded behind an authentic cedar woodgrain super-polymer panel.",
+      },
+      {
+        title: "HeartTech® & Cedar Peaks® Profiles",
+        body: "Heavy-gauge .044-inch to .050-inch super-polymer panels with double-ply nailing hems and high-wind locking systems.",
+      },
+      {
+        title: "Board & Batten + Architectural Accents",
+        body: "Pair horizontal lap siding with crisp vertical board-and-batten gables, wide corner posts, and custom window trim.",
+      },
+      {
+        title: "Complete Moisture & Trim Protection",
+        body: "Inspecting sheathing, housewrap, flashing, vented soffit, and aluminum-wrapped fascia so water stays outside your walls.",
+      },
+    ],
     paragraphs: [
-      "Vinyl, wood, fiber cement, and older aluminum all show up in this region. Brick and stone are a different assembly. Covering sound masonry because a neighboring frame wall needs paint is the wrong scope. The estimate names the material on each elevation.",
-      "Vinyl that buckles was often pinned too tight or butted into a receiver with no room to move in summer. Fiber cement that stains at the first course is often splash from a short downspout or soil piled against the wall. Wood that is soft gets opened and dried before a new layer goes over it. A new layer on wet boards traps the problem.",
-      "Where a roof meets a wall, kickout flashing is what keeps water from running behind the cladding. Replacing the siding and leaving that joint open recreates the stain. Row-house party walls and farmhouse brick gables stay out of a vinyl count unless the scope explicitly includes a different repair there.",
-      "The estimate names the cladding material for each elevation. This page does not list product brands.",
+      "Faded, cracked, or warped siding lets wind-driven rain behind your walls and drags down home value. As an Authorized ProVia Distributor, Roof & Beyond installs ProVia's flagship super-polymer siding systems engineered for Pennsylvania freeze-thaw cycles and high winds.",
+      "ProVia CedarMAX Insulated Siding integrates rigid contoured EPS foam directly behind a thick cedar-grain exterior panel — adding rigidity, impact resistance, sound dampening, and continuous exterior thermal insulation. We also install ProVia HeartTech, Cedar Peaks, and vertical Board & Batten for classic or modern farmhouse elevations.",
+      "Before a single panel goes up, we inspect sheathing, moisture barriers, flashing around windows and doors, and soffit/fascia ventilation — putting every wall and trim detail in writing.",
     ],
     faqs: [
       {
-        q: "Will you cover brick with vinyl?",
-        a: "Not as a default. Sound brick and stone stay masonry. A frame wall that is rotten is a different repair from a brick front on the same house.",
+        q: "What ProVia siding lines do you install?",
+        a: "As an Authorized ProVia Distributor, we install ProVia CedarMAX Super Polymer Insulated Siding, HeartTech (.044-inch) and Cedar Peaks (.046-inch / .050-inch) super-polymer lap siding, vertical Board & Batten, and matching soffit and trim.",
       },
       {
-        q: "Does new siding fix a leak at a window?",
-        a: "Only if the head flashing and the sill are part of the scope. New panels over a failed window joint hide the water.",
+        q: "What is the benefit of ProVia CedarMAX insulated siding?",
+        a: "CedarMAX bonds contoured rigid EPS foam insulation directly behind the siding panel, creating continuous exterior insulation that helps reduce thermal bridging, deaden outside noise, and keep panels rigid and straight.",
       },
       {
-        q: "Are barns and stores included?",
-        a: "A house estimate covers the dwelling walls that were measured. Barns, storefronts, and apartment panels are separate assemblies.",
+        q: "Do you replace soffit, fascia, and window trim at the same time?",
+        a: "Yes. We inspect and quote vented vinyl soffit, aluminum-wrapped fascia, corner posts, and window/door trim capping together so the entire exterior looks cohesive and stays watertight.",
+      },
+      {
+        q: "How do I get a siding estimate?",
+        a: "Request a free on-site measurement using the 2-step form on this page or call (717) 804-0990. We bring color and profile options and provide a clear written scope.",
       },
     ],
     image: {
-      src: "/images/row-houses.webp",
-      alt: "A row of light-colored clapboard houses along a city street.",
-      width: 900,
-      height: 967,
-    },
-  },
-  windows: {
-    slug: "windows",
-    label: "Windows and Doors",
-    nav: "Windows and Doors",
-    metaTitle: "Replacement windows and doors for Pennsylvania houses",
-    metaDescription:
-      "Window and door replacement that lists each opening, separates inserts from full frames, and does not promise an energy-savings percentage.",
-    h1: "Each opening is its own line, not a whole-house guess",
-    lede: "Windows and doors on these houses are a mix of wood sash, vinyl inserts, later full-frame units, and entry or patio doors. The useful estimate says which openings are in the work.",
-    paragraphs: [
-      "A pocket insert is a fair product when the frame and the sill are solid. It is the wrong product when the sill is soft, because the new sash then sits on rot. A full frame is a different opening, a different flashing detail, and often a different look from the sidewalk. Street-facing sash or an entry door on a narrow borough lot changes the front more than a rear bath window.",
-      "Fog between panes is a failed seal in that insulated unit. It is not proof that every window on the elevation has failed. Storm sash that still latches can stay. Balances, locks, and weatherstripping are smaller repairs when the frame is sound.",
-      "This page does not state a percentage of heating or cooling savings. That number depends on the house, the unit, and the install, and it is not known in the abstract. If a borough or township requires a permit for a frame change, that step is part of planning the job.",
-      "Historic-looking streets in Lititz, West Chester, Marietta, Media, and similar boroughs care about what faces the sidewalk. The estimate can leave a sound street sash in place and replace a failed rear unit.",
-    ],
-    faqs: [
-      {
-        q: "Do you quote every window by default?",
-        a: "No. The openings that are failing, or that the owner asked to change, are the ones on the list.",
-      },
-      {
-        q: "What does fogged glass mean?",
-        a: "The seal in that insulated pane has failed. It is a glass condition, not automatically a full-frame replacement.",
-      },
-      {
-        q: "Will new windows cut the heating bill by a set amount?",
-        a: "No percentage is published here. A savings claim would be a guess, and this site does not guess.",
-      },
-    ],
-    image: {
-      src: "/images/window-detail.webp",
-      alt: "A close view of a light-colored window frame, muntin, and screen.",
-      width: 1000,
-      height: 750,
+      src: "/images/products/siding-hero.webp",
+      alt: "Central Pennsylvania home with slate-blue ProVia insulated lap siding and white board-and-batten gables.",
+      width: 1280,
+      height: 720,
     },
   },
   gutters: {
     slug: "gutters",
-    label: "Gutters",
-    nav: "Gutters",
-    metaTitle: "Gutters and downspouts for houses in seven Pennsylvania counties",
+    label: "Seamless Gutters",
+    nav: "Seamless Gutters",
+    badge: "Custom-Extruded Seamless Aluminum",
+    heroTitle: "Custom-Extruded",
+    heroHighlight: "Seamless Gutters & Downspouts",
+    metaTitle: "Seamless Gutter Installation in Central PA | 5 & 6 Inch Gutters",
     metaDescription:
-      "Gutter replacement and repair focused on pitch, outlets, and where the downspout actually discharges.",
-    h1: "A gutter is doing its job only if the water leaves the foundation",
-    lede: "Troughs, hangers, and downspouts are one assembly. A clean gutter that dumps at the wall is still a problem.",
+      "Custom-extruded seamless aluminum gutters, hidden hangers, and properly sized downspouts in Central PA. Optional gutter protection available.",
+    h1: "Seamless gutters built to move water away from your foundation",
+    lede: "Sectional gutters leak at every seam. We custom-fit seamless aluminum gutters with heavy-duty hidden hangers, tight mitered corners, and properly sized downspouts — with optional stainless micro-mesh gutter protection.",
+    highlights: [
+      {
+        title: "Zero Mid-Run Seams",
+        body: "Continuous aluminum troughs custom-cut to your home's exact roofline eliminate leaking joints.",
+      },
+      {
+        title: "Heavy-Duty Hidden Hangers",
+        body: "Screwed securely into solid fascia to hold up against heavy Pennsylvania snow and winter ice.",
+      },
+      {
+        title: "Proper Pitch & Downspout Sizing",
+        body: "Sloped accurately toward oversized downspouts so water drains rapidly away from basements and walkways.",
+      },
+      {
+        title: "Pair with Gutter Protection",
+        body: "Add stainless micro-mesh gutter protection during installation so your new gutters stay clog-free from day one.",
+      },
+    ],
     paragraphs: [
-      "K-style troughs are common on later houses. Half-round still appears on some older eaves. The profile on the house is what gets priced. A long ranch eave moves a lot of water to two outlets. A short borough gable fails first at the inside corner. Those are different layouts.",
-      "Pitch that was never set lets the high end stay dry while the low end overflows. Hangers pull out of fascia that has softened. The quote calls out the fascia board when it will not hold a fastener. Downspout extensions matter on narrow side yards, sloped driveways, and creek-side streets where the grade already runs toward the basement.",
-      "Gutters also protect the wall and the first course of siding. Overflow that sheets behind the cladding shows up as a wall stain that looks like a siding failure. Fixing only the panels leaves the water where it was.",
-      "Gutter protection is a separate service. A new trough does not include a cover unless the estimate says so.",
+      "Roof water is one of the fastest ways to damage fascia boards, siding, landscaping, and basement walls. Old sectional gutters separate at the joints, sag away from the roofline, and spill water right next to your foundation.",
+      "We install continuous seamless aluminum gutters secured with heavy-duty hidden hangers, clean mitered corners, and downspouts placed to carry water safely away from your home. Before hanging new gutters, we inspect the fascia behind them so nothing gets mounted to rotted wood.",
+      "Want to eliminate seasonal gutter cleaning at the same time? Pair your new seamless gutters with our stainless micro-mesh gutter protection in a single visit and one clear written quote.",
     ],
     faqs: [
       {
-        q: "Is cleaning the same as a gutter replacement?",
-        a: "No. Cleaning removes debris. Replacement or repair addresses pitch, hangers, outlets, fascia, and where the leader discharges.",
+        q: "Why are seamless gutters better than sectional gutters?",
+        a: "Sectional gutters have joints every 10 feet that separate and leak over time. Seamless gutters are extruded in one continuous piece per roofline run, leaving joints only at corners and outlets.",
       },
       {
-        q: "Do downspouts get included?",
-        a: "They are part of the assembly when they are on the estimate. An outlet that ends at the foundation is called out, not ignored.",
+        q: "Can I add gutter protection to my new seamless gutters?",
+        a: "Yes. Installing stainless micro-mesh gutter protection at the same time as new seamless gutters keeps them clear of leaves and pine needles from day one.",
       },
       {
-        q: "Are gutter covers included automatically?",
-        a: "No. Covers are scoped on the gutter protection page and only when they fit the debris and the profile.",
+        q: "Do you inspect the fascia board behind the old gutters?",
+        a: "Yes. We check fascia and soffit condition during your free inspection so any soft or rotted wood is addressed before new gutters are mounted.",
       },
     ],
     image: {
-      src: "/images/gutter-rain.webp",
-      alt: "Rain running into a white gutter during a storm.",
-      width: 1000,
-      height: 750,
-    },
-  },
-  "gutter-guards": {
-    slug: "gutter-guards",
-    label: "Gutter Protection",
-    nav: "Gutter Protection",
-    metaTitle: "Gutter protection matched to local trees and gutter profiles",
-    metaDescription:
-      "Gutter protection chosen for the debris on that eave. It changes maintenance. It does not end it.",
-    h1: "Gutter protection has to pass the debris that actually falls here",
-    lede: "Gutter protection is not a promise that a trough will never be touched again. It changes what gets in, and it fails when the mesh and the trees do not match.",
-    paragraphs: [
-      "Maple seeds, oak leaves, pine needles, sycamore pods, and open-field dust each clog a different product. A fine screen under a sycamore can mat and send water over the lip. A cover meant for a woods lot can be a poor fit on a windy hill where the load is grit. The estimate names the trees and the gutter profile on that house.",
-      "Barn eaves, half-round on an older porch, and a K-style run on a ranch are not interchangeable. A residential cover is not assumed on a low commercial roof or a metal barn. Outlets can still plug after a cover is installed. Someone still looks at them after leaf drop.",
-      "This page will not say gutter protection is maintenance-free, lifetime, or clog-proof. It also does not list cover brands.",
-      "If the existing trough is pitched wrong or the fascia is soft, a cover on top of that failure does not fix it. The gutter itself is repaired or replaced first, then a cover is added only where it fits.",
-    ],
-    faqs: [
-      {
-        q: "Will gutter protection mean the gutters never need attention?",
-        a: "No. They reduce what enters. Outlets, corners, and heavy seed years still need a look.",
-      },
-      {
-        q: "Can every gutter take the same cover?",
-        a: "No. Profile, pitch, and the debris from the trees on that lot decide whether a cover belongs there.",
-      },
-      {
-        q: "Which cover brands does this page list?",
-        a: "None. The estimate, if a cover is included, names what is being proposed for that gutter.",
-      },
-    ],
-    image: {
-      src: "/images/gutter-rain.webp",
-      alt: "An open white gutter collecting rain, with no cover installed.",
-      width: 1000,
-      height: 750,
+      src: "/images/products/gutter-protection-with-real.webp",
+      alt: "Clean white seamless aluminum gutter installed neatly along a Pennsylvania roof edge.",
+      width: 1200,
+      height: 900,
     },
   },
 };

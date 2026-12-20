@@ -25,6 +25,8 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run build
+        env:
+          NEXT_PUBLIC_GHL_WEBHOOK_URL: ${{ vars.NEXT_PUBLIC_GHL_WEBHOOK_URL || 'https://services.leadconnectorhq.com/hooks/gOkRomgSshb1EaK7qwXa/webhook-trigger/3b156438-f5ae-4649-9a0b-e0ffec5fa211' }}
       - uses: actions/upload-pages-artifact@v3
         with:
           path: out

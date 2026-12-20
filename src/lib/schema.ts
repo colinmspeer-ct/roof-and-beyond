@@ -15,7 +15,7 @@ export const knowsAbout = [
   { name: "Windows", sameAs: ["https://en.wikipedia.org/wiki/Window", "https://www.wikidata.org/wiki/Q35473"] },
   { name: "Door", sameAs: ["https://en.wikipedia.org/wiki/Door", "https://www.wikidata.org/wiki/Q531"] },
   { name: "Rain gutter", sameAs: ["https://en.wikipedia.org/wiki/Rain_gutter", "https://www.wikidata.org/wiki/Q152833"] },
-  { name: "Gutter Protection", sameAs: ["https://en.wikipedia.org/wiki/Rain_gutter#Gutter_guards"] },
+  { name: "Gutter Protection", sameAs: ["https://en.wikipedia.org/wiki/Rain_gutter"] },
   { name: "Flashing", sameAs: ["https://en.wikipedia.org/wiki/Flashing_(weatherproofing)", "https://www.wikidata.org/wiki/Q647584"] },
   { name: "Soffit", sameAs: ["https://en.wikipedia.org/wiki/Soffit", "https://www.wikidata.org/wiki/Q3488818"] },
 ] as const;

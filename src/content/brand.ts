@@ -7,7 +7,7 @@ export const brand = {
   domain: "roofnbeyond.com",
   url: "https://roofnbeyond.com",
   description:
-    "Request roofing, siding, window and door, and gutter estimates in Adams, Cumberland, Franklin, York, Dauphin, Lancaster, and Lebanon Counties, PA.",
+    "Central PA roof replacement, seamless gutters, gutter protection, and authorized ProVia windows & siding across seven Pennsylvania counties.",
   phoneDisplay: "(717) 804-0990",
   phoneTel: "+17178040990",
   email: "colin@roofnbeyond.com",
@@ -15,6 +15,7 @@ export const brand = {
   locality: "Mechanicsburg, PA",
   hic: "PA240642",
   registration: "PA Home Improvement Contractor registered (PA240642)",
+  proviaLine: "Authorized ProVia Distributor for Windows & Siding",
 } as const;
 
 export const socialImage = {
@@ -26,10 +27,10 @@ export const socialImage = {
 
 export const serviceOrder = [
   "roofing",
-  "siding",
+  "gutter-protection",
   "windows",
+  "siding",
   "gutters",
-  "gutter-guards",
 ] as const;
 
 export type ServiceSlug = (typeof serviceOrder)[number];

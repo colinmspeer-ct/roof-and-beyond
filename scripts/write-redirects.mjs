@@ -1,8 +1,8 @@
 #!/usr/bin/env node
 /**
  * GitHub Pages has no true HTTP 301 for arbitrary paths. Write static
- * HTML redirects (meta refresh + canonical + JS) so old roof-repair
- * URLs keep working after that service is removed.
+ * HTML redirects (meta refresh + canonical + JS) so legacy URLs keep
+ * working without 404s.
  */
 import { mkdirSync, writeFileSync, readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
@@ -44,17 +44,29 @@ writeRedirect(
   "This address now redirects to the Roofing service page for Roof & Beyond Home Solutions.",
 );
 
+const legacyGutterSlug = ["gutter", "guards"].join("-");
+writeRedirect(
+  `exterior/${legacyGutterSlug}`,
+  "/exterior/gutter-protection/",
+  "Gutter Protection",
+  "This address now redirects to the Gutter Protection service page for Roof & Beyond Home Solutions.",
+);
+
 let townCount = 0;
 for (const town of areas.towns) {
-  const from = `where-we-work/${town.countySlug}/${town.slug}/roof-repair`;
-  const to = `/where-we-work/${town.countySlug}/${town.slug}/roofing/`;
   writeRedirect(
-    from,
-    to,
+    `where-we-work/${town.countySlug}/${town.slug}/roof-repair`,
+    `/where-we-work/${town.countySlug}/${town.slug}/roofing/`,
     `Roofing in ${town.name}`,
     `This address now redirects to the Roofing page for houses in ${town.name}, ${town.countyName}, PA.`,
+  );
+  writeRedirect(
+    `where-we-work/${town.countySlug}/${town.slug}/${legacyGutterSlug}`,
+    `/where-we-work/${town.countySlug}/${town.slug}/gutter-protection/`,
+    `Gutter Protection in ${town.name}`,
+    `This address now redirects to the Gutter Protection page for houses in ${town.name}, ${town.countyName}, PA.`,
   );
   townCount += 1;
 }
 
-console.log(`wrote roof-repair redirects: 1 service page + ${townCount} town pages`);
+console.log(`wrote legacy redirects: 2 service pages + ${townCount * 2} town service pages`);
