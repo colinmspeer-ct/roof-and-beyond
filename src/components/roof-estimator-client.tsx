@@ -210,7 +210,8 @@ export function RoofEstimatorClient() {
         <div className="mx-auto flex max-w-4xl items-center justify-between gap-3 px-4 py-3">
           <Link href="/" aria-label={`${brand.dba} home`} className="shrink-0">
             <img
-              src="/brand/rb-combined-logo-on-white-600.png"
+              src="/brand/rb-combined-logo-transparent-600.png"
+              srcSet="/brand/rb-combined-logo-transparent-600.png 600w, /brand/rb-combined-logo-transparent-1200.png 1200w"
               alt={brand.dba}
               width={210}
               height={35}

@@ -46,8 +46,8 @@ export function SiteHeader() {
       <div className="mx-auto flex max-w-7xl items-center gap-3 px-4 py-2.5">
         <Link href="/" className="shrink-0" aria-label={`${brand.dba} home`}>
           <img
-            src="/brand/rb-combined-logo-on-white-600.png"
-            srcSet="/brand/rb-combined-logo-on-white-600.png 600w, /brand/rb-combined-logo-on-white.png 4327w"
+            src="/brand/rb-combined-logo-transparent-600.png"
+            srcSet="/brand/rb-combined-logo-transparent-600.png 600w, /brand/rb-combined-logo-transparent-1200.png 1200w"
             sizes="(min-width: 640px) 189px, 150px"
             alt="Roof & Beyond Home Solutions"
             width={600}

@@ -36,7 +36,8 @@ export function LpTemplate({ config }: { config: LpConfig }) {
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3">
           <div className="flex items-center gap-3">
             <img
-              src="/brand/rb-combined-logo-on-white-600.png"
+              src="/brand/rb-combined-logo-transparent-600.png"
+              srcSet="/brand/rb-combined-logo-transparent-600.png 600w, /brand/rb-combined-logo-transparent-1200.png 1200w"
               alt={brand.dba}
               width={600}
               height={152}
