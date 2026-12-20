@@ -115,7 +115,7 @@ export default async function TownPage({
         sub={town.researched ? town.paragraphs[0].split(". ")[0] + "." : `${servicesOfferedCaps} for houses in ${town.name}, ${town.countyName}. You get the scope in writing before any work is scheduled.`}
         actions={<HeroActions phoneDisplay={brand.phoneDisplay} phoneTel={brand.phoneTel} />}
         checks={["Free written estimate", `PA HIC #${brand.hic}`, "Houses only"]}
-        aside={<QuickEstimate title={`Free estimate in ${town.name}`} />}
+        aside={<QuickEstimate title={`Free estimate in ${town.name}`} town={town.name} county={town.countyName} />}
       />
       <TrustSignals />
 
@@ -193,6 +193,8 @@ export default async function TownPage({
       </section>
 
       <EstimateSection
+        town={town.name}
+        county={town.countyName}
         heading={`Free roofing and exterior estimate in ${town.name}`}
         body={`Send the ${town.name} address and what you are seeing. The written scope comes before anything is scheduled.`}
       />

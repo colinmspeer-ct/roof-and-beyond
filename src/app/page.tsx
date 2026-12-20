@@ -1,23 +1,24 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { ArrowRight, Award, CheckCircle2, Phone, ShieldCheck } from "lucide-react";
+import { EstimateCard } from "@/components/estimate-card";
 import { FaqList } from "@/components/faq-list";
 import { JsonLd } from "@/components/json-ld";
 import { PageCta } from "@/components/page-cta";
-import { EstimateCard } from "@/components/estimate-card";
 import { HeroActions, PageHero } from "@/components/page-hero";
 import { Picture } from "@/components/picture";
-import { ReviewsPlaceholder, VideoPlaceholder } from "@/components/placeholders";
+import { ReviewsPlaceholder } from "@/components/placeholders";
 import { SectionHeading } from "@/components/section-heading";
 import { AnswerBlock, CountyCards, ServiceCards, Steps } from "@/components/sections";
 import { TrustSignals } from "@/components/trust-signals";
 import { brand, socialImage } from "@/content/brand";
-import { serviceAreaList, serviceAreaListLower, serviceAreaTitleList, serviceAreaMetaList, servicesOffered, servicesOfferedCaps } from "@/content/service-area";
-import { photos } from "@/content/media";
+import { serviceAreaListLower, serviceAreaShort } from "@/content/service-area";
+import { productPhotos } from "@/content/media";
 import { companyGraph, faqNode } from "@/lib/schema";
 
-const title = `Roofing Contractor & Roofers in ${serviceAreaTitleList} | ${brand.dba}`;
+const title = `Roofing, Gutter Protection, ProVia Windows & Siding in Central PA | ${brand.dba}`;
 const description =
-  `Get a free roofing, siding, window and door, or gutter estimate in ${serviceAreaMetaList}.`;
+  "Central PA roof replacement (GAF & CertainTeed), micro-mesh gutter protection, and authorized ProVia windows & siding. Free written quotes.";
 
 export const metadata: Metadata = {
   title: { absolute: title },
@@ -26,7 +27,7 @@ export const metadata: Metadata = {
     title,
     description,
     siteName: brand.dba,
-    url: brand.url,
+    url: `${brand.url}/`,
     images: [socialImage],
   },
   alternates: { canonical: "/" },
@@ -34,32 +35,24 @@ export const metadata: Metadata = {
 
 const faqs = [
   {
-    q: "What work does Roof & Beyond Home Solutions do?",
-    a: `Five exterior services: ${servicesOffered}. The estimate says which of those the house actually needs.`,
+    q: "What exterior services does Roof & Beyond Home Solutions specialize in?",
+    a: "We specialize in four core exterior upgrades for Central Pennsylvania homes: full roof replacement (GAF & CertainTeed architectural shingles and standing-seam metal), seamless gutters & stainless micro-mesh gutter protection, Authorized ProVia replacement windows & doors, and Authorized ProVia insulated & super-polymer siding.",
   },
   {
-    q: "Where do you work?",
-    a: `${serviceAreaList}. County pages list the communities by name where town pages are published.`,
+    q: "Which Pennsylvania counties do you serve?",
+    a: `We serve residential homeowners across ${serviceAreaShort} from our base in ${brand.locality}.`,
   },
   {
-    q: "How does a free estimate work?",
-    a: "You send the address and what you are seeing through the estimate form, or you call. Someone looks at the exterior. You get a written scope before any work is scheduled.",
+    q: "Are you an Authorized ProVia Distributor?",
+    a: "Yes. Roof & Beyond Home Solutions is an Authorized ProVia Distributor for replacement windows (Endure, Aeris, Aspect) and siding (CedarMAX insulated siding, HeartTech, Cedar Peaks, and Board & Batten).",
   },
   {
-    q: "Are you a registered Pennsylvania contractor?",
-    a: `${brand.dba} is a DBA of ${brand.legalName}. ${brand.registration}.`,
+    q: "How does your free written estimate work?",
+    a: "Pick your service and ZIP code in our 30-second form or call (717) 804-0990. We inspect your home in person, take exact measurements, and hand you a clear line-by-line written quote with zero pressure.",
   },
   {
-    q: "Can you help after a storm?",
-    a: "A visit can photograph the roof, gutters, siding, and windows and can turn into a written estimate. It does not decide whether an insurance carrier pays a claim.",
-  },
-  {
-    q: "Do you work on commercial buildings?",
-    a: "No. The company works on houses only, from row homes and twins to detached houses and farmhouses.",
-  },
-  {
-    q: "When can I reach someone?",
-    a: `Phones are answered ${brand.hours}. Call ${brand.phoneDisplay} or send the estimate form at any hour.`,
+    q: "Are you registered in Pennsylvania?",
+    a: `Yes. Roof & Beyond Home Solutions (Pro Tech Brands LLC) is a registered Pennsylvania Home Improvement Contractor (PA HIC #${brand.hic}).`,
   },
 ];
 
@@ -68,149 +61,247 @@ export default function HomePage() {
     <main>
       <JsonLd data={companyGraph()} />
       <JsonLd data={faqNode(faqs)} />
+
       <PageHero
-        photo={photos.home}
-        eyebrow="Roofing & exterior contractor · Seven PA counties"
+        photo={productPhotos.roofingHero}
+        eyebrow={`Central PA Exterior Specialists · PA HIC #${brand.hic}`}
         title={
           <>
-            Roofing, siding &amp; gutters for houses in{" "}
-            <span className="text-orange">{serviceAreaListLower}</span>
+            Roofing, Gutter Protection &amp;{" "}
+            <span className="text-orange">ProVia Windows &amp; Siding</span>
           </>
         }
-        sub="Roof replacement, siding, windows and doors, gutters, and gutter protection. A free written estimate comes first, so you know the scope and the price before anything is scheduled."
-        actions={<HeroActions phoneDisplay={brand.phoneDisplay} phoneTel={brand.phoneTel} />}
-        checks={["Free written estimate", `PA HIC #${brand.hic}`, "Open 9 AM–8 PM, 7 days"]}
+        sub={`Full exterior upgrades built for Pennsylvania homes across ${serviceAreaListLower}. In-person inspection and straight line-by-line written quotes — 7 days a week.`}
+        actions={
+          <HeroActions
+            estimateHref="#estimate"
+            estimateLabel="Get My Free Quote"
+            phoneDisplay={brand.phoneDisplay}
+            phoneTel={brand.phoneTel}
+          />
+        }
+        checks={[
+          "GAF & CertainTeed Roofing",
+          "Authorized ProVia Distributor",
+          "Micro-Mesh Gutter Protection",
+        ]}
+        meta={`${brand.hours} · ${brand.locality}`}
         aside={
-          <div id="estimate" className="scroll-mt-24">
-            <EstimateCard contained eager idPrefix="home-estimate" />
-          </div>
+          <EstimateCard
+            idPrefix="hero-estimate"
+            title="Get Your Free Written Estimate"
+            intro="Takes 30 seconds. Pick your project and ZIP code for a straight written quote."
+          />
         }
       />
+
       <TrustSignals />
 
+      {/* Core 4 Exterior Services Showcase */}
       <section className="mx-auto max-w-7xl px-4 py-16 lg:py-20">
-        <div className="grid gap-10 lg:grid-cols-[1.1fr_1fr] lg:items-center">
+        <SectionHeading
+          eyebrow="Four Core Exterior Systems"
+          title="Everything protecting your home — done right the first time"
+          intro="Explore our four core specialties plus seamless gutters. Every quote is measured in person and written line by line."
+        />
+        <div className="mt-10">
+          <ServiceCards />
+        </div>
+      </section>
+
+      {/* Authorized ProVia Distributor Spotlight (Windows & Siding) */}
+      <section className="bg-navy text-white">
+        <div className="mx-auto grid max-w-7xl gap-10 px-4 py-16 lg:grid-cols-2 lg:items-center lg:py-20">
           <div>
-            <SectionHeading
-              eyebrow="Who we are"
-              title="A roofing company that keeps every exterior job separate"
-            />
-            <div className="mt-6">
-              <AnswerBlock>
-                <strong>{brand.dba}</strong> is a residential <strong>roofing</strong> and exterior
-                contractor based in {brand.locality} (PA HIC #{brand.hic}). We estimate{" "}
-                <strong>roof replacement</strong>, <strong>siding</strong>,{" "}
-                <strong>windows and doors</strong>, <strong>gutters</strong>, and <strong>gutter protection</strong> for
-                houses in {serviceAreaListLower}. Call{" "}
-                <a className="font-bold text-navy underline" href={`tel:${brand.phoneTel}`}>
-                  {brand.phoneDisplay}
-                </a>
-                , {brand.hours}.
-              </AnswerBlock>
-            </div>
-            <p className="mt-6 text-lg leading-8 text-muted">
-              A full roof, a wall, a window or door, a gutter, and gutter
-              protection are different scopes. The written estimate names which
-              of those the house needs and which it does not.
+            <p className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-3 py-1 text-xs font-bold uppercase tracking-wider text-orange">
+              <Award aria-hidden="true" className="size-4" />
+              Authorized ProVia Distributor
             </p>
-            <div className="mt-7 flex flex-col gap-3 sm:flex-row">
+            <h2 className="mt-4 text-3xl font-extrabold leading-tight sm:text-4xl">
+              Professional-Class ProVia Windows &amp; Siding for Central PA Homes
+            </h2>
+            <p className="mt-4 text-base leading-7 text-white/85 sm:text-lg">
+              We don&apos;t install flimsy builder-grade vinyl. As an{" "}
+              <strong className="text-white">Authorized ProVia Distributor</strong>, we bring
+              ProVia&apos;s flagship replacement windows and super-polymer insulated siding directly
+              to Pennsylvania homeowners — backed by precision measurement and honest per-opening
+              written pricing.
+            </p>
+            <ul className="mt-6 space-y-3 text-sm sm:text-base">
+              {[
+                "ProVia Endure™, Aeris™ wood-clad vinyl & Aspect™ replacement windows",
+                "ProVia CedarMAX® continuous EPS foam insulated siding & HeartTech® lap siding",
+                "Board & Batten vertical accents, custom exterior trim capping & vented soffit",
+              ].map((item) => (
+                <li key={item} className="flex items-start gap-2.5 text-white/90">
+                  <CheckCircle2 aria-hidden="true" className="mt-0.5 size-5 shrink-0 text-orange" />
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
+            <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <Link
-                href="/exterior/"
-                className="inline-flex h-13 items-center justify-center rounded-lg bg-navy px-6 font-bold text-white hover:bg-navy-deep"
+                href="/exterior/windows/"
+                className="inline-flex h-12 items-center justify-center gap-2 rounded-lg bg-orange px-6 font-extrabold text-navy hover:bg-orange-dark"
               >
-                See all services
+                Explore ProVia Windows
+                <ArrowRight aria-hidden="true" className="size-4" />
               </Link>
               <Link
-                href="/about/"
-                className="inline-flex h-13 items-center justify-center rounded-lg border-2 border-navy px-6 font-bold text-navy hover:bg-navy hover:text-white"
+                href="/exterior/siding/"
+                className="inline-flex h-12 items-center justify-center gap-2 rounded-lg border-2 border-white/80 px-6 font-bold text-white hover:bg-white hover:text-navy"
               >
-                About the company
+                Explore ProVia Siding
               </Link>
             </div>
           </div>
-          <div className="relative">
-            <div className="aspect-[4/3] overflow-hidden rounded-2xl shadow-lift">
+          <div className="grid gap-4 sm:grid-cols-2">
+            <div className="overflow-hidden rounded-2xl border border-white/15 bg-white/5 shadow-lift">
+              <div className="aspect-[4/3] overflow-hidden">
+                <Picture photo={productPhotos.windowsGlassCutaway} sizes="(min-width: 1024px) 300px, 100vw" className="block h-full" />
+              </div>
+              <p className="p-3.5 text-xs font-semibold text-white/90">
+                Multi-chamber insulated window frame &amp; warm-edge glass engineering
+              </p>
+            </div>
+            <div className="overflow-hidden rounded-2xl border border-white/15 bg-white/5 shadow-lift">
+              <div className="aspect-[4/3] overflow-hidden">
+                <Picture photo={productPhotos.sidingInsulatedBacking} sizes="(min-width: 1024px) 300px, 100vw" className="block h-full" />
+              </div>
+              <p className="p-3.5 text-xs font-semibold text-white/90">
+                Contoured rigid EPS foam thermal backing behind cedar-grain siding
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Real With vs. Without Gutter Protection Proof */}
+      <section className="mx-auto max-w-7xl px-4 py-16 lg:py-20">
+        <div className="grid gap-10 lg:grid-cols-2 lg:items-center">
+          <div>
+            <p className="text-xs font-bold uppercase tracking-[0.18em] text-rust">
+              Real Pennsylvania Home Comparison
+            </p>
+            <h2 className="mt-3 text-3xl font-extrabold leading-tight text-navy sm:text-4xl">
+              Without Gutter Protection vs. With Micro-Mesh Gutter Protection
+            </h2>
+            <p className="mt-4 text-base leading-7 text-muted sm:text-lg">
+              Open gutters pack with wet leaves, pine needles, and roof grit — overflowing onto
+              fascia boards and foundations. Stainless micro-mesh gutter protection keeps debris out
+              so rainwater flows straight to your downspouts all year long.
+            </p>
+            <div className="mt-6">
+              <AnswerBlock>
+                <strong>{brand.dba}</strong> is a registered Pennsylvania residential contractor (PA
+                HIC #{brand.hic}) serving {serviceAreaListLower}. Call{" "}
+                <a className="font-bold text-navy underline" href={`tel:${brand.phoneTel}`}>
+                  {brand.phoneDisplay}
+                </a>{" "}
+                ({brand.hours}) for a free written estimate.
+              </AnswerBlock>
+            </div>
+            <div className="mt-7 flex flex-col gap-3 sm:flex-row">
+              <Link
+                href="/exterior/gutter-protection/"
+                className="inline-flex h-12 items-center justify-center gap-2 rounded-lg bg-navy px-6 font-bold text-white hover:bg-navy-deep"
+              >
+                See Gutter Protection Details
+                <ArrowRight aria-hidden="true" className="size-4" />
+              </Link>
+              <a
+                href="#estimate"
+                className="inline-flex h-12 items-center justify-center rounded-lg border-2 border-navy px-6 font-bold text-navy hover:bg-navy hover:text-white"
+              >
+                Request Free Inspection
+              </a>
+            </div>
+          </div>
+          <div>
+            <div className="overflow-hidden rounded-2xl border border-line bg-white shadow-lift">
+              <div className="grid grid-cols-2 bg-navy text-center text-xs font-extrabold uppercase tracking-wider text-white">
+                <span className="border-r border-white/20 py-2.5 text-orange">Without Protection</span>
+                <span className="py-2.5 text-emerald-300">With Gutter Protection</span>
+              </div>
               <Picture
-                photo={photos.storm}
-                sizes="(min-width: 1024px) 560px, 100vw"
-                className="block h-full"
+                photo={productPhotos.gutterProtectionComparison}
+                sizes="(min-width: 1024px) 600px, 100vw"
+                className="block w-full"
               />
             </div>
-            <p className="mt-2 text-xs text-muted">Illustrative photo</p>
+            <p className="mt-2.5 text-xs text-muted">
+              Left: Clogged, overflowing open gutter staining the fascia. Right: Same roof edge protected with stainless micro-mesh gutter protection.
+            </p>
           </div>
         </div>
       </section>
 
       <ReviewsPlaceholder context="home" />
 
-      <section className="bg-paper">
+      {/* 4-Step Process */}
+      <section className="bg-sand">
         <div className="mx-auto max-w-7xl px-4 py-16 lg:py-20">
           <SectionHeading
-            align="center"
-            eyebrow="Exterior services"
-            title="Roofing and exterior services for your house"
-            intro="Pick the job that matches what you are seeing. Each page explains the scope, the common problems, and what goes into the estimate."
+            eyebrow="Simple, Transparent Process"
+            title="From first call to written estimate — zero sales gimmicks"
+            intro="We inspect your house in person and put every material and line item on paper before anything is scheduled."
           />
           <div className="mt-10">
-            <ServiceCards />
+            <Steps />
+          </div>
+          <div className="mt-10 flex flex-col gap-3 sm:flex-row">
+            <a
+              href="#estimate"
+              className="inline-flex h-13 items-center justify-center rounded-lg bg-orange px-6 text-base font-extrabold text-navy hover:bg-orange-dark"
+            >
+              Start My Free Estimate
+            </a>
+            <a
+              href={`tel:${brand.phoneTel}`}
+              className="inline-flex h-13 items-center justify-center gap-2 rounded-lg border-2 border-navy px-6 text-base font-bold text-navy hover:bg-navy hover:text-white"
+            >
+              <Phone aria-hidden="true" className="size-4" />
+              Call {brand.phoneDisplay}
+            </a>
           </div>
         </div>
       </section>
 
-      <section className="mx-auto max-w-7xl px-4 py-16 lg:py-20">
-        <SectionHeading
-          align="center"
-          eyebrow="How it works"
-          title="From first call to written estimate in four steps"
-          intro="No pressure and no surprise line items. The scope is on paper before anyone sets a date."
-        />
-        <div className="mt-10">
-          <Steps />
-        </div>
-        <div className="mt-10 text-center">
-          <a
-            href="#estimate"
-            className="inline-flex h-14 items-center justify-center rounded-lg bg-orange px-8 text-lg font-bold text-navy hover:bg-orange-dark"
-          >
-            Start step one: get a free estimate
-          </a>
-        </div>
-      </section>
-
-      <VideoPlaceholder topic="home" />
-
+      {/* Where We Work */}
       <section className="bg-paper">
         <div className="mx-auto max-w-7xl px-4 py-16 lg:py-20">
           <SectionHeading
-            eyebrow="Where we work"
-            title="Roofers serving seven Pennsylvania counties"
-            intro={`Open a county to see every community by name. Each town page links ${servicesOffered} for houses there.`}
+            eyebrow="Where We Work"
+            title="Serving homeowners across seven Central Pennsylvania counties"
+            intro="Based in Mechanicsburg, PA — providing free on-site estimates 7 days a week across Adams, Cumberland, Franklin, York, Dauphin, Lancaster, and Lebanon counties."
           />
           <div className="mt-10">
             <CountyCards />
           </div>
-          <p className="mt-8 text-[15px] text-muted">
-            Looking for a specific town?{" "}
-            <Link href="/sitemap/" className="font-bold text-navy underline underline-offset-4">
-              Browse the full sitemap
+          <p className="mt-8 flex flex-wrap items-center gap-2 text-[15px] text-muted">
+            <ShieldCheck aria-hidden="true" className="size-4 text-rust" />
+            Looking for your town?{" "}
+            <Link href="/where-we-work/" className="font-bold text-navy underline underline-offset-4">
+              Browse all communities we serve
             </Link>{" "}
             or{" "}
-            <Link href="/where-we-work/" className="font-bold text-navy underline underline-offset-4">
-              see all communities
+            <Link href="/sitemap/" className="font-bold text-navy underline underline-offset-4">
+              view the full sitemap
             </Link>
             .
           </p>
         </div>
       </section>
 
+      {/* FAQs */}
       <section className="mx-auto max-w-3xl px-4 py-16 lg:py-20">
-        <SectionHeading align="center" eyebrow="FAQ" title="Roofing and exterior questions, answered" />
+        <SectionHeading align="center" eyebrow="FAQ" title="Common questions from Pennsylvania homeowners" />
         <FaqList faqs={faqs} openFirst />
       </section>
 
       <PageCta
-        heading="Ready for a straight answer on your roof?"
-        body="Send the address or call. You get a written scope for the roof, walls, windows, or gutters before any work is scheduled."
+        heading="Ready for a straight written quote on your home?"
+        body="Tell us your project and ZIP code or call (717) 804-0990. We inspect in person and put every detail in writing."
         estimateHref="#estimate"
       />
     </main>

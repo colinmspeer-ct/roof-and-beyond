@@ -31,7 +31,7 @@ SERVICE_KEYS = [
     ("siding", "Siding", "siding"),
     ("windows", "Windows and Doors", "windows"),
     ("gutters", "Gutters", "gutters"),
-    ("gutter_guards", "Gutter Protection", "gutter-guards"),
+    ("gutter_guards", "Gutter Protection", "gutter-protection"),
 ]
 MONTHS = {
     "JAN": "January", "FEB": "February", "MAR": "March", "APR": "April",
@@ -77,7 +77,7 @@ PRICE_NOTES = {
         "aluminum about $7 to $12, and a typical project about $737 to $1,998. Outlet location and fascia "
         "condition move a job around inside that band. This is not a local bid."
     ),
-    "gutter-guards": (
+    "gutter-protection": (
         "The same Angi Philadelphia gutter guide, updated July 8, 2026, lists gutter protection around $4 to $11 "
         "per linear foot. A cover does not mean the gutter never needs a look, and it is the wrong first step "
         "when the trough or the fascia has already failed."
@@ -235,7 +235,7 @@ SERVICE_GUIDANCE = {
         "Where should the downspouts at my {town} home go?",
         "Walk the lot at your {town} home and look for a path that carries runoff clear of the foundation.",
     ),
-    "gutter-guards": (
+    "gutter-protection": (
         "dated", "If your {town} house has been updated before, inspect the gutter profile and roof edge before fitting a cover.",
         "What affects the cost of gutter protection in {town}?",
         "The length and profile of each gutter on your {town} house affect the fit. Repair loose gutters before covering them.",
@@ -275,7 +275,7 @@ def build_cumberland_copy(town: dict) -> dict:
         "siding": f"The single-family attached share in {place} is about {attached}%. The detached share in {name} is about {detached}%. At the {name} property, mark any shared edges before pricing.",
         "windows": f"The median year built in {place} is {year}. Of about {units} units in {name}, roughly {early}% date to 1939 or earlier. At your {name} address, check frames for past alterations.",
         "gutters": f"About {detached}% of units in {place} are detached houses. The estimate counts {units} units in {name}. Note where your own {name} lot can take roof runoff.",
-        "gutter-guards": f"The {place} tally is about {units} housing units. Its {year} median dates the structure. At your {name} address, examine the current gutter profile before choosing covers.",
+        "gutter-protection": f"The {place} tally is about {units} housing units. Its {year} median dates the structure. At your {name} address, examine the current gutter profile before choosing covers.",
     }
     services = {}
     for service, (_method, _guidance, cost_q, cost, scope_q, scope) in SERVICE_GUIDANCE.items():
@@ -354,7 +354,7 @@ def build_researched_copy(town: dict) -> dict:
         "siding": f"Of about {total} homes in {name}, about {attached}% are single-family attached. The ACS puts {name}’s detached share at {detached}%.",
         "windows": f"For {name} housing, the ACS gives {year} as the median construction year. About {old}% of {name} homes predate 1940.",
         "gutters": f"About {detached}% of {name} housing units are single-family detached. For {name}, the ACS counts about {total} units overall.",
-        "gutter-guards": f"The ACS counts roughly {total} units in {name}. About {attached}% share the single-family attached classification there.",
+        "gutter-protection": f"The ACS counts roughly {total} units in {name}. About {attached}% share the single-family attached classification there.",
     }
     if geo := fact.get("scope"):
         year_built = str(year)
@@ -393,11 +393,15 @@ def build_researched_copy(town: dict) -> dict:
                 f"Map roof runoff on your {name} property. "
                 f"Follow that drainage to its exit from the {name} lot."
             ),
-            "gutter-guards": (
+            "gutter-protection": (
                 f"The ACS estimates {attached_units} single-family attached homes for {geo}. "
                 f"That is about {attached}% of {name}’s estimated {total} units. "
-                f"The detached count for {name} is estimated at {detached_units}, or roughly {detached}%. "
-                f"Check which outlets on a {name} house are yours. Arrange access for cleaning those {name} gutters before covering them."
+                f"The detached count for {name} is estimated at {detached_units}, or roughly {detached}%. " + [
+                    f"Check which {name} outlets belong to your roofline, then clear those {name} troughs before adding gutter protection.",
+                    f"Confirm shared downspouts on your {name} home and plan ladder clearance for flushing {name} gutters before covering them.",
+                    f"Verify ownership of each {name} outlet and schedule a full {name} trough cleanout ahead of gutter protection installation.",
+                    f"Map which {name} downspouts serve your roofline so the {name} gutters can be flushed clean before covers go on.",
+                ][(sum(ord(c) * (i + 1) for i, c in enumerate(town["slug"]))) % 4]
             ),
         }
         if h.get("median_moe") is not None:

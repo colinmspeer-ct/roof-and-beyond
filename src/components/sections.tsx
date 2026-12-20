@@ -31,17 +31,23 @@ export function ServiceCards({
               href={hrefFor(slug)}
               className="group flex h-full flex-col overflow-hidden rounded-2xl border border-line bg-white shadow-card transition hover:-translate-y-0.5 hover:shadow-lift"
             >
-              {showPhotos && <div className="relative aspect-[16/10] overflow-hidden bg-paper">
-                <Picture
-                  photo={servicePhoto[slug]}
-                  sizes="(min-width: 1024px) 400px, (min-width: 640px) 50vw, 100vw"
-                  className="absolute inset-0"
-                  imgClassName={`transition duration-500 group-hover:scale-105 ${slug === "gutter-guards" ? "object-[30%_80%]" : ""}`}
-                />
-                <p className="absolute bottom-2 left-2 rounded bg-navy-deep/85 px-2 py-1 text-xs text-white">Illustrative photo</p>
-              </div>}
+              {showPhotos && (
+                <div className="relative aspect-[16/10] overflow-hidden bg-paper">
+                  <Picture
+                    photo={servicePhoto[slug]}
+                    sizes="(min-width: 1024px) 400px, (min-width: 640px) 50vw, 100vw"
+                    className="absolute inset-0"
+                    imgClassName="transition duration-500 group-hover:scale-105"
+                  />
+                  {(slug === "windows" || slug === "siding") && (
+                    <span className="absolute left-3 top-3 rounded-full bg-navy/90 px-2.5 py-1 text-[11px] font-bold uppercase tracking-wide text-white shadow-sm">
+                      Authorized ProVia Distributor
+                    </span>
+                  )}
+                </div>
+              )}
               <div className="flex flex-1 flex-col p-5">
-                <h3 className="text-xl text-navy">{page.label}</h3>
+                <h3 className="text-xl font-extrabold text-navy">{page.label}</h3>
                 <p className="mt-2 flex-1 text-[15px] leading-6 text-muted">{blurbFor(slug)}</p>
                 <span className="mt-4 inline-flex items-center gap-1.5 text-[15px] font-bold text-rust">
                   {linkLabel} {page.label.toLowerCase()}
@@ -57,21 +63,21 @@ export function ServiceCards({
 }
 
 export const estimateSteps = [
-  { title: "Tell us the address", body: "Name the service and what you are seeing: a stain, a drip, a soft sill, or a gutter that overflows." },
-  { title: "We look at the exterior", body: "The visit covers the slope, the walls, the openings, and where water leaves the roof." },
-  { title: "You get it in writing", body: "The estimate lists what is included and what is left alone." },
-  { title: "Work follows that scope", body: "Nothing is scheduled until you approve the paper." },
+  { title: "Request your free estimate", body: "Pick your service and ZIP code in 30 seconds — or call (717) 804-0990 any day from 9 AM to 8 PM." },
+  { title: "In-person home inspection", body: "We measure every opening, roofline, wall, or gutter run in person and document what your home needs." },
+  { title: "Clear line-by-line quote", body: "You get a straight written price and material scope with zero high-pressure kitchen-table gimmicks." },
+  { title: "Precision installation", body: "Work starts only when you approve the written scope, followed by thorough cleanup and a final walkthrough." },
 ];
 
 export function Steps() {
   return (
-    <ol className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
+    <ol className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
       {estimateSteps.map((step, index) => (
         <li key={step.title} className="relative rounded-2xl border border-line bg-white p-6 shadow-card">
           <span className="grid size-12 place-items-center rounded-xl bg-navy text-lg font-extrabold text-white">
             {String(index + 1).padStart(2, "0")}
           </span>
-          <h3 className="mt-5 text-xl text-navy">{step.title}</h3>
+          <h3 className="mt-5 text-xl font-bold text-navy">{step.title}</h3>
           <p className="mt-2 text-[15px] leading-6 text-muted">{step.body}</p>
         </li>
       ))}
@@ -85,44 +91,27 @@ export function CountyCards({ current }: { current?: string }) {
     <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
       {list.map((county) => {
         const places = county.slug ? townsInCounty(county.slug) : [];
-        const body = (
-          <>
-            <span className="flex items-center justify-between">
-              <span aria-hidden="true" className="grid size-11 place-items-center rounded-full bg-sand text-rust">
-                <MapPin className="size-5" />
-              </span>
-              {county.slug ? (
-                <span className="rounded-full bg-paper px-3 py-1 text-xs font-bold text-navy">
-                  {places.length} towns
-                </span>
-              ) : (
-                <span className="rounded-full bg-paper px-3 py-1 text-xs font-bold text-navy">County</span>
-              )}
-            </span>
-            <h3 className="mt-5 text-xl text-navy">{county.name}</h3>
-            <p className="mt-2 flex-1 text-sm leading-6 text-muted">{county.tagline}</p>
-            {county.slug ? (
-              <span className="mt-4 inline-flex items-center gap-1.5 text-[15px] font-bold text-rust">
-                See {county.short} towns
-                <ArrowRight aria-hidden="true" className="size-4 transition group-hover:translate-x-1" />
-              </span>
-            ) : null}
-          </>
-        );
         return (
           <li key={county.name}>
-            {county.slug ? (
-              <Link
-                href={countyPath(county.slug)}
-                className="group flex h-full flex-col rounded-2xl border border-line bg-white p-6 shadow-card transition hover:-translate-y-0.5 hover:border-navy/30 hover:shadow-lift"
-              >
-                {body}
-              </Link>
-            ) : (
-              <div className="flex h-full flex-col rounded-2xl border border-line bg-white p-6 shadow-card">
-                {body}
-              </div>
-            )}
+            <Link
+              href={countyPath(county.slug)}
+              className="group flex h-full flex-col rounded-2xl border border-line bg-white p-6 shadow-card transition hover:-translate-y-0.5 hover:border-navy/30 hover:shadow-lift"
+            >
+              <span className="flex items-center justify-between">
+                <span aria-hidden="true" className="grid size-11 place-items-center rounded-full bg-sand text-rust">
+                  <MapPin className="size-5" />
+                </span>
+                <span className="rounded-full bg-paper px-3 py-1 text-xs font-bold text-navy">
+                  {places.length > 0 ? `${places.length} towns` : "Central PA"}
+                </span>
+              </span>
+              <h3 className="mt-5 text-xl font-bold text-navy">{county.name}</h3>
+              <p className="mt-2 flex-1 text-sm leading-6 text-muted">{county.tagline}</p>
+              <span className="mt-4 inline-flex items-center gap-1.5 text-[15px] font-bold text-rust">
+                Explore {county.short} County
+                <ArrowRight aria-hidden="true" className="size-4 transition group-hover:translate-x-1" />
+              </span>
+            </Link>
           </li>
         );
       })}
@@ -130,7 +119,6 @@ export function CountyCards({ current }: { current?: string }) {
   );
 }
 
-/** Quotable fact block high on the page (rulebook AEO: short answer block). */
 export function AnswerBlock({ children }: { children: React.ReactNode }) {
   return (
     <div className="rounded-2xl border-l-4 border-orange bg-sand p-5 text-[17px] leading-8 text-ink sm:p-6">

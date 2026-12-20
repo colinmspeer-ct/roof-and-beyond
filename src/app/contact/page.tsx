@@ -1,26 +1,23 @@
 import type { Metadata } from "next";
-import { Clock, Mail, MapPin, Phone } from "lucide-react";
+import { Clock, MapPin, Phone, ShieldCheck } from "lucide-react";
 import { EstimateCard } from "@/components/estimate-card";
-import { PlainHero } from "@/components/plain-hero";
-import { Steps } from "@/components/sections";
-import { SectionHeading } from "@/components/section-heading";
-import { FaqList } from "@/components/faq-list";
 import { JsonLd } from "@/components/json-ld";
-import { PageCta } from "@/components/page-cta";
-import { servicesOfferedCaps } from "@/content/service-area";
+import { PageHero } from "@/components/page-hero";
+import { TrustSignals } from "@/components/trust-signals";
 import { brand, socialImage } from "@/content/brand";
-import { breadcrumbNode, faqNode } from "@/lib/schema";
-
-const description = `Contact ${brand.dba} for a written estimate on roofing, siding, windows and doors, gutters, or gutter protection. Call ${brand.phoneDisplay}.`;
+import { serviceAreaCounties, serviceAreaListLower } from "@/content/service-area";
+import { productPhotos } from "@/content/media";
+import { breadcrumbNode, companyGraph } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "Contact & Free Roofing Estimate",
-  description,
+  title: "Contact & Free Estimate",
+  description:
+    "Request a free written estimate for roofing, gutter protection, ProVia windows, or ProVia siding in Central PA, or call (717) 804-0990.",
   openGraph: {
-    title: "Contact and free estimate",
-    description,
+    title: "Contact & Free Estimate",
+    description:
+      "Request a free written estimate for roofing, gutter protection, ProVia windows, or ProVia siding in Central PA.",
     siteName: brand.dba,
-    url: `${brand.url}/contact/`,
     images: [socialImage],
   },
   alternates: { canonical: "/contact/" },
@@ -31,98 +28,70 @@ const crumbs = [
   { name: "Contact", path: "/contact/" },
 ];
 
-const faqs = [
-  {
-    q: "Does this form send my message?",
-    a: "Yes. The form on this page is the Roofing Services Registration form. Submitting it sends the inquiry to the company. You may also call (717) 804-0990.",
-  },
-  {
-    q: "What should I include?",
-    a: "The street address, the trade, and what you are seeing. A written scope comes after someone looks at the house.",
-  },
-];
-
 export default function ContactPage() {
   return (
     <main>
       <JsonLd data={breadcrumbNode(crumbs)} />
-      <JsonLd data={faqNode(faqs)} />
-      <PlainHero
+      <JsonLd data={companyGraph()} />
+      <PageHero
+        photo={productPhotos.roofingHero}
         crumbs={crumbs}
-        eyebrow="Free written estimates"
-        title={`Contact ${brand.dba}`}
-        sub={`Call ${brand.phoneDisplay} or send the form. ${servicesOfferedCaps} for houses.`}
+        compact
+        eyebrow={`Free Written Estimate · PA HIC #${brand.hic}`}
+        title={
+          <>
+            Contact <span className="text-orange">{brand.dba}</span>
+          </>
+        }
+        sub={`Schedule your free on-site exterior inspection across ${serviceAreaListLower}. Open 7 days a week from 9 AM to 8 PM.`}
       />
-      <div className="mx-auto grid max-w-7xl gap-10 px-4 py-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)] lg:py-16">
-        <div className="min-w-0">
-          <ul className="grid gap-3 sm:grid-cols-2">
-            <li>
-              <a href={`tel:${brand.phoneTel}`} className="flex h-full items-start gap-3 rounded-2xl border border-line bg-white p-5 shadow-card hover:border-navy/40">
-                <Phone aria-hidden="true" className="mt-0.5 size-5 text-rust" />
-                <span>
-                  <span className="block text-sm text-muted">Call</span>
-                  <span className="block text-lg font-bold text-navy">{brand.phoneDisplay}</span>
-                </span>
-              </a>
-            </li>
-            <li>
-              <a href={`mailto:${brand.email}`} className="flex h-full items-start gap-3 rounded-2xl border border-line bg-white p-5 shadow-card hover:border-navy/40">
-                <Mail aria-hidden="true" className="mt-0.5 size-5 text-rust" />
-                <span className="min-w-0">
-                  <span className="block text-sm text-muted">Email</span>
-                  <span className="block break-words font-bold text-navy">{brand.email}</span>
-                </span>
-              </a>
-            </li>
-            <li className="flex items-start gap-3 rounded-2xl border border-line bg-white p-5 shadow-card">
-              <Clock aria-hidden="true" className="mt-0.5 size-5 text-rust" />
-              <span>
-                <span className="block text-sm text-muted">Hours</span>
-                <span className="block font-bold text-navy">{brand.hours}</span>
-              </span>
-            </li>
-            <li className="flex items-start gap-3 rounded-2xl border border-line bg-white p-5 shadow-card">
-              <MapPin aria-hidden="true" className="mt-0.5 size-5 text-rust" />
-              <span>
-                <span className="block text-sm text-muted">Based in</span>
-                <span className="block font-bold text-navy">{brand.locality}</span>
-              </span>
-            </li>
-          </ul>
-          <article data-unique="true" className="prose-rb mt-10 [&_a]:font-semibold [&_a]:text-navy">
-            <p>
-              Send the address, the trade you think you need, and a short note
-              about the exterior. Someone looks at the house and writes a
-              scope. Work is not scheduled from this form.
-            </p>
-            <p>
-              Call{" "}
-              <a className="underline" href={`tel:${brand.phoneTel}`}>
+      <TrustSignals />
+
+      <section id="estimate" className="scroll-mt-24 mx-auto max-w-7xl px-4 py-14 lg:py-20">
+        <div className="grid gap-10 lg:grid-cols-[1.15fr_0.85fr] lg:items-start">
+          <EstimateCard
+            idPrefix="contact-estimate"
+            title="Start Your Free Written Estimate"
+            intro="Takes 30 seconds. Pick your project and ZIP code and we will reach out promptly to schedule your free inspection."
+          />
+
+          <div className="space-y-6">
+            <div className="rounded-2xl border border-line bg-navy p-6 text-white shadow-lift">
+              <p className="text-xs font-bold uppercase tracking-wider text-orange">Talk With Us Directly</p>
+              <a
+                href={`tel:${brand.phoneTel}`}
+                className="mt-3 flex items-center gap-3 text-3xl font-extrabold text-white hover:text-orange"
+              >
+                <Phone aria-hidden="true" className="size-7 text-orange" />
                 {brand.phoneDisplay}
               </a>
-              . Email {brand.email}. Hours {brand.hours}. {brand.locality}.
-            </p>
-            <h2>Before you write</h2>
-            <FaqList faqs={faqs} openFirst />
-          </article>
-        </div>
-        <div id="estimate" className="scroll-mt-24">
-          <EstimateCard idPrefix="contact-estimate" title="Request your free estimate" eager />
-        </div>
-      </div>
-      <section className="bg-paper">
-        <div className="mx-auto max-w-7xl px-4 py-16">
-          <SectionHeading align="center" eyebrow="What happens next" title="After you send the form" />
-          <div className="mt-10">
-            <Steps />
+              <p className="mt-3 flex items-center gap-2 text-sm text-white/85">
+                <Clock aria-hidden="true" className="size-4 text-orange" />
+                {brand.hours}
+              </p>
+              <p className="mt-2 flex items-center gap-2 text-sm text-white/85">
+                <ShieldCheck aria-hidden="true" className="size-4 text-orange" />
+                PA HIC #{brand.hic} · {brand.locality}
+              </p>
+            </div>
+
+            <div className="rounded-2xl border border-line bg-paper p-6">
+              <h2 className="text-lg font-extrabold text-navy">Central PA Counties We Serve</h2>
+              <ul className="mt-4 flex flex-wrap gap-2">
+                {serviceAreaCounties.map((c) => (
+                  <li
+                    key={c.name}
+                    className="inline-flex items-center gap-1.5 rounded-full border border-line bg-white px-3 py-1.5 text-xs font-bold text-navy"
+                  >
+                    <MapPin aria-hidden="true" className="size-3.5 text-rust" />
+                    {c.name}
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
         </div>
       </section>
-      <PageCta
-        heading="Prefer to talk it through?"
-        body={`Call ${brand.phoneDisplay} or send the form. Both reach the same estimate desk.`}
-        estimateHref="#estimate"
-      />
     </main>
   );
 }

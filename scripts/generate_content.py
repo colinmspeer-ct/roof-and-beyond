@@ -59,7 +59,7 @@ SERVICES = [
     ("siding", "Siding", "siding"),
     ("windows", "Windows and Doors", "windows"),
     ("gutters", "Gutters", "gutters"),
-    ("gutter_guards", "Gutter Protection", "gutter-guards"),
+    ("gutter_guards", "Gutter Protection", "gutter-protection"),
 ]
 
 def clean(text: str) -> str:
@@ -144,14 +144,14 @@ META_DETAILS = {
     "siding": "Get a written estimate that covers siding, trim, and wall preparation.",
     "windows": "Request a window and door estimate based on each opening.",
     "gutters": "Get an estimate for gutter runs, outlets, and downspouts.",
-    "gutter-guards": "Ask which gutter protection fits your roof edge and existing gutters.",
+    "gutter-protection": "Ask which gutter protection fits your roof edge and existing gutters.",
 }
 
 
 def meta_description(name: str, service: str | None = None) -> str:
     if service:
         label = "window and door replacement" if service == "windows" else (
-            "gutter protection" if service == "gutter-guards" else service.replace("-", " ")
+            "gutter protection" if service == "gutter-protection" else service.replace("-", " ")
         )
         description = f"Request {label} in {name}, PA. {META_DETAILS[service]}"
     else:

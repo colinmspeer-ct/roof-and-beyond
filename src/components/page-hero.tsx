@@ -4,10 +4,6 @@ import { Picture } from "@/components/picture";
 import type { Photo } from "@/content/media";
 import { cn } from "@/lib/utils";
 
-/**
- * Full-bleed photo hero with a dark navy overlay. `aside` sits beside the copy
- * on desktop and right below the hero on mobile (see .hero-grid in globals.css).
- */
 export function PageHero({
   photo,
   eyebrow,
@@ -43,16 +39,13 @@ export function PageHero({
         />
         <div
           aria-hidden="true"
-          className="absolute inset-0 bg-[linear-gradient(100deg,rgb(1_20_51/0.94)_0%,rgb(2_31_77/0.86)_45%,rgb(2_31_77/0.55)_100%)]"
+          className="absolute inset-0 bg-[linear-gradient(100deg,rgb(1_20_51/0.93)_0%,rgb(2_31_77/0.84)_48%,rgb(2_31_77/0.52)_100%)]"
         />
-        <span className="absolute bottom-2 left-4 rounded bg-navy-deep/85 px-2 py-1 text-xs text-white">
-          Illustrative photo
-        </span>
       </div>
       <div
         className={cn(
           "hero-copy relative z-10 text-white",
-          compact ? "py-10 sm:py-14" : "py-12 sm:py-16 lg:py-24",
+          compact ? "py-10 sm:py-14" : "py-12 sm:py-16 lg:py-20",
         )}
       >
         {crumbs ? (
@@ -66,13 +59,13 @@ export function PageHero({
             {eyebrow}
           </p>
         ) : null}
-        <h1 className="mt-4 text-[2.15rem] leading-[1.08] sm:text-5xl lg:text-[3.5rem]">{title}</h1>
-        {sub ? <p className="mt-5 max-w-2xl text-lg leading-8 text-white/85">{sub}</p> : null}
+        <h1 className="mt-4 text-[2.15rem] leading-[1.08] sm:text-5xl lg:text-[3.35rem]">{title}</h1>
+        {sub ? <p className="mt-5 max-w-2xl text-lg leading-8 text-white/90">{sub}</p> : null}
         {actions ? <div className="mt-7 flex flex-col gap-3 sm:flex-row">{actions}</div> : null}
         {checks ? <CheckList className="mt-7" items={checks} /> : null}
-        {meta ? <div className="mt-6 text-sm text-white/70">{meta}</div> : null}
+        {meta ? <div className="mt-6 text-sm text-white/75">{meta}</div> : null}
       </div>
-      {aside ? <div className="hero-aside relative z-10 py-6 lg:py-16">{aside}</div> : null}
+      {aside ? <div className="hero-aside relative z-10 py-6 lg:py-14">{aside}</div> : null}
     </section>
   );
 }
@@ -92,13 +85,13 @@ export function HeroActions({
     <>
       <a
         href={estimateHref}
-        className="flex h-14 items-center justify-center rounded-lg bg-orange px-7 text-lg font-bold text-navy shadow-sm hover:bg-orange-dark"
+        className="flex h-14 items-center justify-center rounded-lg bg-orange px-7 text-lg font-extrabold text-navy shadow-sm hover:bg-orange-dark"
       >
         {estimateLabel}
       </a>
       <a
         href={`tel:${phoneTel}`}
-        className="flex h-14 items-center justify-center rounded-lg border-2 border-white bg-white/5 px-7 text-lg font-bold text-white hover:bg-white hover:text-navy"
+        className="flex h-14 items-center justify-center rounded-lg border-2 border-white bg-white/10 px-7 text-lg font-bold text-white hover:bg-white hover:text-navy"
       >
         Call {phoneDisplay}
       </a>

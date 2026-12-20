@@ -3,13 +3,13 @@ import type { Town } from "@/lib/areas";
 
 export type Photo = {
   webp: string;
-  avif: string;
+  avif?: string;
   width: number;
   height: number;
   alt: string;
 };
 
-const file = (name: string, width: number, height: number, alt: string): Photo => ({
+const genFile = (name: string, width: number, height: number, alt: string): Photo => ({
   webp: `/images/gen/${name}.webp`,
   avif: `/images/gen/${name}.avif`,
   width,
@@ -17,121 +17,158 @@ const file = (name: string, width: number, height: number, alt: string): Photo =
   alt,
 });
 
+const productFile = (name: string, width: number, height: number, alt: string): Photo => ({
+  webp: `/images/products/${name}.webp`,
+  width,
+  height,
+  alt,
+});
+
+export const productPhotos = {
+  roofingHero: productFile(
+    "roofing-hero", 1280, 720,
+    "Central Pennsylvania two-story colonial home with a newly installed dark charcoal architectural shingle roof, clean ridge vent, and white seamless gutters.",
+  ),
+  roofingShingleCloseup: productFile(
+    "roofing-shingle-closeup", 1152, 864,
+    "Close-up of newly installed dimensional architectural asphalt shingles in charcoal gray showing deep shadow lines and clean granule texture.",
+  ),
+  roofingMetal: productFile(
+    "roofing-metal", 1152, 864,
+    "Pennsylvania farmhouse with a matte charcoal standing-seam metal roof and crisp vertical seams.",
+  ),
+  roofingCraftsmanship: productFile(
+    "roofing-craftsmanship", 1280, 720,
+    "Roof edge craftsmanship showing aluminum drip edge, valley flashing, and architectural shingle starter course along a clean white fascia.",
+  ),
+  gutterProtectionHero: productFile(
+    "gutter-protection-hero", 1280, 720,
+    "Central Pennsylvania home with white seamless aluminum gutters fitted with low-profile stainless micro-mesh gutter protection beneath autumn trees.",
+  ),
+  gutterProtectionCloseup: productFile(
+    "gutter-protection-closeup", 1152, 864,
+    "Macro view of stainless-steel micro-mesh gutter protection mounted cleanly on a white seamless gutter with autumn maple leaves resting on top unable to enter.",
+  ),
+  gutterProtectionRainFlow: productFile(
+    "gutter-protection-rain-flow", 1152, 864,
+    "Rainwater flowing smoothly through stainless micro-mesh gutter protection into a seamless gutter while leaves and pine needles wash cleanly off the top.",
+  ),
+  gutterProtectionComparison: productFile(
+    "gutter-protection-comparison", 1400, 722,
+    "Side-by-side real home comparison showing a clogged, overflowing unprotected gutter on the left versus a clean stainless micro-mesh gutter protection system on the right.",
+  ),
+  gutterProtectionWithReal: productFile(
+    "gutter-protection-with-real", 1200, 900,
+    "Real Pennsylvania home roof edge equipped with stainless micro-mesh gutter protection keeping the seamless white gutter completely clear.",
+  ),
+  gutterProtectionWithoutReal: productFile(
+    "gutter-protection-without-real", 1200, 900,
+    "Real unprotected residential gutter packed with wet leaves and debris streaking down the white aluminum fascia.",
+  ),
+  windowsHero: productFile(
+    "windows-hero", 1280, 720,
+    "Central Pennsylvania brick and stone home upgraded with energy-efficient white double-hung replacement windows and custom exterior trim capping.",
+  ),
+  windowsDoubleHung: productFile(
+    "windows-double-hung", 1152, 864,
+    "Interior view of a newly installed white vinyl double-hung replacement window with crisp sash lines, cam-lock hardware, and clear multi-pane glass.",
+  ),
+  windowsGlassCutaway: productFile(
+    "windows-glass-cutaway", 1152, 864,
+    "Corner cutaway of a multi-chamber insulated vinyl replacement window frame showing foam-filled thermal chambers, warm-edge spacer, and multi-pane insulated glass.",
+  ),
+  windowsStyles: productFile(
+    "windows-styles", 1280, 720,
+    "Renovated Pennsylvania home featuring coordinated white replacement windows including bay, casement, and double-hung styles.",
+  ),
+  sidingHero: productFile(
+    "siding-hero", 1280, 720,
+    "Central Pennsylvania two-story home newly clad in slate-blue horizontal insulated lap siding paired with crisp white vertical board-and-batten gable accents.",
+  ),
+  sidingTextureCloseup: productFile(
+    "siding-texture-closeup", 1152, 864,
+    "Close-up of deep-shadow-line horizontal super-polymer lap siding with authentic cedar woodgrain texture meeting a crisp white corner trim post.",
+  ),
+  sidingInsulatedBacking: productFile(
+    "siding-insulated-backing", 1152, 864,
+    "Insulated siding panel cross-section showing contoured rigid EPS foam thermal backing bonded behind a textured cedar-grain exterior siding panel.",
+  ),
+  sidingTrimSoffit: productFile(
+    "siding-trim-soffit", 1280, 720,
+    "Exterior eave detail showing white vented vinyl soffit, aluminum-wrapped fascia, seamless gutter tie-in, and vertical board-and-batten siding.",
+  ),
+} as const;
+
 export const photos = {
-  home: file(
-    "home-hero-chester-colonial", 1280, 720,
-    "A colonial house with a stone facade, white siding and a shingle roof. The front elevation shows where roofing, siding and gutter runs meet.",
-  ),
-  farmhouse: file(
-    "roof-replacement-stone-farmhouse", 1280, 720,
-    "A stone farmhouse with dark shingles and a masonry chimney. The roof replacement scene shows the contrast between the chimney and the shingle field.",
-  ),
-  brickColonial: file(
-    "roof-replacement-lancaster-brick-colonial", 1280, 720,
-    "A brick colonial with a dark shingle roof over the main house. The roof replacement scene shows the eaves above the upper windows.",
-  ),
-  crew: file(
-    "roof-replacement-harnessed-crew", 1280, 720,
-    "Roofers wearing safety harnesses work on a pitched roof. The roof replacement crew is spread across the slope.",
-  ),
-  tearOff: file(
-    "roof-replacement-tear-off", 1280, 720,
-    "A roof replacement in progress with shingles pulled back from the deck. The exposed area shows the surface an installer can inspect during tear-off.",
-  ),
-  flashing: file(
-    "roof-repair-chimney-flashing", 1152, 864,
-    "Metal flashing meets a masonry chimney on an asphalt shingle roof. Chimney flashing is the metal that seals where the roof meets the brickwork.",
-  ),
-  iceDam: file(
-    "roof-repair-ice-dam", 1280, 720,
-    "Snow and ice collect along the lower edge of a sloped roof. The frozen edge illustrates where backed-up meltwater can damage the roof edge.",
-  ),
-  storm: file(
-    "storm-damage-missing-shingles", 1024, 1024,
-    "Several asphalt shingles are missing from a roof slope. The bare patches illustrate storm damage that belongs in a roofing estimate.",
-  ),
-  twins: file(
-    "siding-lancaster-twins", 1280, 720,
-    "Two adjoining homes have lap siding above their front porches. The two facades illustrate the trim transitions involved in siding replacement.",
-  ),
-  splitLevel: file(
-    "siding-split-level", 1280, 720,
-    "A split-level house has horizontal siding above a lower wall. The change in exterior finish illustrates a transition to detail during siding replacement.",
-  ),
-  vinyl: file(
-    "siding-vinyl-installation", 1280, 720,
-    "An installer fits horizontal vinyl siding on an exterior wall. The scene shows vinyl siding installation while part of the wall is still exposed.",
-  ),
-  brickRanch: file(
-    "window-replacement-brick-ranch-pair", 1152, 864,
-    "A pair of windows sits side by side in a brick ranch wall. The brick and surrounding trim show the edges to measure for window replacement.",
-  ),
-  stoneOpening: file(
-    "window-replacement-stone-opening", 1152, 864,
-    "A white window sits inside an opening in a stone wall. The masonry and sill frame the window replacement detail.",
-  ),
-  seamless: file(
-    "gutter-installation-seamless", 1280, 720,
-    "A continuous gutter runs along the roof edge beneath the shingles. The seamless gutter installation illustrates how the trough follows the fascia.",
-  ),
-  guards: file(
-    "gutter-guards-fall-maple", 1280, 720,
-    "Maple leaves rest on a cover along the roof edge. The gutter protection screen covers the trough beneath the leaves.",
-  ),
-  street: file("borough-street-mixed-homes", 1120, 630, "A line of houses with different roof heights faces a borough street."),
-  ladder: file("gutter-installation-worker-ladder", 1280, 720, "An installer on a ladder works along a gutter at the eave."),
-  overflow: file("gutter-overflow-heavy-rain", 1280, 720, "Rainwater pours over a gutter lip during a downpour."),
-  aerial: file("neighborhood-aerial-new-roof", 1120, 630, "An overhead view shows several roof shapes and the yards between them."),
-  inspection: file("roof-inspection-harnessed-roofer", 1280, 720, "A harnessed worker inspects a sloped roof."),
-  metal: file("roof-metal-cumberland-limestone-farmhouse", 1280, 720, "A metal roof covers a stone farmhouse."),
-  cape: file("roof-replacement-brick-cape-cod", 1120, 630, "A brick Cape Cod has a shingle roof above its front facade."),
-  rows: file("roof-replacement-harrisburg-brick-rowhomes", 1280, 720, "Attached brick rowhouses sit under closely spaced roof edges."),
-  suburban: file("roof-replacement-suburban-colonial", 1280, 720, "A colonial house has a broad shingle roof and several exterior openings."),
-  ranch: file("roof-replacement-york-brick-ranch", 1280, 720, "A low roof extends across the front of a brick ranch."),
-  winter: file("roof-winter-farmhouse-snow", 1280, 720, "Snow covers a farmhouse roof and the ground around it."),
-  victorian: file("siding-victorian-borough-home", 1200, 675, "A Victorian-style house has decorative trim and siding along its exterior."),
-  tarp: file("storm-damage-emergency-tarp", 1280, 720, "A tarp covers a damaged area on a roof."),
-  tree: file("storm-damage-tree-on-roof", 1280, 720, "A fallen tree rests against a damaged roof."),
-  twinWindows: file("window-siding-brick-twin", 1280, 720, "Windows and siding sit above brickwork on attached homes."),
+  home: productPhotos.roofingHero,
+  farmhouse: genFile("roof-replacement-stone-farmhouse", 1280, 720, "A stone farmhouse with dark architectural shingles and a masonry chimney."),
+  brickColonial: productPhotos.roofingHero,
+  crew: genFile("roof-replacement-harnessed-crew", 1280, 720, "Roofers wearing safety harnesses working across a pitched residential roof slope."),
+  tearOff: genFile("roof-replacement-tear-off", 1280, 720, "A full roof replacement tear-off in progress so the wood decking can be inspected before new underlayment and shingles go down."),
+  flashing: productPhotos.roofingCraftsmanship,
+  iceDam: genFile("roof-repair-ice-dam", 1280, 720, "Snow and ice along the lower edge of a sloped roof where proper ice-and-water barrier and attic ventilation protect the eave."),
+  storm: genFile("storm-damage-missing-shingles", 1024, 1024, "Missing asphalt shingles after wind and storm damage on a residential roof slope."),
+  twins: productPhotos.sidingHero,
+  splitLevel: productPhotos.sidingTextureCloseup,
+  vinyl: productPhotos.sidingInsulatedBacking,
+  brickRanch: productPhotos.windowsHero,
+  stoneOpening: productPhotos.windowsDoubleHung,
+  seamless: productPhotos.gutterProtectionWithReal,
+  protection: productPhotos.gutterProtectionCloseup,
+  street: genFile("borough-street-mixed-homes", 1120, 630, "A Central Pennsylvania borough street with varied residential rooflines."),
+  ladder: genFile("gutter-installation-worker-ladder", 1280, 720, "An exterior technician aligning a seamless gutter along the roof eave."),
+  overflow: productPhotos.gutterProtectionWithoutReal,
+  aerial: genFile("neighborhood-aerial-new-roof", 1120, 630, "An aerial view of Pennsylvania neighborhood rooftops and yards."),
+  inspection: genFile("roof-inspection-harnessed-roofer", 1280, 720, "An on-site roof inspection checking shingles, flashing, and ventilation."),
+  metal: productPhotos.roofingMetal,
+  cape: genFile("roof-replacement-brick-cape-cod", 1120, 630, "A brick Cape Cod home with a fresh architectural shingle roof."),
+  rows: genFile("roof-replacement-harrisburg-brick-rowhomes", 1280, 720, "Central Pennsylvania brick rowhomes with closely spaced roof edges."),
+  suburban: genFile("roof-replacement-suburban-colonial", 1280, 720, "A suburban colonial home with a broad shingle roof and clean exterior trim."),
+  ranch: genFile("roof-replacement-york-brick-ranch", 1280, 720, "A low-slope residential roof across a Pennsylvania brick ranch."),
+  winter: genFile("roof-winter-farmhouse-snow", 1280, 720, "A Pennsylvania farmhouse roof holding up through winter snow."),
+  victorian: productPhotos.sidingTrimSoffit,
+  tarp: genFile("storm-damage-emergency-tarp", 1280, 720, "A roof slope documented and protected after severe wind damage."),
+  tree: genFile("storm-damage-tree-on-roof", 1280, 720, "Storm-related roof impact requiring thorough structural and decking inspection."),
+  twinWindows: productPhotos.windowsStyles,
 } as const;
 
 export const servicePhoto: Record<ServiceSlug, Photo> = {
-  roofing: photos.brickColonial,
-  siding: photos.twins,
-  windows: photos.stoneOpening,
-  gutters: photos.seamless,
-  "gutter-guards": photos.guards,
+  roofing: productPhotos.roofingHero,
+  "gutter-protection": productPhotos.gutterProtectionHero,
+  windows: productPhotos.windowsHero,
+  siding: productPhotos.sidingHero,
+  gutters: productPhotos.gutterProtectionWithReal,
 };
 
 export const serviceGallery: Record<ServiceSlug, Photo[]> = {
-  roofing: [photos.tearOff, photos.crew, photos.storm],
-  siding: [photos.vinyl, photos.splitLevel],
-  windows: [photos.brickRanch, photos.home],
-  gutters: [photos.guards, photos.iceDam],
-  "gutter-guards": [photos.seamless, photos.home],
+  roofing: [productPhotos.roofingShingleCloseup, productPhotos.roofingMetal, productPhotos.roofingCraftsmanship],
+  "gutter-protection": [productPhotos.gutterProtectionComparison, productPhotos.gutterProtectionCloseup, productPhotos.gutterProtectionRainFlow],
+  windows: [productPhotos.windowsDoubleHung, productPhotos.windowsGlassCutaway, productPhotos.windowsStyles],
+  siding: [productPhotos.sidingTextureCloseup, productPhotos.sidingInsulatedBacking, productPhotos.sidingTrimSoffit],
+  gutters: [productPhotos.gutterProtectionWithReal, productPhotos.gutterProtectionComparison, productPhotos.gutterProtectionHero],
 };
 
 export const countyPhoto: Record<Town["county"], Photo> = {
-  lancaster: photos.brickColonial,
-  chester: photos.home,
-  delaware: photos.twins,
-  york: photos.splitLevel,
-  cumberland: photos.farmhouse,
+  lancaster: productPhotos.roofingHero,
+  chester: productPhotos.windowsHero,
+  delaware: productPhotos.sidingHero,
+  york: productPhotos.gutterProtectionHero,
+  cumberland: productPhotos.roofingMetal,
   dauphin: photos.rows,
-  adams: photos.victorian,
-  franklin: photos.metal,
-  lebanon: photos.street,
+  adams: productPhotos.sidingTrimSoffit,
+  franklin: productPhotos.roofingMetal,
+  lebanon: productPhotos.windowsStyles,
 };
 
-const boroughPhotos = [photos.rows, photos.victorian, photos.street, photos.twinWindows, photos.cape];
-const townshipPhotos = [photos.metal, photos.ranch, photos.winter, photos.suburban, photos.aerial];
+const boroughPhotos = [productPhotos.roofingHero, productPhotos.sidingHero, productPhotos.windowsHero, productPhotos.gutterProtectionHero, photos.cape];
+const townshipPhotos = [productPhotos.roofingMetal, productPhotos.gutterProtectionWithReal, productPhotos.windowsStyles, productPhotos.sidingTextureCloseup, photos.suburban];
 
 const localServicePhotos: Record<ServiceSlug, Photo[]> = {
-  roofing: [photos.brickColonial, photos.inspection, photos.crew, photos.tearOff, photos.aerial],
-  siding: [photos.twins, photos.vinyl, photos.victorian, photos.splitLevel, photos.twinWindows],
-  windows: [photos.stoneOpening, photos.brickRanch, photos.twinWindows, photos.cape, photos.ranch],
-  gutters: [photos.seamless, photos.overflow, photos.ladder, photos.winter, photos.iceDam],
-  "gutter-guards": [photos.guards, photos.ladder, photos.overflow, photos.seamless, photos.winter],
+  roofing: [productPhotos.roofingHero, productPhotos.roofingShingleCloseup, productPhotos.roofingMetal, productPhotos.roofingCraftsmanship, photos.cape],
+  "gutter-protection": [productPhotos.gutterProtectionHero, productPhotos.gutterProtectionComparison, productPhotos.gutterProtectionCloseup, productPhotos.gutterProtectionRainFlow, productPhotos.gutterProtectionWithReal],
+  windows: [productPhotos.windowsHero, productPhotos.windowsDoubleHung, productPhotos.windowsGlassCutaway, productPhotos.windowsStyles, productPhotos.windowsHero],
+  siding: [productPhotos.sidingHero, productPhotos.sidingTextureCloseup, productPhotos.sidingInsulatedBacking, productPhotos.sidingTrimSoffit, productPhotos.sidingHero],
+  gutters: [productPhotos.gutterProtectionWithReal, productPhotos.gutterProtectionComparison, productPhotos.gutterProtectionHero, productPhotos.gutterProtectionRainFlow, productPhotos.gutterProtectionCloseup],
 };
 
 export function townPhotos(town: Town, service?: ServiceSlug): Photo[] {
@@ -141,24 +178,22 @@ export function townPhotos(town: Town, service?: ServiceSlug): Photo[] {
   const selection = [0, 1, 2].map((offset) => pool[(town.photoIndex + offset) % pool.length]);
   return selection.map((photo) => ({
     ...photo,
-    alt: `${photo.alt.split(". ")[0].replace(/\.$/, "")}. Illustrative example for ${keyword} in ${town.name}.`,
+    alt: `${photo.alt.split(". ")[0].replace(/\.$/, "")} for ${keyword} in ${town.name}, PA.`,
   }));
 }
 
-/** Short card copy for service tiles (outside the unique-content article). */
 export const serviceBlurb: Record<ServiceSlug, string> = {
-  roofing: "Full tear-off and new roof: decking, flashing, edge metal, and attic ventilation in one written scope.",
-  siding: "Vinyl and other lap siding replaced wall by wall, with trim and wrap called out in writing.",
-  windows: "Replacement windows and doors for wood sash, older vinyl, full-frame openings, and entry units, counted one by one.",
-  gutters: "Gutters, hangers, and downspouts sized so roof water leaves the house instead of the wall.",
-  "gutter-guards": "Gutter protection matched to the trees over your roof, not a one-size cover.",
+  roofing: "Full architectural shingle (GAF & CertainTeed) and standing-seam metal roof replacements with decking, flashing, and ventilation itemized in writing.",
+  "gutter-protection": "Stainless micro-mesh gutter protection engineered to shed maple leaves, pine needles, and roof grit while handling heavy Pennsylvania rain.",
+  windows: "Authorized ProVia distributor — custom-measured Endure, Aeris, and Aspect replacement windows & doors quoted honestly per opening.",
+  siding: "Authorized ProVia distributor — CedarMAX insulated siding, HeartTech super-polymer lap siding, board & batten, and custom trim.",
+  gutters: "Custom-extruded seamless aluminum gutters, hidden hangers, and properly sized downspouts built to move roof water away from your foundation.",
 };
 
-/** Keyword variations people use, for titles and H1 support lines. */
 export const serviceKeyword: Record<ServiceSlug, { h1: string; variation: string }> = {
   roofing: { h1: "Roofing", variation: "Roof Replacement & Roofers" },
-  siding: { h1: "Siding", variation: "Vinyl Siding Replacement" },
-  windows: { h1: "Windows and Doors", variation: "Window and Door Replacement" },
-  gutters: { h1: "Gutters", variation: "Gutter Installation & Replacement" },
-  "gutter-guards": { h1: "Gutter Protection", variation: "Gutter Covers" },
+  "gutter-protection": { h1: "Gutter Protection", variation: "Micro-Mesh Gutter Protection" },
+  windows: { h1: "Windows and Doors", variation: "ProVia Window Replacement" },
+  siding: { h1: "Siding", variation: "ProVia Insulated & Vinyl Siding" },
+  gutters: { h1: "Gutters", variation: "Seamless Gutter Installation" },
 };
