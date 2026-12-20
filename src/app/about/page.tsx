@@ -1,9 +1,10 @@
+import { GoogleReviewSection } from "@/components/google-review";
 import type { Metadata } from "next";
 import { Award, CheckCircle2, FileText, ShieldCheck } from "lucide-react";
 import { EstimateSection } from "@/components/estimate-card";
 import { JsonLd } from "@/components/json-ld";
 import { HeroActions, PageHero } from "@/components/page-hero";
-import { OwnerBioPlaceholder, ReviewsPlaceholder } from "@/components/placeholders";
+import { OwnerBioPlaceholder } from "@/components/placeholders";
 import { SectionHeading } from "@/components/section-heading";
 import { CountyCards, ServiceCards } from "@/components/sections";
 import { TrustSignals } from "@/components/trust-signals";
@@ -122,7 +123,7 @@ export default function AboutPage() {
         </aside>
       </div>
 
-      <ReviewsPlaceholder context="about" />
+      <GoogleReviewSection />
 
       <section className="mx-auto max-w-7xl px-4 py-14">
         <SectionHeading eyebrow="What We Install" title="Core exterior services for your house" />

@@ -2,6 +2,7 @@ import { Award, CheckCircle2, Clock, FileText, MapPin, Phone, ShieldCheck } from
 import { FaqList } from "@/components/faq-list";
 import { Picture } from "@/components/picture";
 import { QuoteForm } from "@/components/quote-form";
+import { GoogleRatingBadge, GoogleReviewSection } from "@/components/google-review";
 import { brand, type ServiceSlug } from "@/content/brand";
 import { productPhotos, type Photo } from "@/content/media";
 import { serviceAreaCounties } from "@/content/service-area";
@@ -103,6 +104,9 @@ export function LpTemplate({ config }: { config: LpConfig }) {
               <span>Serving 7 Central PA Counties</span>
               <span>·</span>
               <span>{brand.hours}</span>
+            </div>
+            <div className="mt-5">
+              <GoogleRatingBadge dark />
             </div>
           </div>
 
@@ -257,6 +261,8 @@ export function LpTemplate({ config }: { config: LpConfig }) {
           </ul>
         </div>
       </section>
+
+      <GoogleReviewSection />
 
       <section className="mx-auto max-w-3xl px-4 py-14 lg:py-18">
         <p className="text-center text-xs font-bold uppercase tracking-[0.18em] text-rust">FAQ</p>

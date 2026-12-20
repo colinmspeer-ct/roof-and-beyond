@@ -1,3 +1,4 @@
+import { GoogleReviewSection } from "@/components/google-review";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, Award, CheckCircle2, Phone, ShieldCheck } from "lucide-react";
@@ -7,7 +8,6 @@ import { JsonLd } from "@/components/json-ld";
 import { PageCta } from "@/components/page-cta";
 import { HeroActions, PageHero } from "@/components/page-hero";
 import { Picture } from "@/components/picture";
-import { ReviewsPlaceholder } from "@/components/placeholders";
 import { SectionHeading } from "@/components/section-heading";
 import { AnswerBlock, CountyCards, ServiceCards, Steps } from "@/components/sections";
 import { TrustSignals } from "@/components/trust-signals";
@@ -236,7 +236,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <ReviewsPlaceholder context="home" />
+      <GoogleReviewSection />
 
       {/* 4-Step Process */}
       <section className="bg-sand">

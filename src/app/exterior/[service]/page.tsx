@@ -1,3 +1,4 @@
+import { GoogleReviewSection } from "@/components/google-review";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -8,7 +9,6 @@ import { PageCta } from "@/components/page-cta";
 import { EstimateSection, QuickEstimate } from "@/components/estimate-card";
 import { HeroActions, PageHero } from "@/components/page-hero";
 import { Picture } from "@/components/picture";
-import { ReviewsPlaceholder } from "@/components/placeholders";
 import { SectionHeading } from "@/components/section-heading";
 import { CountyCards, ServiceCards } from "@/components/sections";
 import { TrustSignals } from "@/components/trust-signals";
@@ -242,7 +242,7 @@ export default async function ServicePage({
         </aside>
       </div>
 
-      <ReviewsPlaceholder context={page.slug} />
+      <GoogleReviewSection />
 
       <section className="bg-paper">
         <div className="mx-auto max-w-7xl px-4 py-16 lg:py-20">

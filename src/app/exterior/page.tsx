@@ -1,3 +1,4 @@
+import { GoogleReviewSection } from "@/components/google-review";
 import type { Metadata } from "next";
 import { EstimateSection } from "@/components/estimate-card";
 import { JsonLd } from "@/components/json-ld";
@@ -80,6 +81,8 @@ export default function ExteriorHubPage() {
           </div>
         </div>
       </section>
+
+      <GoogleReviewSection />
 
       <EstimateSection
         heading="Request your free exterior estimate"

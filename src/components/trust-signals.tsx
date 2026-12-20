@@ -1,5 +1,6 @@
 import { Award, Clock, FileText, ShieldCheck } from "lucide-react";
 import { brand } from "@/content/brand";
+import { GoogleRatingBadge } from "@/components/google-review";
 
 const signals = [
   { icon: ShieldCheck, title: `PA HIC #${brand.hic}`, body: "Registered PA home improvement contractor" },
@@ -11,6 +12,9 @@ const signals = [
 export function TrustSignals() {
   return (
     <section aria-label="Business credentials" className="border-b border-line bg-paper">
+      <div className="mx-auto flex max-w-7xl justify-center px-4 pt-5">
+        <GoogleRatingBadge />
+      </div>
       <ul className="mx-auto grid max-w-7xl grid-cols-2 gap-x-4 gap-y-5 px-4 py-6 lg:grid-cols-4">
         {signals.map(({ icon: Icon, title, body }) => (
           <li key={title} className="flex items-center gap-3 sm:items-start">

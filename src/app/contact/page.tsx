@@ -1,3 +1,4 @@
+import { GoogleReviewSection } from "@/components/google-review";
 import type { Metadata } from "next";
 import { Clock, MapPin, Phone, ShieldCheck } from "lucide-react";
 import { EstimateCard } from "@/components/estimate-card";
@@ -92,6 +93,8 @@ export default function ContactPage() {
           </div>
         </div>
       </section>
+
+      <GoogleReviewSection />
     </main>
   );
 }
