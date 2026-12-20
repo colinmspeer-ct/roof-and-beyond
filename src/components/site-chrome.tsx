@@ -7,9 +7,9 @@ import { SiteHeader, TopBar } from "@/components/site-header";
 
 export function SiteChrome({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
-  const isLandingPage = pathname?.startsWith("/lp");
+  const isStandalone = pathname?.startsWith("/lp") || pathname?.startsWith("/roof-estimator");
 
-  if (isLandingPage) {
+  if (isStandalone) {
     return <>{children}</>;
   }
 

@@ -67,7 +67,7 @@ export default function HomePage() {
         eyebrow={`Central PA Exterior Specialists · PA HIC #${brand.hic}`}
         title={
           <>
-            Roofing, Gutter Protection &amp;{" "}
+            Central PA Roofing, Gutter Protection &amp;{" "}
             <span className="text-orange">ProVia Windows &amp; Siding</span>
           </>
         }
@@ -90,7 +90,7 @@ export default function HomePage() {
           <EstimateCard
             idPrefix="hero-estimate"
             title="Get Your Free Written Estimate"
-            intro="Takes 30 seconds. Pick your project and ZIP code for a straight written quote."
+            intro="Takes 15 seconds. Enter your name and phone for a straight written quote."
           />
         }
       />
@@ -106,6 +106,25 @@ export default function HomePage() {
         />
         <div className="mt-10">
           <ServiceCards />
+        </div>
+        <div className="mt-8 flex flex-col items-start justify-between gap-4 rounded-2xl border border-line bg-paper p-5 sm:flex-row sm:items-center sm:p-6">
+          <div>
+            <p className="text-xs font-extrabold uppercase tracking-[0.16em] text-rust">
+              Satellite Roof Lookup
+            </p>
+            <p className="mt-1 text-lg font-extrabold text-navy">
+              Want an instant online roof price range first?
+            </p>
+            <p className="mt-0.5 text-sm text-muted">
+              Enter your Central PA address to measure your roof by satellite in under 30 seconds.
+            </p>
+          </div>
+          <Link
+            href="/roof-estimator/"
+            className="inline-flex h-12 shrink-0 items-center justify-center rounded-lg bg-navy px-5 text-sm font-extrabold text-white shadow-sm hover:bg-navy-deep"
+          >
+            Try Our Instant Satellite Roof Estimator →
+          </Link>
         </div>
       </section>
 

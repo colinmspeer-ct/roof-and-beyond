@@ -45,7 +45,7 @@ export function PageHero({
       <div
         className={cn(
           "hero-copy relative z-10 text-white",
-          compact ? "py-10 sm:py-14" : "py-12 sm:py-16 lg:py-20",
+          compact ? "py-7 sm:py-12" : "py-6 sm:py-12 lg:py-16",
         )}
       >
         {crumbs ? (
@@ -59,13 +59,13 @@ export function PageHero({
             {eyebrow}
           </p>
         ) : null}
-        <h1 className="mt-4 text-[2.15rem] leading-[1.08] sm:text-5xl lg:text-[3.35rem]">{title}</h1>
-        {sub ? <p className="mt-5 max-w-2xl text-lg leading-8 text-white/90">{sub}</p> : null}
-        {actions ? <div className="mt-7 flex flex-col gap-3 sm:flex-row">{actions}</div> : null}
-        {checks ? <CheckList className="mt-7" items={checks} /> : null}
+        <h1 className="mt-3 text-[1.95rem] leading-[1.08] sm:text-5xl lg:text-[3.25rem]">{title}</h1>
+        {sub ? <p className="mt-3 max-w-2xl text-base leading-7 text-white/90 sm:mt-4 sm:text-lg sm:leading-8">{sub}</p> : null}
+        {actions ? <div className="mt-5 flex flex-col gap-2.5 sm:mt-6 sm:flex-row sm:gap-3">{actions}</div> : null}
+        {checks ? <CheckList className="mt-5 sm:mt-6" items={checks} /> : null}
         {meta ? <div className="mt-6 text-sm text-white/75">{meta}</div> : null}
       </div>
-      {aside ? <div className="hero-aside relative z-10 py-6 lg:py-14">{aside}</div> : null}
+      {aside ? <div className="hero-aside relative z-10 pb-6 pt-2 sm:py-6 lg:py-12">{aside}</div> : null}
     </section>
   );
 }

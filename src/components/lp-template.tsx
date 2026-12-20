@@ -113,7 +113,7 @@ export function LpTemplate({ config }: { config: LpConfig }) {
           <div id="estimate" className="scroll-mt-24 rounded-2xl border border-line bg-white p-5 text-ink shadow-lift sm:p-6">
             <h2 className="text-xl font-extrabold text-navy sm:text-2xl">{config.formTitle}</h2>
             <p className="mt-1 text-xs font-medium text-muted">
-              Takes 30 seconds · Free in-person inspection · Straight written price
+              Takes 15 seconds · Free in-person inspection · Straight written price
             </p>
             <div className="mt-4">
               <QuoteForm

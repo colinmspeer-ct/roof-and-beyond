@@ -242,6 +242,30 @@ export default async function ServicePage({
         </aside>
       </div>
 
+      {page.slug === "roofing" ? (
+        <section className="mx-auto max-w-7xl px-4 pb-14">
+          <div className="flex flex-col items-start justify-between gap-4 rounded-2xl border border-line bg-paper p-6 sm:flex-row sm:items-center sm:p-8">
+            <div>
+              <p className="text-xs font-extrabold uppercase tracking-[0.16em] text-rust">
+                Instant Satellite Roof Estimator
+              </p>
+              <h2 className="mt-1 text-2xl font-extrabold text-navy">
+                See your roof&apos;s estimated price range in under 30 seconds
+              </h2>
+              <p className="mt-1 text-sm text-muted">
+                Enter your address for a satellite measurement and architectural shingle price range before we visit.
+              </p>
+            </div>
+            <Link
+              href="/roof-estimator/"
+              className="inline-flex h-12 shrink-0 items-center justify-center rounded-lg bg-orange px-6 text-sm font-extrabold text-navy shadow-sm hover:bg-orange-dark"
+            >
+              Try Our Instant Satellite Roof Estimator →
+            </Link>
+          </div>
+        </section>
+      ) : null}
+
       <GoogleReviewSection />
 
       <section className="bg-paper">

@@ -26,8 +26,13 @@ export function TopBar() {
             <Clock aria-hidden="true" className="size-3.5 text-orange" />
             9 AM–8 PM, 7 days
           </span>
-          <a href={`tel:${brand.phoneTel}`} className="hidden font-bold text-white hover:text-orange sm:inline">
-            {brand.phoneDisplay}
+          <a
+            href={`tel:${brand.phoneTel}`}
+            className="inline-flex items-center gap-1.5 font-extrabold text-orange hover:text-white sm:font-bold sm:text-white sm:hover:text-orange"
+          >
+            <Phone aria-hidden="true" className="size-3.5 sm:hidden" />
+            <span className="sm:hidden">Call {brand.phoneDisplay}</span>
+            <span className="hidden sm:inline">{brand.phoneDisplay}</span>
           </a>
         </div>
       </div>
