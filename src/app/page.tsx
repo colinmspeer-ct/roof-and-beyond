@@ -18,7 +18,7 @@ import { companyGraph, faqNode } from "@/lib/schema";
 
 const title = `Roofing, Gutter Protection, ProVia Windows & Siding in Central PA | ${brand.dba}`;
 const description =
-  "Central PA roof replacement (GAF & CertainTeed), micro-mesh gutter protection, and authorized ProVia windows & siding. Free written quotes.";
+  "Central PA roof replacement, micro-mesh gutter protection, and authorized ProVia windows & siding. Free written quotes.";
 
 export const metadata: Metadata = {
   title: { absolute: title },
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: "What exterior services does Roof & Beyond Home Solutions specialize in?",
-    a: "We specialize in four core exterior upgrades for Central Pennsylvania homes: full roof replacement (GAF & CertainTeed architectural shingles and standing-seam metal), seamless gutters & stainless micro-mesh gutter protection, Authorized ProVia replacement windows & doors, and Authorized ProVia insulated & super-polymer siding.",
+    a: "We specialize in four core exterior upgrades for Central Pennsylvania homes: full roof replacement (architectural shingles and standing-seam metal), seamless gutters & stainless micro-mesh gutter protection, Authorized ProVia replacement windows & doors, and Authorized ProVia insulated & super-polymer siding.",
   },
   {
     q: "Which Pennsylvania counties do you serve?",
@@ -81,7 +81,7 @@ export default function HomePage() {
           />
         }
         checks={[
-          "GAF & CertainTeed Roofing",
+          "Architectural Shingle Roofing",
           "Authorized ProVia Distributor",
           "Micro-Mesh Gutter Protection",
         ]}

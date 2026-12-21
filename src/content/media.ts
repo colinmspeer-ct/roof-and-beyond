@@ -183,7 +183,7 @@ export function townPhotos(town: Town, service?: ServiceSlug): Photo[] {
 }
 
 export const serviceBlurb: Record<ServiceSlug, string> = {
-  roofing: "Full architectural shingle (GAF & CertainTeed) and standing-seam metal roof replacements with decking, flashing, and ventilation itemized in writing.",
+  roofing: "Full architectural shingle and standing-seam metal roof replacements with decking, flashing, and ventilation itemized in writing.",
   "gutter-protection": "Stainless micro-mesh gutter protection engineered to shed maple leaves, pine needles, and roof grit while handling heavy Pennsylvania rain.",
   windows: "Authorized ProVia distributor — custom-measured Endure, Aeris, and Aspect replacement windows & doors quoted honestly per opening.",
   siding: "Authorized ProVia distributor — CedarMAX insulated siding, HeartTech super-polymer lap siding, board & batten, and custom trim.",

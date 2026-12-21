@@ -22,17 +22,17 @@ export const servicePages: Record<ServiceSlug, ServicePage> = {
     slug: "roofing",
     label: "Roofing",
     nav: "Roofing",
-    badge: "GAF & CertainTeed Shingles · Standing-Seam Metal",
+    badge: "Architectural Shingles · Standing-Seam Metal",
     heroTitle: "Full Roof Replacement Built for",
     heroHighlight: "Central Pennsylvania Weather",
     metaTitle: "Roof Replacement in Central PA | Architectural Shingle & Metal Roofing",
     metaDescription:
-      "Full residential roof replacements across 7 Central PA counties using GAF & CertainTeed architectural shingles and metal roofing. Free written quote.",
+      "Full residential roof replacements across 7 Central PA counties using architectural shingles and metal roofing. Free written quote.",
     h1: "A complete roofing system — not a quick shingle patch",
-    lede: "We replace aging and storm-damaged residential roofs with proven GAF and CertainTeed architectural shingles or standing-seam metal — with decking, ice-and-water barrier, flashing, and balanced ridge ventilation itemized in writing.",
+    lede: "We replace aging and storm-damaged residential roofs with proven architectural shingles or standing-seam metal — with decking, ice-and-water barrier, flashing, and balanced ridge ventilation itemized in writing.",
     highlights: [
       {
-        title: "GAF & CertainTeed Architectural Shingles",
+        title: "Architectural Asphalt Shingles",
         body: "Heavyweight dimensional shingles engineered for Central PA wind, snow loads, and crisp curb appeal.",
       },
       {
@@ -50,13 +50,13 @@ export const servicePages: Record<ServiceSlug, ServicePage> = {
     ],
     paragraphs: [
       "Homes across Lancaster, York, Cumberland, Dauphin, Adams, Franklin, and Lebanon counties face hot humid summers, freeze-thaw winters, and high-wind storms. A dependable roof replacement starts beneath the shingles: inspecting the roof deck, sealing valleys and eaves with ice-and-water barrier, and pairing soffit intake with properly balanced ridge ventilation.",
-      "We install proven GAF and CertainTeed architectural asphalt shingle systems as well as standing-seam metal roofing. Every material, color option, flashing detail, and decking allowance is spelled out clearly on your written estimate before work is scheduled.",
+      "We install proven architectural asphalt shingle systems as well as standing-seam metal roofing. Every material, color option, flashing detail, and decking allowance is spelled out clearly on your written estimate before work is scheduled.",
       "Whether your roof is reaching the end of its lifespan or took wind and hail damage in a recent storm, we inspect the slopes in person, take clear photos, and give you a straight written scope with zero hidden add-ons.",
     ],
     faqs: [
       {
         q: "What roofing materials do you install?",
-        a: "We install GAF and CertainTeed architectural asphalt shingle systems as well as standing-seam metal roofing for Central Pennsylvania homes. We walk you through styles and colors during your free on-site estimate.",
+        a: "We install architectural asphalt shingle systems as well as standing-seam metal roofing for Central Pennsylvania homes. We walk you through styles and colors during your free on-site estimate.",
       },
       {
         q: "What is included in a written roof replacement estimate?",
