@@ -5,7 +5,7 @@ import { productPhotos } from "@/content/media";
 export const metadata: Metadata = {
   title: "Free Central PA Roof Replacement Quote",
   description:
-    "Get a free written quote for GAF & CertainTeed architectural shingle or standing-seam metal roof replacement in Central PA. Call (717) 804-0990.",
+    "Get a free written quote for architectural shingle or standing-seam metal roof replacement in Central PA. Call (717) 804-0990.",
   robots: { index: false, follow: false },
 };
 
@@ -18,9 +18,9 @@ export default function LpRoofingPage() {
         headline: "Full Roof Replacement —",
         headlineAccent: "Written Quote, Zero Surprises.",
         subheadline:
-          "GAF & CertainTeed architectural shingle systems and standing-seam metal roofs installed across 7 Central PA counties. Full tear-off, decking check, and flashing itemized on paper.",
+          "Architectural shingle systems and standing-seam metal roofs installed across 7 Central PA counties. Full tear-off, decking check, and flashing itemized on paper.",
         checks: [
-          "GAF & CertainTeed architectural shingles + standing-seam metal",
+          "Architectural shingles + standing-seam metal",
           "Ice-and-water shield, drip edge, flashing & ridge ventilation included",
           "Retail replacements & clear storm-damage photo documentation",
         ],
@@ -32,7 +32,7 @@ export default function LpRoofingPage() {
         highlights: [
           {
             title: "Architectural Shingle Systems",
-            body: "Heavyweight dimensional shingles in GAF & CertainTeed styles engineered for Central PA wind and winter freeze-thaw cycles.",
+            body: "Heavyweight dimensional shingles engineered for Central PA wind and winter freeze-thaw cycles.",
           },
           {
             title: "Standing-Seam Metal Roofing",
@@ -55,8 +55,8 @@ export default function LpRoofingPage() {
         ],
         faqs: [
           {
-            q: "What roofing brands and styles do you install?",
-            a: "We install GAF and CertainTeed architectural asphalt shingle systems as well as standing-seam metal roofing for Central PA homes.",
+            q: "What roofing materials and styles do you install?",
+            a: "We install architectural asphalt shingle systems as well as standing-seam metal roofing for Central PA homes.",
           },
           {
             q: "What does my free roofing inspection include?",

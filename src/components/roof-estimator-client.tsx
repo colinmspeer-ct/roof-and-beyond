@@ -294,7 +294,7 @@ export function RoofEstimatorClient() {
                     id="estimator-address"
                     type="text"
                     autoComplete="street-address"
-                    placeholder="1421 Concord Rd, Mechanicsburg, PA 17050"
+                    placeholder="Enter your address"
                     value={address}
                     onChange={(e) => handleAddressChange(e.target.value)}
                     onFocus={() => suggestions.length > 0 && setShowSuggestions(true)}
@@ -344,7 +344,7 @@ export function RoofEstimatorClient() {
               </li>
               <li className="inline-flex items-center gap-1.5">
                 <CheckCircle2 aria-hidden="true" className="size-4 text-rust" />
-                GAF &amp; CertainTeed roofing
+                Architectural shingle roofing
               </li>
             </ul>
           </section>
@@ -567,9 +567,19 @@ export function RoofEstimatorClient() {
                   {money(result.pricing.roofBeyond.low)} – {money(result.pricing.roofBeyond.high)}
                 </p>
                 <p className="mt-2 text-xs font-semibold text-muted">
-                  {money(result.pricing.roofBeyond.minPerSq)}–{money(result.pricing.roofBeyond.maxPerSq)} per square
-                  installed · {result.measurement.sqFt.toLocaleString("en-US")} sq ft roof
+                  {result.measurement.sqFt.toLocaleString("en-US")} sq ft roof
                 </p>
+                <div className="mt-4 rounded-lg border-2 border-orange bg-sand px-4 py-3">
+                  <p className="text-xs font-extrabold uppercase tracking-[0.16em] text-rust">
+                    Current offer
+                  </p>
+                  <p className="mt-1 text-2xl font-black leading-tight text-navy sm:text-3xl">
+                    50% off installation
+                  </p>
+                  <p className="mt-1 text-sm font-semibold text-navy">
+                    Ask about this offer when you schedule your free on-site inspection.
+                  </p>
+                </div>
               </div>
 
               <p className="mt-4 text-xs leading-5 text-muted">
@@ -578,9 +588,12 @@ export function RoofEstimatorClient() {
               </p>
             </div>
 
-            <div className="mt-5 rounded-xl border border-orange/40 bg-sand p-4 text-sm text-navy">
-              <strong>Ask about current seasonal savings</strong> on a full roof replacement when
-              you schedule your free on-site inspection.
+            <div className="mt-5 rounded-xl border-2 border-orange bg-sand p-4 text-sm text-navy">
+              <p className="text-lg font-black text-navy">50% off installation</p>
+              <p className="mt-1">
+                Mention this offer when you call to schedule your free on-site inspection and
+                written quote.
+              </p>
             </div>
 
             <div className="mt-8">
