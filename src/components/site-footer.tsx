@@ -1,3 +1,4 @@
+import { ToolLinks } from "@/components/tool-links";
 import Link from "next/link";
 import { Clock, Mail, MapPin, Phone, ShieldCheck } from "lucide-react";
 import { brand, serviceOrder } from "@/content/brand";
@@ -92,46 +93,54 @@ export function SiteFooter() {
             </li>
           </ul>
         </nav>
-        <nav aria-label="Company">
-          <h2 className={heading}>Company</h2>
-          <ul className="mt-4 space-y-1">
-            <li>
-              <Link href="/about/" className={link}>
-                About
-              </Link>
-            </li>
-            <li>
-              <Link href="/contact/" className={link}>
-                Contact
-              </Link>
-            </li>
-            <li>
-              <Link href="/contact/#estimate" className={link}>
-                Free estimate
-              </Link>
-            </li>
-            <li>
-              <Link href="/sitemap/" className={link}>
-                Sitemap
-              </Link>
-            </li>
-            <li>
-              <a href="/sitemap.xml" className={link}>
-                XML sitemap
-              </a>
-            </li>
-            <li>
-              <Link href="/privacy/" className={link}>
-                Privacy
-              </Link>
-            </li>
-            <li>
-              <Link href="/terms/" className={link}>
-                Terms
-              </Link>
-            </li>
-          </ul>
-        </nav>
+        <div className="space-y-8">
+          <nav aria-label="Tools">
+            <h2 className={heading}>Tools</h2>
+            <ul className="mt-4 space-y-1">
+              <ToolLinks className={link} />
+            </ul>
+          </nav>
+          <nav aria-label="Company">
+            <h2 className={heading}>Company</h2>
+            <ul className="mt-4 space-y-1">
+              <li>
+                <Link href="/about/" className={link}>
+                  About
+                </Link>
+              </li>
+              <li>
+                <Link href="/contact/" className={link}>
+                  Contact
+                </Link>
+              </li>
+              <li>
+                <Link href="/contact/#estimate" className={link}>
+                  Free estimate
+                </Link>
+              </li>
+              <li>
+                <Link href="/sitemap/" className={link}>
+                  Sitemap
+                </Link>
+              </li>
+              <li>
+                <a href="/sitemap.xml" className={link}>
+                  XML sitemap
+                </a>
+              </li>
+              <li>
+                <Link href="/privacy/" className={link}>
+                  Privacy
+                </Link>
+              </li>
+              <li>
+                <Link href="/terms/" className={link}>
+                  Terms
+                </Link>
+              </li>
+            </ul>
+          </nav>
+        </div>
       </div>
       <GbpMapPlaceholder />
       <div className="border-t border-white/10">

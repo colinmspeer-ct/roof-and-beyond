@@ -1,3 +1,4 @@
+import { ToolLinks } from "@/components/tool-links";
 import Link from "next/link";
 import { ChevronDown, Clock, MapPin, Menu, Phone } from "lucide-react";
 import { brand, serviceOrder } from "@/content/brand";
@@ -6,7 +7,7 @@ import { countyPath } from "@/lib/areas";
 import { serviceAreaCounties, serviceAreaListLower } from "@/content/service-area";
 
 const navLink =
-  "inline-flex h-11 items-center gap-1 rounded-md px-3 text-[15px] font-semibold text-navy hover:bg-paper";
+  "inline-flex h-11 items-center gap-1 rounded-md px-2 xl:px-3 text-[15px] font-semibold text-navy hover:bg-paper";
 
 export function TopBar() {
   return (
@@ -108,6 +109,16 @@ export function SiteHeader() {
               </ul>
             </div>
           </div>
+          <div className="nav-drop relative">
+            <button type="button" className={navLink}>
+              Tools <ChevronDown aria-hidden="true" className="size-4 text-muted" />
+            </button>
+            <div className="nav-panel absolute left-0 top-full z-30 w-80 pt-2">
+              <ul className="rounded-xl border border-line bg-white p-2 shadow-lift">
+                <ToolLinks className="block rounded-lg px-3 py-2.5 text-[15px] font-semibold text-navy hover:bg-paper" />
+              </ul>
+            </div>
+          </div>
           <Link href="/about/" className={navLink}>
             About
           </Link>
@@ -146,6 +157,14 @@ export function SiteHeader() {
               <Menu aria-hidden="true" className="size-5" />
             </summary>
             <div className="absolute right-0 top-full z-30 mt-2 max-h-[75vh] w-[min(20rem,calc(100vw-2rem))] overflow-y-auto rounded-xl border border-line bg-white p-3 shadow-lift">
+              <details className="mb-2 border-b border-line pb-2">
+                <summary className="flex min-h-11 cursor-pointer items-center justify-between px-2 text-xs font-bold uppercase tracking-[0.16em] text-rust">
+                  Tools <ChevronDown aria-hidden="true" className="chev size-4" />
+                </summary>
+                <ul>
+                  <ToolLinks className="flex min-h-11 items-center rounded-lg px-2 text-[15px] font-semibold text-navy hover:bg-paper" />
+                </ul>
+              </details>
               <p className="px-2 pb-1 pt-1 text-xs font-bold uppercase tracking-[0.16em] text-rust">Services</p>
               {serviceOrder.map((slug) => (
                 <Link
