@@ -1,6 +1,7 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useRef, useState } from "react";
+import { LeapForm } from "@/components/leap-form";
 import Link from "next/link";
 import { ArrowLeft, ArrowRight, CheckCircle2, MapPin, Phone, ShieldCheck } from "lucide-react";
 import { GoogleRatingBadge, GoogleReviewCard } from "@/components/google-review";
@@ -45,37 +46,12 @@ type EstimateResult = {
 
 const money = (n: number) => "$" + Math.round(n).toLocaleString("en-US");
 
-function readTracking(): Record<string, string> {
-  if (typeof window === "undefined") return {};
-  const sp = new URLSearchParams(window.location.search);
-  return {
-    utm_source: sp.get("utm_source") || "",
-    utm_medium: sp.get("utm_medium") || "",
-    utm_campaign: sp.get("utm_campaign") || "",
-    utm_term: sp.get("utm_term") || "",
-    utm_content: sp.get("utm_content") || "",
-    gclid: sp.get("gclid") || "",
-    fbclid: sp.get("fbclid") || "",
-    landing_page: window.location.href,
-    referrer: document.referrer || "",
-  };
-}
-
 export function RoofEstimatorClient() {
-  const [step, setStep] = useState<1 | 2 | 3>(1);
   const [address, setAddress] = useState("");
   const [suggestions, setSuggestions] = useState<string[]>([]);
   const [showSuggestions, setShowSuggestions] = useState(false);
   const [addrErr, setAddrErr] = useState("");
 
-  const [fullName, setFullName] = useState("");
-  const [phone, setPhone] = useState("");
-  const [email, setEmail] = useState("");
-  const [street, setStreet] = useState("");
-  const [city, setCity] = useState("");
-  const [zip, setZip] = useState("");
-  const [smsConsent, setSmsConsent] = useState(false);
-  const [leadErr, setLeadErr] = useState("");
   const [loading, setLoading] = useState(false);
 
   const [needsManual, setNeedsManual] = useState(false);
@@ -83,15 +59,11 @@ export function RoofEstimatorClient() {
   const [manualStories, setManualStories] = useState("2");
 
   const [result, setResult] = useState<EstimateResult | null>(null);
-  const [tracking, setTracking] = useState<Record<string, string>>({});
   const debounceRef = useRef<ReturnType<typeof setTimeout> | null>(null);
-
-  useEffect(() => {
-    setTracking(readTracking());
-  }, []);
 
   function handleAddressChange(val: string) {
     setAddress(val);
+    setNeedsManual(false);
     setAddrErr("");
     if (debounceRef.current) clearTimeout(debounceRef.current);
     if (val.trim().length < 4) {
@@ -117,7 +89,7 @@ export function RoofEstimatorClient() {
     }, 220);
   }
 
-  function goToStep2(addrText: string) {
+  function estimateAddress(addrText: string) {
     const clean = addrText.trim();
     if (clean.length < 6 || !/\d/.test(clean)) {
       setAddrErr("Please enter your full street address, city, and ZIP.");
@@ -125,20 +97,12 @@ export function RoofEstimatorClient() {
     }
     setAddress(clean);
     setShowSuggestions(false);
-    const parts = clean.split(",").map((s) => s.trim());
-    setStreet(parts[0] || "");
-    if (parts.length >= 3) setCity(parts[1] || "");
-    else if (parts.length === 2 && !/\d{5}|^(PA|Pennsylvania)$/i.test(parts[1])) setCity(parts[1]);
-    const zm = clean.match(/\b(\d{5})(?:-\d{4})?\b/);
-    if (zm) setZip(zm[1]);
     setNeedsManual(false);
-    setLeadErr("");
-    setStep(2);
-    if (typeof window !== "undefined") window.scrollTo({ top: 0, behavior: "smooth" });
+    runEstimate(clean);
   }
 
-  async function runEstimate(extra: Record<string, unknown> = {}) {
-    setLeadErr("");
+  async function runEstimate(address: string, extra: Record<string, unknown> = {}) {
+    setAddrErr("");
     setLoading(true);
     try {
       const estRes = await fetch(`${API_BASE}/api/estimate`, {
@@ -148,49 +112,28 @@ export function RoofEstimatorClient() {
       });
       const est: EstimateResult = await estRes.json();
       if (est.ok) {
-        // Forward lead + measurements to HighLevel via Cloudflare Worker
-        fetch(`${API_BASE}/api/lead`, {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({
-            lead: { fullName, phone, email, street, city, zip, smsConsent },
-            estimate: est,
-            tracking,
-          }),
-        }).catch(() => {});
         setResult(est);
-        setStep(3);
         if (typeof window !== "undefined") window.scrollTo({ top: 0, behavior: "smooth" });
       } else if (est.needsManual) {
         setNeedsManual(true);
-        setLeadErr(est.error || "We couldn't measure this roof automatically. Enter your approximate home size below.");
+        setAddrErr(est.error || "");
       } else {
-        setLeadErr(est.error || `Something went wrong. Please call ${brand.phoneDisplay}.`);
+        setAddrErr(est.error || `Something went wrong. Please call ${brand.phoneDisplay}.`);
       }
     } catch {
-      setLeadErr(`We could not reach the roof estimator right now. Please call ${brand.phoneDisplay} for an immediate quote.`);
+      setAddrErr(`We could not reach the roof estimator right now. Please call ${brand.phoneDisplay} for an immediate quote.`);
     } finally {
       setLoading(false);
     }
   }
 
-  function handleLeadSubmit(e: React.FormEvent) {
-    e.preventDefault();
-    const digits = phone.replace(/\D/g, "");
-    if (!fullName.trim() || digits.length < 10 || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email.trim()) || !street.trim() || !city.trim() || !/^\d{5}$/.test(zip.trim())) {
-      setLeadErr("Please fill in your name, phone, email, street address, city, and 5-digit ZIP.");
-      return;
-    }
-    runEstimate();
-  }
-
   function handleManualSubmit() {
     const sqft = Number(manualSqFt.replace(/\D/g, ""));
     if (!sqft || sqft < 400) {
-      setLeadErr("Please enter your home's approximate square footage (for example, 2000).");
+      setAddrErr("Please enter your home's approximate square footage (for example, 2000).");
       return;
     }
-    runEstimate({ manualHomeSqFt: sqft, manualStories });
+    runEstimate(address, { manualHomeSqFt: sqft, manualStories });
   }
 
   const formattedResultAddress = result
@@ -235,7 +178,7 @@ export function RoofEstimatorClient() {
       </header>
 
       <main className="mx-auto max-w-2xl px-4 py-6 sm:py-10">
-        {step === 1 && (
+        {!result && (
           <section>
             <div className="relative overflow-hidden rounded-2xl border border-line bg-navy shadow-card">
               <img
@@ -266,7 +209,7 @@ export function RoofEstimatorClient() {
 
             <div className="mt-6 rounded-2xl border border-line bg-white p-5 shadow-lift sm:p-6">
               <div className="flex items-center justify-between text-xs font-bold uppercase tracking-wider">
-                <span className="rounded-full bg-navy px-3 py-1 text-white">Step 1 of 3</span>
+                <span className="rounded-full bg-navy px-3 py-1 text-white">Step 1 of 2</span>
                 <span className="rounded-full bg-paper px-3 py-1 text-navy">Satellite Lookup</span>
               </div>
               <h2 className="mt-4 text-xl font-extrabold text-navy">Enter Your Property Address</h2>
@@ -277,7 +220,8 @@ export function RoofEstimatorClient() {
               <form
                 onSubmit={(e) => {
                   e.preventDefault();
-                  goToStep2(address);
+                  if (needsManual) handleManualSubmit();
+                  else estimateAddress(address);
                 }}
                 noValidate
                 className="mt-4 space-y-3"
@@ -291,6 +235,7 @@ export function RoofEstimatorClient() {
                     className="pointer-events-none absolute left-3.5 top-1/2 size-5 -translate-y-1/2 text-rust"
                   />
                   <input
+                    disabled={loading}
                     id="estimator-address"
                     type="text"
                     autoComplete="street-address"
@@ -300,13 +245,13 @@ export function RoofEstimatorClient() {
                     onFocus={() => suggestions.length > 0 && setShowSuggestions(true)}
                     className="h-13 w-full rounded-lg border border-line bg-white pl-11 pr-4 text-base font-medium text-ink focus:border-navy focus:outline-none"
                   />
-                  {showSuggestions && suggestions.length > 0 && (
+                  {!loading && !needsManual && showSuggestions && suggestions.length > 0 && (
                     <ul className="absolute left-0 right-0 top-full z-20 mt-1 overflow-hidden rounded-lg border border-line bg-white shadow-lift">
                       {suggestions.map((s) => (
                         <li key={s}>
                           <button
                             type="button"
-                            onClick={() => goToStep2(s)}
+                            onClick={() => estimateAddress(s)}
                             className="flex w-full items-center gap-2 px-4 py-2.5 text-left text-sm font-medium text-navy hover:bg-paper"
                           >
                             <MapPin aria-hidden="true" className="size-4 shrink-0 text-rust" />
@@ -318,15 +263,60 @@ export function RoofEstimatorClient() {
                   )}
                 </div>
 
-                {addrErr ? <p className="text-sm font-semibold text-red-700">{addrErr}</p> : null}
+                {addrErr && <p role="alert" className="text-sm font-semibold text-red-700">{addrErr}</p>}
 
-                <button
-                  type="submit"
-                  className="flex h-13 w-full items-center justify-center gap-2 rounded-lg bg-orange px-6 text-base font-extrabold text-navy shadow-sm transition hover:bg-orange-dark"
-                >
-                  Get My Instant Roof Price
-                  <ArrowRight aria-hidden="true" className="size-4" />
-                </button>
+                {needsManual && (
+                  <div className="mt-5 rounded-xl border border-line bg-paper p-4">
+                    <h2 className="text-base font-extrabold text-navy">
+                      Enter your approximate home size
+                    </h2>
+                    <p className="mt-1 text-xs text-muted">
+                      We couldn&apos;t measure this roof automatically — tell us roughly how big your home is.
+                    </p>
+                    <div className="mt-3 grid gap-3 sm:grid-cols-2">
+                      <label className="block text-xs font-bold text-navy">
+                        Approx. home sq ft
+                        <input
+                          type="text"
+                          inputMode="numeric"
+                          placeholder="2,000"
+                          value={manualSqFt}
+                          onChange={(e) => setManualSqFt(e.target.value)}
+                          className="mt-1 h-11 w-full rounded-lg border border-line bg-white px-3 text-sm font-medium text-ink"
+                        />
+                      </label>
+                      <label className="block text-xs font-bold text-navy">
+                        Stories
+                        <select
+                          value={manualStories}
+                          onChange={(e) => setManualStories(e.target.value)}
+                          className="mt-1 h-11 w-full rounded-lg border border-line bg-white px-3 text-sm font-medium text-ink"
+                        >
+                          <option value="1">1 story</option>
+                          <option value="1.5">1.5 stories</option>
+                          <option value="2">2 stories</option>
+                        </select>
+                      </label>
+                    </div>
+                    <button
+                      type="submit"
+                      disabled={loading}
+                      className="mt-3 flex h-11 w-full items-center justify-center rounded-lg bg-navy px-5 text-sm font-extrabold text-white hover:bg-navy-deep"
+                    >
+                      {loading ? "Calculating…" : "Estimate My Roof →"}
+                    </button>
+                  </div>
+                )}
+                {!needsManual && (
+                  <button
+                    disabled={loading}
+                    type="submit"
+                    className="flex h-13 w-full items-center justify-center gap-2 rounded-lg bg-orange px-6 text-base font-extrabold text-navy shadow-sm transition hover:bg-orange-dark"
+                  >
+                    {loading ? "Calculating…" : "Get My Instant Roof Price"}
+                    <ArrowRight aria-hidden="true" className="size-4" />
+                  </button>
+                )}
                 <p className="text-center text-xs text-muted">
                   Free · Takes 30 seconds · No obligation
                 </p>
@@ -350,195 +340,16 @@ export function RoofEstimatorClient() {
           </section>
         )}
 
-        {step === 2 && (
-          <section className="rounded-2xl border border-line bg-white p-5 shadow-lift sm:p-7">
-            <div className="flex items-center justify-between text-xs font-bold uppercase tracking-wider">
-              <span className="rounded-full bg-navy px-3 py-1 text-white">Step 2 of 3</span>
-              <span className="rounded-full bg-paper px-3 py-1 text-navy">Your Details</span>
-            </div>
-            <h1 className="mt-4 text-2xl font-extrabold text-navy">
-              Where Should We Send Your Roof Estimate?
-            </h1>
-            <p className="mt-1 text-sm text-muted">
-              Confirm your property address and tell us where to send your estimate.
-            </p>
-
-            <div className="mt-4 inline-flex items-center gap-2 rounded-lg border border-line bg-paper px-3.5 py-2 text-sm font-bold text-navy">
-              <MapPin aria-hidden="true" className="size-4 shrink-0 text-rust" />
-              <span>{address}</span>
-            </div>
-
-            <form onSubmit={handleLeadSubmit} noValidate className="mt-5 space-y-3.5">
-              <div>
-                <label className="block text-sm font-bold text-navy">
-                  Full Name *
-                  <input
-                    type="text"
-                    autoComplete="name"
-                    placeholder="Jane Smith"
-                    value={fullName}
-                    onChange={(e) => setFullName(e.target.value)}
-                    className="mt-1 h-12 w-full rounded-lg border border-line bg-white px-4 text-base font-medium text-ink focus:border-navy focus:outline-none"
-                  />
-                </label>
-              </div>
-
-              <div className="grid gap-3.5 sm:grid-cols-2">
-                <label className="block text-sm font-bold text-navy">
-                  Phone *
-                  <input
-                    type="tel"
-                    autoComplete="tel"
-                    placeholder="(717) 555-0123"
-                    value={phone}
-                    onChange={(e) => setPhone(e.target.value)}
-                    className="mt-1 h-12 w-full rounded-lg border border-line bg-white px-4 text-base font-medium text-ink focus:border-navy focus:outline-none"
-                  />
-                </label>
-                <label className="block text-sm font-bold text-navy">
-                  Email *
-                  <input
-                    type="email"
-                    autoComplete="email"
-                    placeholder="jane@example.com"
-                    value={email}
-                    onChange={(e) => setEmail(e.target.value)}
-                    className="mt-1 h-12 w-full rounded-lg border border-line bg-white px-4 text-base font-medium text-ink focus:border-navy focus:outline-none"
-                  />
-                </label>
-              </div>
-
-              <div>
-                <label className="block text-sm font-bold text-navy">
-                  Street Address *
-                  <input
-                    type="text"
-                    autoComplete="address-line1"
-                    value={street}
-                    onChange={(e) => setStreet(e.target.value)}
-                    className="mt-1 h-12 w-full rounded-lg border border-line bg-white px-4 text-base font-medium text-ink focus:border-navy focus:outline-none"
-                  />
-                </label>
-              </div>
-
-              <div className="grid gap-3.5 sm:grid-cols-[1.4fr_0.8fr]">
-                <label className="block text-sm font-bold text-navy">
-                  City *
-                  <input
-                    type="text"
-                    autoComplete="address-level2"
-                    value={city}
-                    onChange={(e) => setCity(e.target.value)}
-                    className="mt-1 h-12 w-full rounded-lg border border-line bg-white px-4 text-base font-medium text-ink focus:border-navy focus:outline-none"
-                  />
-                </label>
-                <label className="block text-sm font-bold text-navy">
-                  ZIP Code *
-                  <input
-                    type="text"
-                    inputMode="numeric"
-                    maxLength={5}
-                    autoComplete="postal-code"
-                    value={zip}
-                    onChange={(e) => setZip(e.target.value.replace(/\D/g, "").slice(0, 5))}
-                    className="mt-1 h-12 w-full rounded-lg border border-line bg-white px-4 text-base font-medium text-ink focus:border-navy focus:outline-none"
-                  />
-                </label>
-              </div>
-
-              <label className="flex items-start gap-2.5 text-xs leading-5 text-muted">
-                <input
-                  type="checkbox"
-                  checked={smsConsent}
-                  onChange={(e) => setSmsConsent(e.target.checked)}
-                  className="mt-0.5 size-4 rounded border-line accent-navy"
-                />
-                <span>
-                  Text me my estimate &amp; appointment updates from {brand.dba}. Reply STOP to opt out.
-                </span>
-              </label>
-
-              {leadErr ? <p className="text-sm font-semibold text-red-700">{leadErr}</p> : null}
-
-              <button
-                type="submit"
-                disabled={loading}
-                className="flex h-13 w-full items-center justify-center gap-2 rounded-lg bg-orange px-6 text-base font-extrabold text-navy shadow-sm transition hover:bg-orange-dark disabled:opacity-60"
-              >
-                {loading ? "Measuring your roof…" : "Show My Roof Price"}
-                {!loading ? <ArrowRight aria-hidden="true" className="size-4" /> : null}
-              </button>
-              <p className="text-center text-xs text-muted">
-                Your information is only used to prepare your estimate. No spam.
-              </p>
-            </form>
-
-            {needsManual && (
-              <div className="mt-5 rounded-xl border border-line bg-paper p-4">
-                <h2 className="text-base font-extrabold text-navy">
-                  Enter your approximate home size
-                </h2>
-                <p className="mt-1 text-xs text-muted">
-                  We couldn&apos;t measure this roof automatically — tell us roughly how big your home is.
-                </p>
-                <div className="mt-3 grid gap-3 sm:grid-cols-2">
-                  <label className="block text-xs font-bold text-navy">
-                    Approx. home sq ft
-                    <input
-                      type="text"
-                      inputMode="numeric"
-                      placeholder="2,000"
-                      value={manualSqFt}
-                      onChange={(e) => setManualSqFt(e.target.value)}
-                      className="mt-1 h-11 w-full rounded-lg border border-line bg-white px-3 text-sm font-medium text-ink"
-                    />
-                  </label>
-                  <label className="block text-xs font-bold text-navy">
-                    Stories
-                    <select
-                      value={manualStories}
-                      onChange={(e) => setManualStories(e.target.value)}
-                      className="mt-1 h-11 w-full rounded-lg border border-line bg-white px-3 text-sm font-medium text-ink"
-                    >
-                      <option value="1">1 story</option>
-                      <option value="1.5">1.5 stories</option>
-                      <option value="2">2 stories</option>
-                    </select>
-                  </label>
-                </div>
-                <button
-                  type="button"
-                  disabled={loading}
-                  onClick={handleManualSubmit}
-                  className="mt-3 flex h-11 w-full items-center justify-center rounded-lg bg-navy px-5 text-sm font-extrabold text-white hover:bg-navy-deep"
-                >
-                  {loading ? "Calculating…" : "Estimate My Roof →"}
-                </button>
-              </div>
-            )}
-
-            <button
-              type="button"
-              onClick={() => setStep(1)}
-              className="mt-5 inline-flex items-center gap-1.5 text-sm font-bold text-navy hover:text-rust"
-            >
-              <ArrowLeft aria-hidden="true" className="size-4" />
-              Change address
-            </button>
-          </section>
-        )}
-
-        {step === 3 && result && (
+        {result && (
           <section className="text-center">
             <p className="text-xs font-extrabold uppercase tracking-[0.18em] text-rust">
-              Step 3 of 3 · Your Estimate
+              Step 2 of 2 · Your Estimate
             </p>
             <h1 className="mt-2 text-3xl font-extrabold text-navy sm:text-4xl">
-              Call Now to Schedule Your Free Roof Inspection
+              Your Roof Estimate Is Ready
             </h1>
             <p className="mt-3 text-base leading-7 text-muted">
-              Your roof estimate is ready. Call us now to lock in your price and pick a time for
-              your free on-site inspection and exact written quote.
+              Call or use the form below to request a free on-site inspection and a written quote.
             </p>
 
             <a
@@ -596,6 +407,11 @@ export function RoofEstimatorClient() {
               </p>
             </div>
 
+            <div className="mt-6 rounded-2xl border border-line bg-white p-5 text-left shadow-lift">
+              <h2 className="mb-4 text-xl font-extrabold text-navy">Request a Free Roof Inspection</h2>
+              <LeapForm />
+            </div>
+
             <div className="mt-8">
               <GoogleReviewCard />
             </div>
@@ -604,7 +420,9 @@ export function RoofEstimatorClient() {
               type="button"
               onClick={() => {
                 setResult(null);
-                setStep(1);
+                setNeedsManual(false);
+                setManualSqFt("");
+                setManualStories("2");
                 if (typeof window !== "undefined") window.scrollTo({ top: 0, behavior: "smooth" });
               }}
               className="mt-6 inline-flex items-center gap-1.5 text-sm font-bold text-navy hover:text-rust"
