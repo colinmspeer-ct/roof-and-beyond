@@ -11,9 +11,9 @@ import { serviceAreaListLower } from "@/content/service-area";
 import { productPhotos } from "@/content/media";
 import { breadcrumbNode } from "@/lib/schema";
 
-const title = "Roofing, Gutter Protection, ProVia Windows & Siding | Exterior Services";
+const title = "Central PA Exterior Services";
 const description =
-  "Explore Roof & Beyond exterior services in Central PA: roof replacement, micro-mesh gutter protection, ProVia windows & siding, and seamless gutters.";
+  "Explore Roof & Beyond exterior services in Central PA: roof replacement, micro-mesh gutter protection, windows & siding, and seamless gutters.";
 
 export const metadata: Metadata = {
   title,
@@ -48,7 +48,7 @@ export default function ExteriorHubPage() {
             <span className="text-orange">Central PA Homes</span>
           </>
         }
-        sub={`Roof replacement, stainless micro-mesh gutter protection, Authorized ProVia windows and siding, and seamless gutters across ${serviceAreaListLower}.`}
+        sub={`Roof replacement, stainless micro-mesh gutter protection, windows and siding, and seamless gutters across ${serviceAreaListLower}.`}
         actions={<HeroActions estimateHref="#estimate" phoneDisplay={brand.phoneDisplay} phoneTel={brand.phoneTel} />}
       />
       <TrustSignals />

@@ -17,7 +17,6 @@ export type LpConfig = {
   formTitle: string;
   formCta: string;
   heroPhoto: Photo;
-  isProVia?: boolean;
   showWithVsWithout?: boolean;
   highlightsEyebrow: string;
   highlightsTitle: string;
@@ -133,9 +132,9 @@ export function LpTemplate({ config }: { config: LpConfig }) {
           {[
             { icon: ShieldCheck, title: `PA HIC #${brand.hic}`, sub: "Registered PA Contractor" },
             {
-              icon: config.isProVia ? Award : FileText,
-              title: config.isProVia ? "Authorized ProVia Distributor" : "Written Line-by-Line Quotes",
-              sub: config.isProVia ? "Professional-class ProVia products" : "Clear scope before work starts",
+              icon: FileText,
+              title: "Written Line-by-Line Quotes",
+              sub: "Clear scope before work starts",
             },
             { icon: Clock, title: "Open 7 Days a Week", sub: "9 AM to 8 PM across Central PA" },
             { icon: MapPin, title: "Mechanicsburg, PA Base", sub: "Serving 7 Central PA counties" },
@@ -153,17 +152,17 @@ export function LpTemplate({ config }: { config: LpConfig }) {
         </ul>
       </section>
 
-      {config.isProVia && (
+      {(config.service === "windows" || config.service === "siding") && (
         <section className="mx-auto max-w-7xl px-4 pt-12">
           <div className="flex flex-col gap-3 rounded-2xl bg-navy px-6 py-5 text-white sm:flex-row sm:items-center sm:justify-between">
             <div className="flex items-start gap-3">
               <Award aria-hidden="true" className="mt-0.5 size-6 shrink-0 text-orange" />
               <div>
                 <p className="text-xs font-extrabold uppercase tracking-wider text-orange">
-                  Authorized ProVia Distributor
+                  Custom-Measured &amp; Installed Right
                 </p>
                 <p className="mt-0.5 text-sm text-white/90 sm:text-base">
-                  Roof &amp; Beyond Home Solutions installs genuine ProVia professional-class products — custom-measured and backed by a clear written scope.
+                  We measure your home in person and give you a free written quote with each item priced separately.
                 </p>
               </div>
             </div>
@@ -171,7 +170,7 @@ export function LpTemplate({ config }: { config: LpConfig }) {
               href="#estimate"
               className="inline-flex h-11 shrink-0 items-center justify-center rounded-lg bg-orange px-5 text-sm font-extrabold text-navy hover:bg-orange-dark"
             >
-              Get My ProVia Quote
+              Request My Free Quote
             </a>
           </div>
         </section>

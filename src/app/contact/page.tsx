@@ -13,11 +13,11 @@ import { breadcrumbNode, companyGraph } from "@/lib/schema";
 export const metadata: Metadata = {
   title: "Contact & Free Estimate",
   description:
-    "Request a free written estimate for roofing, gutter protection, ProVia windows, or ProVia siding in Central PA, or call (717) 804-0990.",
+    "Request a free written estimate for roofing, gutter protection, windows, or siding in Central PA, or call (717) 804-0990.",
   openGraph: {
     title: "Contact & Free Estimate",
     description:
-      "Request a free written estimate for roofing, gutter protection, ProVia windows, or ProVia siding in Central PA.",
+      "Request a free written estimate for roofing, gutter protection, windows, or siding in Central PA.",
     siteName: brand.dba,
     images: [socialImage],
   },

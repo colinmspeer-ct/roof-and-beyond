@@ -62,9 +62,9 @@ export const serviceAreaShort =
   "Adams, Cumberland, Franklin, York, Dauphin, Lancaster & Lebanon Counties";
 
 export const servicesOffered =
-  "roof replacement, gutter protection, seamless gutters, ProVia replacement windows, and ProVia siding";
+  "roof replacement, gutter protection, seamless gutters, replacement windows, and siding";
 
 export const serviceAreaTitleList = "Adams, Cumberland, Franklin, York, Dauphin, Lancaster & Lebanon Counties, PA";
 
 export const servicesOfferedCaps =
-  "Roof replacement, gutter protection, seamless gutters, ProVia replacement windows, and ProVia siding";
+  "Roof replacement, gutter protection, seamless gutters, replacement windows, and siding";

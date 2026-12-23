@@ -16,7 +16,7 @@ const montserrat = Montserrat({
 export const metadata: Metadata = {
   metadataBase: new URL(brand.url),
   title: {
-    default: `${brand.dba} | Roofing, Gutter Protection, ProVia Windows & Siding in Central PA`,
+    default: `Roof & Beyond | Roofing, Gutters, Windows & Siding in Central PA`,
     template: `%s | ${brand.dba}`,
   },
   description: brand.description,
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     siteName: brand.dba,
     locale: "en_US",
     title: {
-      default: `${brand.dba} | Roofing, Gutter Protection, ProVia Windows & Siding in Central PA`,
+      default: `Roof & Beyond | Roofing, Gutters, Windows & Siding in Central PA`,
       template: `%s | ${brand.dba}`,
     },
     description: brand.description,

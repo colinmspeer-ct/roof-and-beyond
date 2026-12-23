@@ -16,11 +16,11 @@ import { breadcrumbNode, companyGraph } from "@/lib/schema";
 export const metadata: Metadata = {
   title: { absolute: "About Roof & Beyond Home Solutions | Central PA Exterior Contractor" },
   description:
-    "Roof & Beyond Home Solutions (PA HIC #PA240642) serves Central PA with roof replacement, gutter protection, and authorized ProVia windows & siding.",
+    "Roof & Beyond Home Solutions (PA HIC #PA240642) serves Central PA with roof replacement, gutter protection, and windows & siding.",
   openGraph: {
     title: "About Roof & Beyond Home Solutions",
     description:
-      "Central PA residential contractor for roof replacement, gutter protection, and authorized ProVia windows & siding.",
+      "Central PA residential contractor for roof replacement, gutter protection, and windows & siding.",
     siteName: brand.dba,
     images: [socialImage],
   },
@@ -36,7 +36,7 @@ const facts: [string, string][] = [
   ["Business name", brand.dba],
   ["Legal entity", brand.legalName],
   ["PA HIC registration", `#${brand.hic}`],
-  ["Authorized distributor", "ProVia Windows & Siding"],
+  ["Custom-measured", "Windows & Siding"],
   ["Public base", brand.locality],
   ["Hours", brand.hours],
   ["Focus", "Residential homes across Central PA"],
@@ -85,8 +85,8 @@ export default function AboutPage() {
               },
               {
                 icon: Award,
-                title: "Authorized ProVia Distributor",
-                body: "Direct access to ProVia Endure, Aeris, and Aspect windows plus CedarMAX insulated and HeartTech siding.",
+                title: "Custom-Measured Windows & Siding",
+                body: "We measure each opening and wall in person, then put the scope and pricing in writing.",
               },
               {
                 icon: FileText,

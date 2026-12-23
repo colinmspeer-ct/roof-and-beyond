@@ -4,7 +4,7 @@ import { GoogleRatingBadge } from "@/components/google-review";
 
 const signals = [
   { icon: ShieldCheck, title: `PA HIC #${brand.hic}`, body: "Registered PA home improvement contractor" },
-  { icon: Award, title: "Authorized ProVia Distributor", body: "ProVia replacement windows & siding" },
+  { icon: Award, title: "Custom Measurements", body: "replacement windows & siding" },
   { icon: FileText, title: "Written line-by-line quote", body: "Clear scope & price before work begins" },
   { icon: Clock, title: "9 AM–8 PM, 7 days", body: "Central PA service from Mechanicsburg, PA" },
 ];

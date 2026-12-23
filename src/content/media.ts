@@ -185,15 +185,15 @@ export function townPhotos(town: Town, service?: ServiceSlug): Photo[] {
 export const serviceBlurb: Record<ServiceSlug, string> = {
   roofing: "Full architectural shingle and standing-seam metal roof replacements with decking, flashing, and ventilation itemized in writing.",
   "gutter-protection": "Stainless micro-mesh gutter protection engineered to shed maple leaves, pine needles, and roof grit while handling heavy Pennsylvania rain.",
-  windows: "Authorized ProVia distributor — custom-measured Endure, Aeris, and Aspect replacement windows & doors quoted honestly per opening.",
-  siding: "Authorized ProVia distributor — CedarMAX insulated siding, HeartTech super-polymer lap siding, board & batten, and custom trim.",
+  windows: "Custom-measured vinyl and wood-clad replacement windows and patio doors, quoted in writing per opening.",
+  siding: "Insulated vinyl siding, heavy-gauge lap profiles, board and batten, and custom trim, measured and quoted for your home.",
   gutters: "Custom-extruded seamless aluminum gutters, hidden hangers, and properly sized downspouts built to move roof water away from your foundation.",
 };
 
 export const serviceKeyword: Record<ServiceSlug, { h1: string; variation: string }> = {
   roofing: { h1: "Roofing", variation: "Roof Replacement & Roofers" },
   "gutter-protection": { h1: "Gutter Protection", variation: "Micro-Mesh Gutter Protection" },
-  windows: { h1: "Windows and Doors", variation: "ProVia Window Replacement" },
-  siding: { h1: "Siding", variation: "ProVia Insulated & Vinyl Siding" },
+  windows: { h1: "Windows and Doors", variation: "Window Replacement" },
+  siding: { h1: "Siding", variation: "Insulated & Vinyl Siding" },
   gutters: { h1: "Gutters", variation: "Seamless Gutter Installation" },
 };

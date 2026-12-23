@@ -142,26 +142,26 @@ export const servicePages: Record<ServiceSlug, ServicePage> = {
     slug: "windows",
     label: "Windows & Doors",
     nav: "Windows & Doors",
-    badge: "Authorized ProVia Distributor",
-    heroTitle: "Authorized ProVia",
+    badge: "Free Written Estimates",
+    heroTitle: "Custom-Measured",
     heroHighlight: "Replacement Windows & Doors",
-    metaTitle: "ProVia Replacement Windows in Central PA | Authorized ProVia Distributor",
+    metaTitle: "Replacement Windows in Central PA",
     metaDescription:
-      "Authorized ProVia distributor in Central PA for Endure, Aeris, and Aspect replacement windows & patio doors. Honest per-opening written quotes.",
-    h1: "Professional-class ProVia windows — measured and quoted per opening",
-    lede: "As an Authorized ProVia Distributor, we install ProVia Endure, Aeris wood-clad vinyl, and Aspect replacement windows and patio doors — built for Pennsylvania winters and priced honestly line by line.",
+      "Compare vinyl and wood-clad replacement windows in Central PA. Get a free written quote with pricing for each window and patio door.",
+    h1: "Replacement windows measured and quoted per opening",
+    lede: "Choose energy-efficient vinyl or a real wood interior with a low-maintenance vinyl exterior. We measure each opening and put the price for each window or patio door in writing.",
     highlights: [
       {
-        title: "ProVia Endure™ Vinyl Windows",
-        body: "Multi-chamber insulated frames with ComforTech™ warm-edge glass packages for standout thermal efficiency and quiet comfort.",
+        title: "Energy-Efficient Vinyl Windows",
+        body: "Multi-chamber insulated frames with warm-edge glass packages for standout thermal efficiency and quiet comfort.",
       },
       {
-        title: "ProVia Aeris™ Wood-Clad & Aspect™ Series",
-        body: "Real wood interiors with low-maintenance vinyl exteriors (Aeris) or streamlined mid-tier performance (Aspect) tailored to your home.",
+        title: "Wood-Clad Vinyl Windows",
+        body: "A real wood interior complements your existing trim, while the vinyl exterior needs little upkeep.",
       },
       {
         title: "Every Style Custom-Measured",
-        body: "Double-Hung, Casement, Slider, Picture, Awning, Bay & Bow windows, plus matching ProVia entry and sliding patio doors.",
+        body: "Double-Hung, Casement, Slider, Picture, Awning, Bay & Bow windows, plus matching entry and sliding patio doors.",
       },
       {
         title: "Honest Per-Opening Written Pricing",
@@ -169,18 +169,18 @@ export const servicePages: Record<ServiceSlug, ServicePage> = {
       },
     ],
     paragraphs: [
-      "Drafty sashes, condensation fogged between glass panes, and sticking balances make Pennsylvania winters uncomfortable and drive up heating and cooling bills. As an Authorized ProVia Distributor, Roof & Beyond brings professional-class custom windows directly to Central PA homeowners.",
-      "Whether you choose ProVia Endure vinyl windows for maximum energy efficiency, Aeris wood-clad vinyl for authentic interior woodwork, or Aspect for clean everyday value, every unit is custom-built to your exact openings and finished with crisp exterior trim capping.",
+      "Drafts, fog between the panes, and windows that stick are common reasons Central PA homeowners call us. We check each problem window and measure the opening in person.",
+      "We size each replacement window to fit its opening and finish the outside with custom trim capping where needed.",
       "You never have to replace your whole house at once unless you want to. We measure each opening in person and hand you a straightforward, line-by-line written estimate.",
     ],
     faqs: [
       {
-        q: "Are you an authorized ProVia window distributor?",
-        a: "Yes. Roof & Beyond Home Solutions is an Authorized ProVia Distributor, giving you direct access to ProVia Endure, Aeris, and Aspect replacement windows and patio doors.",
+        q: "What will my window estimate show?",
+        a: "Your free written estimate lists each opening and its price so you can compare the cost of replacing individual windows.",
       },
       {
         q: "What window styles can you install?",
-        a: "We install Double-Hung, Casement, Horizontal Slider, Picture, Awning, Bay, and Bow windows, as well as ProVia patio and entry doors.",
+        a: "We install Double-Hung, Casement, Horizontal Slider, Picture, Awning, Bay, and Bow windows, as well as patio and entry doors.",
       },
       {
         q: "Do I have to replace every window in my house at once?",
@@ -193,7 +193,7 @@ export const servicePages: Record<ServiceSlug, ServicePage> = {
     ],
     image: {
       src: "/images/products/windows-hero.webp",
-      alt: "Central Pennsylvania brick and stone home with newly installed ProVia replacement windows.",
+      alt: "Central Pennsylvania brick and stone home with newly installed replacement windows.",
       width: 1280,
       height: 720,
     },
@@ -202,21 +202,21 @@ export const servicePages: Record<ServiceSlug, ServicePage> = {
     slug: "siding",
     label: "Siding",
     nav: "Siding",
-    badge: "Authorized ProVia Distributor",
-    heroTitle: "Authorized ProVia",
+    badge: "Free Written Estimates",
+    heroTitle: "Custom-Measured",
     heroHighlight: "Insulated & Super Polymer Siding",
-    metaTitle: "ProVia Siding Installation in Central PA | CedarMAX & HeartTech Siding",
+    metaTitle: "Siding Installation in Central PA",
     metaDescription:
-      "Authorized ProVia siding distributor in Central PA. CedarMAX insulated siding, HeartTech super-polymer lap siding, board & batten, and trim.",
-    h1: "ProVia CedarMAX® Insulated & HeartTech® Siding built to last",
-    lede: "Transform curb appeal and wrap your home in continuous thermal protection. As an Authorized ProVia Distributor, we install CedarMAX insulated siding, HeartTech and Cedar Peaks super-polymer profiles, vertical Board & Batten, and precision soffit & fascia.",
+      "Explore insulated vinyl siding, heavy-gauge lap siding, board and batten, and custom trim for Central PA homes. Get a free written estimate.",
+    h1: "Insulated vinyl and lap siding for Central PA homes",
+    lede: "Choose a horizontal lap profile, add vertical board and batten at the gables, or wrap the whole house in insulated vinyl. We measure your walls and quote the siding, soffit, fascia, and trim line by line.",
     highlights: [
       {
-        title: "ProVia CedarMAX® Insulated Siding",
+        title: "Insulated Vinyl Siding",
         body: "ASTM D7793 certified continuous rigid EPS foam thermal cladding bonded behind an authentic cedar woodgrain super-polymer panel.",
       },
       {
-        title: "HeartTech® & Cedar Peaks® Profiles",
+        title: "Heavy-Gauge Lap Siding Profiles",
         body: "Heavy-gauge .044-inch to .050-inch super-polymer panels with double-ply nailing hems and high-wind locking systems.",
       },
       {
@@ -229,18 +229,18 @@ export const servicePages: Record<ServiceSlug, ServicePage> = {
       },
     ],
     paragraphs: [
-      "Faded, cracked, or warped siding lets wind-driven rain behind your walls and drags down home value. As an Authorized ProVia Distributor, Roof & Beyond installs ProVia's flagship super-polymer siding systems engineered for Pennsylvania freeze-thaw cycles and high winds.",
-      "ProVia CedarMAX Insulated Siding integrates rigid contoured EPS foam directly behind a thick cedar-grain exterior panel — adding rigidity, impact resistance, sound dampening, and continuous exterior thermal insulation. We also install ProVia HeartTech, Cedar Peaks, and vertical Board & Batten for classic or modern farmhouse elevations.",
+      "Cracked or warped siding can let wind-driven rain reach the sheathing. Before we install new siding, we check the sheathing and housewrap and flag any repairs.",
+      "Insulated vinyl siding has a contoured foam backing that helps keep panels straight and reduces heat loss through the walls. For a different look, pair horizontal lap siding with vertical board and batten on the gables.",
       "Before a single panel goes up, we inspect sheathing, moisture barriers, flashing around windows and doors, and soffit/fascia ventilation — putting every wall and trim detail in writing.",
     ],
     faqs: [
       {
-        q: "What ProVia siding lines do you install?",
-        a: "As an Authorized ProVia Distributor, we install ProVia CedarMAX Super Polymer Insulated Siding, HeartTech (.044-inch) and Cedar Peaks (.046-inch / .050-inch) super-polymer lap siding, vertical Board & Batten, and matching soffit and trim.",
+        q: "What types of siding do you install?",
+        a: "We install insulated vinyl siding, heavy-gauge horizontal lap siding, and vertical board and batten with matching soffit and trim.",
       },
       {
-        q: "What is the benefit of ProVia CedarMAX insulated siding?",
-        a: "CedarMAX bonds contoured rigid EPS foam insulation directly behind the siding panel, creating continuous exterior insulation that helps reduce thermal bridging, deaden outside noise, and keep panels rigid and straight.",
+        q: "What is the benefit of insulated vinyl siding?",
+        a: "Rigid foam behind the panel adds insulation across the wall, helps reduce outside noise, and supports the siding so it stays straight.",
       },
       {
         q: "Do you replace soffit, fascia, and window trim at the same time?",
@@ -253,7 +253,7 @@ export const servicePages: Record<ServiceSlug, ServicePage> = {
     ],
     image: {
       src: "/images/products/siding-hero.webp",
-      alt: "Central Pennsylvania home with slate-blue ProVia insulated lap siding and white board-and-batten gables.",
+      alt: "Central Pennsylvania home with slate-blue insulated lap siding and white board-and-batten gables.",
       width: 1280,
       height: 720,
     },

@@ -57,7 +57,6 @@ export default async function ServicePage({
   if (!page) notFound();
   const photo = servicePhoto[page.slug];
   const gallery = serviceGallery[page.slug];
-  const isProVia = page.slug === "windows" || page.slug === "siding";
   const isGutterProtection = page.slug === "gutter-protection";
 
   const crumbs = [
@@ -117,17 +116,18 @@ export default async function ServicePage({
 
       {/* Product Highlights Grid */}
       <section className="mx-auto max-w-7xl px-4 py-14 lg:py-20">
-        {isProVia && (
+        {(page.slug === "windows" || page.slug === "siding") && (
           <div className="mb-10 flex flex-col gap-3 rounded-2xl border border-navy/15 bg-navy px-6 py-5 text-white sm:flex-row sm:items-center sm:justify-between">
             <div className="flex items-start gap-3">
               <Award aria-hidden="true" className="mt-0.5 size-6 shrink-0 text-orange" />
               <div>
                 <p className="text-sm font-extrabold uppercase tracking-wider text-orange">
-                  Authorized ProVia Distributor
+                  Custom-Measured &amp; Installed Right
                 </p>
                 <p className="mt-0.5 text-sm text-white/90 sm:text-base">
-                  Roof &amp; Beyond Home Solutions is an authorized distributor of ProVia professional-class{" "}
-                  {page.slug === "windows" ? "replacement windows & patio doors" : "insulated & super-polymer siding"}.
+                  {page.slug === "windows"
+                    ? "We measure each window opening and list its price in your free written quote."
+                    : "We measure your walls and price siding and trim line by line in your free written quote."}
                 </p>
               </div>
             </div>
@@ -135,7 +135,7 @@ export default async function ServicePage({
               href="#estimate"
               className="inline-flex h-11 shrink-0 items-center justify-center rounded-lg bg-orange px-5 text-sm font-extrabold text-navy hover:bg-orange-dark"
             >
-              Request ProVia Quote
+              Request My Free Quote
             </a>
           </div>
         )}

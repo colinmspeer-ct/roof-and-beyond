@@ -16,15 +16,15 @@ import { serviceAreaListLower, serviceAreaShort } from "@/content/service-area";
 import { productPhotos } from "@/content/media";
 import { companyGraph, faqNode } from "@/lib/schema";
 
-const title = `Roofing, Gutter Protection, ProVia Windows & Siding in Central PA | ${brand.dba}`;
+const title = "Roofing, Gutters, Windows & Siding in Central PA | Roof & Beyond";
 const description =
-  "Central PA roof replacement, micro-mesh gutter protection, and authorized ProVia windows & siding. Free written quotes.";
+  "Central PA roof replacement, micro-mesh gutter protection, and windows & siding. Free written quotes.";
 
 export const metadata: Metadata = {
   title: { absolute: title },
   description,
   openGraph: {
-    title,
+    title: { absolute: title },
     description,
     siteName: brand.dba,
     url: `${brand.url}/`,
@@ -36,15 +36,15 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: "What exterior services does Roof & Beyond Home Solutions specialize in?",
-    a: "We specialize in four core exterior upgrades for Central Pennsylvania homes: full roof replacement (architectural shingles and standing-seam metal), seamless gutters & stainless micro-mesh gutter protection, Authorized ProVia replacement windows & doors, and Authorized ProVia insulated & super-polymer siding.",
+    a: "We specialize in four core exterior upgrades for Central Pennsylvania homes: full roof replacement (architectural shingles and standing-seam metal), seamless gutters & stainless micro-mesh gutter protection, replacement windows & doors, and insulated & super-polymer siding.",
   },
   {
     q: "Which Pennsylvania counties do you serve?",
     a: `We serve residential homeowners across ${serviceAreaShort} from our base in ${brand.locality}.`,
   },
   {
-    q: "Are you an Authorized ProVia Distributor?",
-    a: "Yes. Roof & Beyond Home Solutions is an Authorized ProVia Distributor for replacement windows (Endure, Aeris, Aspect) and siding (CedarMAX insulated siding, HeartTech, Cedar Peaks, and Board & Batten).",
+    q: "What window styles do you install?",
+    a: "We install custom-measured double-hung, casement, sliding, picture, awning, bay, and bow windows.",
   },
   {
     q: "How does your free written estimate work?",
@@ -68,7 +68,7 @@ export default function HomePage() {
         title={
           <>
             Central PA Roofing, Gutter Protection &amp;{" "}
-            <span className="text-orange">ProVia Windows &amp; Siding</span>
+            <span className="text-orange">Windows &amp; Siding</span>
           </>
         }
         sub={`Full exterior upgrades built for Pennsylvania homes across ${serviceAreaListLower}. In-person inspection and straight line-by-line written quotes — 7 days a week.`}
@@ -82,7 +82,7 @@ export default function HomePage() {
         }
         checks={[
           "Architectural Shingle Roofing",
-          "Authorized ProVia Distributor",
+          "Custom-Measured Windows & Siding",
           "Micro-Mesh Gutter Protection",
         ]}
         meta={`${brand.hours} · ${brand.locality}`}
@@ -128,28 +128,26 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Authorized ProVia Distributor Spotlight (Windows & Siding) */}
+      {/* Windows & Siding Spotlight */}
       <section className="bg-navy text-white">
         <div className="mx-auto grid max-w-7xl gap-10 px-4 py-16 lg:grid-cols-2 lg:items-center lg:py-20">
           <div>
             <p className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-3 py-1 text-xs font-bold uppercase tracking-wider text-orange">
               <Award aria-hidden="true" className="size-4" />
-              Authorized ProVia Distributor
+              Free Written Estimates
             </p>
             <h2 className="mt-4 text-3xl font-extrabold leading-tight sm:text-4xl">
-              Professional-Class ProVia Windows &amp; Siding for Central PA Homes
+              Windows &amp; Siding for Central PA Homes
             </h2>
             <p className="mt-4 text-base leading-7 text-white/85 sm:text-lg">
-              We don&apos;t install flimsy builder-grade vinyl. As an{" "}
-              <strong className="text-white">Authorized ProVia Distributor</strong>, we bring
-              ProVia&apos;s flagship replacement windows and super-polymer insulated siding directly
-              to Pennsylvania homeowners — backed by precision measurement and honest per-opening
-              written pricing.
+              We measure your windows and walls in person, then give you a{" "}
+              <strong className="text-white">line-by-line written quote</strong> so you can see
+              what each window costs and how siding and trim fit your budget.
             </p>
             <ul className="mt-6 space-y-3 text-sm sm:text-base">
               {[
-                "ProVia Endure™, Aeris™ wood-clad vinyl & Aspect™ replacement windows",
-                "ProVia CedarMAX® continuous EPS foam insulated siding & HeartTech® lap siding",
+                "Energy-efficient vinyl and wood-clad replacement windows",
+                "Insulated vinyl siding and heavy-gauge lap siding",
                 "Board & Batten vertical accents, custom exterior trim capping & vented soffit",
               ].map((item) => (
                 <li key={item} className="flex items-start gap-2.5 text-white/90">
@@ -163,14 +161,14 @@ export default function HomePage() {
                 href="/exterior/windows/"
                 className="inline-flex h-12 items-center justify-center gap-2 rounded-lg bg-orange px-6 font-extrabold text-navy hover:bg-orange-dark"
               >
-                Explore ProVia Windows
+                Explore Windows
                 <ArrowRight aria-hidden="true" className="size-4" />
               </Link>
               <Link
                 href="/exterior/siding/"
                 className="inline-flex h-12 items-center justify-center gap-2 rounded-lg border-2 border-white/80 px-6 font-bold text-white hover:bg-white hover:text-navy"
               >
-                Explore ProVia Siding
+                Explore Siding
               </Link>
             </div>
           </div>
