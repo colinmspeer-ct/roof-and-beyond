@@ -47,11 +47,11 @@ export const productPhotos = {
   ),
   gutterProtectionCloseup: productFile(
     "gutter-protection-closeup", 1152, 864,
-    "Macro view of stainless-steel micro-mesh gutter protection mounted cleanly on a white seamless gutter with autumn maple leaves resting on top unable to enter.",
+    "Clean stainless-steel micro-mesh gutter protection on a white seamless gutter below a shingle roof, with autumn maple leaves falling through the air past the gutter and none resting on the mesh.",
   ),
   gutterProtectionRainFlow: productFile(
     "gutter-protection-rain-flow", 1152, 864,
-    "Rainwater flowing smoothly through stainless micro-mesh gutter protection into a seamless gutter while leaves and pine needles wash cleanly off the top.",
+    "Steady rain draining through clean stainless micro-mesh gutter protection into a white seamless gutter, with the front edge of the gutter clear and no water overflowing.",
   ),
   gutterProtectionComparison: productFile(
     "gutter-protection-comparison", 1400, 722,
