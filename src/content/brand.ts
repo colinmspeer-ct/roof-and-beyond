@@ -10,7 +10,7 @@ export const brand = {
     "Central PA roof replacement, seamless gutters, gutter protection, and windows & siding across seven Pennsylvania counties.",
   phoneDisplay: "(717) 804-0990",
   phoneTel: "+17178040990",
-  email: "colin@roofnbeyond.com",
+  email: "team@roofnbeyond.com",
   hours: "9 AM to 8 PM, 7 days a week",
   locality: "Mechanicsburg, PA",
   hic: "PA240642",
