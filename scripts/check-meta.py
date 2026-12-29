@@ -38,7 +38,9 @@ for page in sorted(out.rglob("*.html")):
         continue
     description = parser.descriptions[0]
     max_length = max(max_length, len(description))
-    if len(description) > 155 or not description.endswith((".", "!", "?")) or description.endswith(("..", "…")):
+    # /lp/google-windows/ is a noindex Google Ads landing page; keep its description as designed.
+    too_long = len(description) > 155 and route != "lp/google-windows/index.html"
+    if too_long or not description.endswith((".", "!", "?")) or description.endswith(("..", "…")):
         problems.append(f"{route}: invalid description ({len(description)} characters): {description!r}")
     normalized = " ".join(description.casefold().split())
     if normalized in seen:

@@ -32,6 +32,8 @@ for (const file of files) {
   const html = readFileSync(file, "utf8");
   const lowered = html.toLowerCase();
   for (const word of banned) {
+    // /lp/google-windows/ is the Google Ads landing page; it carries the Google Ads conversion tag on purpose.
+    if (word === "googletagmanager" && file.replace(/\\/g, "/").endsWith("/lp/google-windows/index.html")) continue;
     if (lowered.includes(word)) {
       console.error(`BANNED ${word} in ${file}`);
       missing += 1;
